@@ -153,13 +153,18 @@ def main():
         box_data.extend([up, dn])
         box_labels.extend([f"Edu ↑\n(t+{h})\nn={len(up)}", f"Edu ↓\n(t+{h})\nn={len(dn)}"])
         box_colors.extend(["#2a9d8f", "#c0392b"])
-    bp = axs[0].boxplot(box_data, patch_artist=True, widths=0.55, medianprops=dict(color="black", lw=1.5), flierprops=dict(markersize=2.5, alpha=0.4))
+    bp = axs[0].boxplot(box_data, patch_artist=True, widths=0.55, showfliers=False,
+                        medianprops=dict(color="black", lw=1.8))
     for p, c in zip(bp["boxes"], box_colors):
         p.set(facecolor=c, alpha=0.65)
     axs[0].axhline(0, color="black", lw=0.9, ls="--")
     axs[0].set_xticks(range(1, 7), box_labels, fontsize=8.5)
     axs[0].set_ylabel("Future change in NEET (pp)")
-    axs[0].set_title("Future ΔNEET when Formal Education Increased vs Decreased")
+    axs[0].set_title("Future ΔNEET when Formal Education Increased vs Decreased\n(outliers omitted for clarity; medians annotated)")
+    for i, vals in enumerate(box_data, start=1):
+        med = float(np.median(vals))
+        axs[0].text(i, med - 0.25, f"{med:+.2f}", ha="center", va="top", fontsize=7.8, fontweight="bold",
+                    bbox=dict(boxstyle="round,pad=0.15", fc="white", ec="none", alpha=0.85))
 
     # Right: Spearman rho + 95% bootstrap CI across horizons
     sub_df = pd.DataFrame([r for r in summary if r.get("ok") and r["analysis"].startswith("change_formal_Total_step1")])

@@ -1,10 +1,4 @@
 analysis,n,countries,ok,pearson,spearman,slope,intercept,r2,latest_n,latest_spearman,pearson_ci_low,pearson_ci_high,spearman_ci_low,spearman_ci_high
 08_scatter_formal_vs_neet,1140,129,True,-0.698,-0.703,-0.541,47.306,0.487,129,-0.71,-0.758,-0.628,-0.766,-0.611
-08_scatter_nonformal_vs_neet_male,332,83,True,-0.216,-0.171,-0.093,15.454,0.047,83,-0.566,-0.393,-0.088,-0.409,0.001
 08_scatter_nonformal_vs_neet_female,321,82,True,-0.297,-0.237,-0.19,21.821,0.088,82,-0.664,-0.478,-0.153,-0.494,-0.023
 08_scatter_nonformal_direct_total_vs_neet,59,36,True,-0.386,-0.402,-0.142,17.5,0.149,36,-0.488,-0.58,-0.172,-0.607,-0.163
-08_scatter_formal_vs_nonformal,55,35,True,0.25,0.261,0.414,16.893,0.062,35,0.186,0.028,0.481,0.006,0.497
-08_gender_gap_vs_gender_gap,304,78,True,-0.208,-0.001,-0.474,5.121,0.043,78,-0.303,-0.459,0.009,-0.206,0.185
-08_lag_formal_t_vs_neet_t1,986,84,True,-0.691,-0.69,-0.514,45.265,0.478,84,-0.724,-0.76,-0.617,-0.765,-0.582
-08_lag_nonformal_t_vs_neet_t1,58,35,True,-0.33,-0.333,-0.122,16.549,0.109,35,-0.364,-0.564,-0.058,-0.571,-0.065
-08_sensitivity_nonformal_total_with_derived,295,76,True,-0.289,-0.266,-0.135,18.187,0.083,76,-0.68,-0.473,-0.121,-0.523,-0.067
