@@ -1,0 +1,49 @@
+country,iso3,year,value
+Norway,NOR,2023,70.026
+United States of America,USA,2023,63.535
+Ireland,IRL,2023,59.858
+Canada,CAN,2023,58.491
+Denmark,DNK,2023,54.502
+Finland,FIN,2023,54.039
+Estonia,EST,2023,51.5
+New Zealand,NZL,2023,50.82
+Sweden,SWE,2023,50.153
+Czechia,CZE,2023,48.497
+Germany,DEU,2023,48.447
+Latvia,LVA,2023,48.279
+Japan,JPN,2023,48.201
+Spain,ESP,2023,45.765
+Armenia,ARM,2023,42.948
+Chile,CHL,2023,41.867
+Lithuania,LTU,2023,40.224
+Hungary,HUN,2023,38.998
+Austria,AUT,2023,38.622
+Switzerland,CHE,2023,37.585
+France,FRA,2023,37.116
+Portugal,PRT,2023,35.717
+Singapore,SGP,2023,34.748
+Cyprus,CYP,2023,31.519
+Israel,ISR,2023,29.745
+Italy,ITA,2023,27.091
+Greece,GRC,2023,26.937
+Slovakia,SVK,2023,25.704
+Malta,MLT,2023,24.451
+Slovenia,SVN,2023,20.984
+Poland,POL,2023,20.83
+Croatia,HRV,2023,14.219
+Republic of Korea,KOR,2023,12.352
+Guatemala,GTM,2023,12.107
+Romania,ROU,2023,8.152
+Nigeria,NGA,2023,7.694
+Türkiye,TUR,2023,7.42
+Botswana,BWA,2023,6.98
+Belgium,BEL,2023,6.067
+Dominican Republic,DOM,2023,5.19
+Serbia,SRB,2023,4.699
+Burkina Faso,BFA,2023,3.491
+Bosnia and Herzegovina,BIH,2023,3.083
+"Bolivia, Plurinational State of",BOL,2023,1.497
+Grenada,GRD,2023,0.293
+Brunei Darussalam,BRN,2023,0.213
+Albania,ALB,2023,0.163
+Angola,AGO,2023,0.015

@@ -1,0 +1,8 @@
+indicator,gender,observations,countries,first_year,last_year,break_in_series,derived_values,directly_reported
+NEET,Total,2594,191,1970,2025,211.0,,
+NEET,Male,2577,190,1970,2025,210.0,,
+NEET,Female,2577,190,1970,2025,211.0,,
+Formal education,Total,1170,132,2000,2025,,,
+Non-formal training,Total,301,78,2002,2025,,238.0,63.0
+Non-formal training,Male,338,85,2002,2025,,0.0,338.0
+Non-formal training,Female,327,84,2002,2025,,0.0,327.0

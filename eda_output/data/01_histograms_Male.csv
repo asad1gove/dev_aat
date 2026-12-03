@@ -1,0 +1,4086 @@
+country,iso3,year,value,neet_break_flag,indicator,gender
+Afghanistan,AFG,2014,12.753,0.0,neet,Male
+Afghanistan,AFG,2017,18.638,0.0,neet,Male
+Afghanistan,AFG,2020,32.164,1.0,neet,Male
+Afghanistan,AFG,2021,19.632,0.0,neet,Male
+Albania,ALB,2002,44.487,0.0,neet,Male
+Albania,ALB,2005,34.139,0.0,neet,Male
+Albania,ALB,2007,30.843,1.0,neet,Male
+Albania,ALB,2008,25.39,0.0,neet,Male
+Albania,ALB,2009,25.127,0.0,neet,Male
+Albania,ALB,2010,25.838,0.0,neet,Male
+Albania,ALB,2011,27.652,0.0,neet,Male
+Albania,ALB,2012,25.96,0.0,neet,Male
+Albania,ALB,2013,29.819,0.0,neet,Male
+Albania,ALB,2014,30.168,0.0,neet,Male
+Albania,ALB,2015,28.485,0.0,neet,Male
+Albania,ALB,2016,27.192,0.0,neet,Male
+Albania,ALB,2017,25.084,0.0,neet,Male
+Albania,ALB,2018,25.531,0.0,neet,Male
+Albania,ALB,2019,26.196,0.0,neet,Male
+Albania,ALB,2020,27.414,0.0,neet,Male
+Albania,ALB,2021,22.19,0.0,neet,Male
+Albania,ALB,2022,21.727,0.0,neet,Male
+Albania,ALB,2023,21.383,0.0,neet,Male
+Albania,ALB,2024,19.611,0.0,neet,Male
+Algeria,DZA,2009,11.23,0.0,neet,Male
+Algeria,DZA,2010,10.76,0.0,neet,Male
+Algeria,DZA,2011,15.0,0.0,neet,Male
+Algeria,DZA,2012,10.8,0.0,neet,Male
+Algeria,DZA,2013,8.8,0.0,neet,Male
+Algeria,DZA,2014,11.4,0.0,neet,Male
+Algeria,DZA,2015,10.8,0.0,neet,Male
+Algeria,DZA,2017,10.94,0.0,neet,Male
+Angola,AGO,2004,22.371,1.0,neet,Male
+Angola,AGO,2009,20.263,0.0,neet,Male
+Angola,AGO,2011,7.613,0.0,neet,Male
+Angola,AGO,2014,24.533,0.0,neet,Male
+Angola,AGO,2019,19.636,1.0,neet,Male
+Angola,AGO,2020,25.031,0.0,neet,Male
+Angola,AGO,2021,26.71,0.0,neet,Male
+Angola,AGO,2022,23.492,0.0,neet,Male
+Angola,AGO,2023,20.897,0.0,neet,Male
+Angola,AGO,2024,23.108,0.0,neet,Male
+Angola,AGO,2025,23.564,0.0,neet,Male
+Antigua and Barbuda,ATG,2018,17.982,0.0,neet,Male
+Antigua and Barbuda,ATG,2023,15.732,0.0,neet,Male
+Argentina,ARG,2004,16.102,1.0,neet,Male
+Argentina,ARG,2005,15.315,0.0,neet,Male
+Argentina,ARG,2006,14.252,0.0,neet,Male
+Argentina,ARG,2008,14.517,0.0,neet,Male
+Argentina,ARG,2009,15.8,0.0,neet,Male
+Argentina,ARG,2010,14.727,0.0,neet,Male
+Argentina,ARG,2011,13.888,0.0,neet,Male
+Argentina,ARG,2012,13.779,0.0,neet,Male
+Argentina,ARG,2013,14.376,0.0,neet,Male
+Argentina,ARG,2014,15.141,0.0,neet,Male
+Argentina,ARG,2017,15.777,0.0,neet,Male
+Argentina,ARG,2018,15.527,0.0,neet,Male
+Argentina,ARG,2019,16.833,0.0,neet,Male
+Argentina,ARG,2020,21.004,0.0,neet,Male
+Argentina,ARG,2021,13.767,0.0,neet,Male
+Argentina,ARG,2022,13.994,0.0,neet,Male
+Argentina,ARG,2023,13.397,0.0,neet,Male
+Argentina,ARG,2024,14.684,0.0,neet,Male
+Argentina,ARG,2025,13.175,0.0,neet,Male
+Armenia,ARM,2001,33.968,0.0,neet,Male
+Armenia,ARM,2007,31.125,1.0,neet,Male
+Armenia,ARM,2008,33.281,0.0,neet,Male
+Armenia,ARM,2009,34.122,0.0,neet,Male
+Armenia,ARM,2010,29.481,0.0,neet,Male
+Armenia,ARM,2011,29.988,0.0,neet,Male
+Armenia,ARM,2012,27.156,0.0,neet,Male
+Armenia,ARM,2013,27.23,0.0,neet,Male
+Armenia,ARM,2014,37.522,1.0,neet,Male
+Armenia,ARM,2015,36.35,0.0,neet,Male
+Armenia,ARM,2016,35.393,0.0,neet,Male
+Armenia,ARM,2017,35.722,0.0,neet,Male
+Armenia,ARM,2018,18.689,0.0,neet,Male
+Armenia,ARM,2019,21.206,0.0,neet,Male
+Armenia,ARM,2020,21.117,0.0,neet,Male
+Armenia,ARM,2021,18.16,0.0,neet,Male
+Armenia,ARM,2022,20.974,0.0,neet,Male
+Armenia,ARM,2023,16.985,0.0,neet,Male
+Aruba,ABW,2010,17.4,0.0,neet,Male
+Australia,AUS,2009,10.29,0.0,neet,Male
+Australia,AUS,2010,10.8,0.0,neet,Male
+Australia,AUS,2011,9.48,0.0,neet,Male
+Australia,AUS,2012,9.44,0.0,neet,Male
+Australia,AUS,2013,10.22,0.0,neet,Male
+Australia,AUS,2014,9.73,0.0,neet,Male
+Australia,AUS,2015,9.45,0.0,neet,Male
+Australia,AUS,2016,8.42,0.0,neet,Male
+Australia,AUS,2017,8.91,0.0,neet,Male
+Australia,AUS,2018,8.725,1.0,neet,Male
+Australia,AUS,2019,9.373,0.0,neet,Male
+Australia,AUS,2020,11.698,0.0,neet,Male
+Australia,AUS,2021,10.083,0.0,neet,Male
+Australia,AUS,2022,8.713,0.0,neet,Male
+Australia,AUS,2023,8.085,0.0,neet,Male
+Australia,AUS,2024,9.066,0.0,neet,Male
+Australia,AUS,2025,8.667,0.0,neet,Male
+Austria,AUT,1995,4.268,0.0,neet,Male
+Austria,AUT,1996,5.17,0.0,neet,Male
+Austria,AUT,1997,5.843,0.0,neet,Male
+Austria,AUT,1999,6.376,0.0,neet,Male
+Austria,AUT,2000,7.32,0.0,neet,Male
+Austria,AUT,2001,7.885,0.0,neet,Male
+Austria,AUT,2002,6.033,0.0,neet,Male
+Austria,AUT,2003,6.706,0.0,neet,Male
+Austria,AUT,2004,9.79,1.0,neet,Male
+Austria,AUT,2005,13.493,0.0,neet,Male
+Austria,AUT,2006,12.95,0.0,neet,Male
+Austria,AUT,2007,12.181,0.0,neet,Male
+Austria,AUT,2008,11.485,0.0,neet,Male
+Austria,AUT,2009,13.302,0.0,neet,Male
+Austria,AUT,2010,12.635,0.0,neet,Male
+Austria,AUT,2011,12.533,0.0,neet,Male
+Austria,AUT,2012,11.926,0.0,neet,Male
+Austria,AUT,2013,11.964,0.0,neet,Male
+Austria,AUT,2014,12.639,0.0,neet,Male
+Austria,AUT,2015,12.971,0.0,neet,Male
+Austria,AUT,2016,12.601,0.0,neet,Male
+Austria,AUT,2017,13.188,0.0,neet,Male
+Austria,AUT,2018,12.013,0.0,neet,Male
+Austria,AUT,2019,12.723,0.0,neet,Male
+Austria,AUT,2020,14.206,0.0,neet,Male
+Austria,AUT,2021,14.073,0.0,neet,Male
+Austria,AUT,2022,14.061,0.0,neet,Male
+Austria,AUT,2023,15.189,0.0,neet,Male
+Austria,AUT,2024,15.126,0.0,neet,Male
+Austria,AUT,2025,15.293,0.0,neet,Male
+Azerbaijan,AZE,2009,7.11,0.0,neet,Male
+Azerbaijan,AZE,2010,6.96,0.0,neet,Male
+Bangladesh,BGD,2005,6.71,0.0,neet,Male
+Bangladesh,BGD,2006,7.292,1.0,neet,Male
+Bangladesh,BGD,2010,14.5,1.0,neet,Male
+Bangladesh,BGD,2011,15.758,0.0,neet,Male
+Bangladesh,BGD,2013,21.136,1.0,neet,Male
+Bangladesh,BGD,2016,9.97,0.0,neet,Male
+Bangladesh,BGD,2017,9.811,0.0,neet,Male
+Bangladesh,BGD,2022,10.472,0.0,neet,Male
+Bangladesh,BGD,2023,9.642,0.0,neet,Male
+Bangladesh,BGD,2024,10.882,0.0,neet,Male
+Barbados,BRB,2016,32.151,0.0,neet,Male
+Belarus,BLR,1999,12.34,0.0,neet,Male
+Belarus,BLR,2009,9.819,0.0,neet,Male
+Belarus,BLR,2016,8.529,0.0,neet,Male
+Belarus,BLR,2017,7.601,0.0,neet,Male
+Belarus,BLR,2018,6.9,0.0,neet,Male
+Belarus,BLR,2019,8.07,0.0,neet,Male
+Belarus,BLR,2020,7.761,0.0,neet,Male
+Belarus,BLR,2021,6.086,0.0,neet,Male
+Belarus,BLR,2022,5.168,0.0,neet,Male
+Belarus,BLR,2024,65.828,0.0,neet,Male
+Belgium,BEL,1983,9.761,0.0,neet,Male
+Belgium,BEL,1984,10.317,0.0,neet,Male
+Belgium,BEL,1985,10.6,0.0,neet,Male
+Belgium,BEL,1986,8.899,0.0,neet,Male
+Belgium,BEL,1987,8.156,0.0,neet,Male
+Belgium,BEL,1988,7.296,0.0,neet,Male
+Belgium,BEL,1989,6.502,0.0,neet,Male
+Belgium,BEL,1990,5.083,0.0,neet,Male
+Belgium,BEL,1991,6.235,0.0,neet,Male
+Belgium,BEL,1992,6.199,0.0,neet,Male
+Belgium,BEL,1993,8.405,0.0,neet,Male
+Belgium,BEL,1994,9.416,0.0,neet,Male
+Belgium,BEL,1995,8.363,0.0,neet,Male
+Belgium,BEL,1996,7.639,0.0,neet,Male
+Belgium,BEL,1997,7.387,0.0,neet,Male
+Belgium,BEL,1998,12.241,0.0,neet,Male
+Belgium,BEL,1999,11.121,0.0,neet,Male
+Belgium,BEL,2000,7.509,0.0,neet,Male
+Belgium,BEL,2001,7.71,0.0,neet,Male
+Belgium,BEL,2002,9.429,0.0,neet,Male
+Belgium,BEL,2003,9.67,0.0,neet,Male
+Belgium,BEL,2004,8.278,0.0,neet,Male
+Belgium,BEL,2005,12.488,0.0,neet,Male
+Belgium,BEL,2006,10.161,0.0,neet,Male
+Belgium,BEL,2007,10.187,0.0,neet,Male
+Belgium,BEL,2008,9.194,0.0,neet,Male
+Belgium,BEL,2009,10.492,0.0,neet,Male
+Belgium,BEL,2010,10.786,0.0,neet,Male
+Belgium,BEL,2011,11.609,0.0,neet,Male
+Belgium,BEL,2012,12.505,0.0,neet,Male
+Belgium,BEL,2013,13.243,0.0,neet,Male
+Belgium,BEL,2014,12.584,0.0,neet,Male
+Belgium,BEL,2015,12.537,0.0,neet,Male
+Belgium,BEL,2016,10.055,0.0,neet,Male
+Belgium,BEL,2017,10.265,0.0,neet,Male
+Belgium,BEL,2018,9.59,0.0,neet,Male
+Belgium,BEL,2019,9.762,0.0,neet,Male
+Belgium,BEL,2020,10.445,0.0,neet,Male
+Belgium,BEL,2021,7.602,0.0,neet,Male
+Belgium,BEL,2022,7.869,0.0,neet,Male
+Belgium,BEL,2023,7.962,0.0,neet,Male
+Belgium,BEL,2024,8.892,0.0,neet,Male
+Belgium,BEL,2025,8.166,0.0,neet,Male
+Belize,BLZ,2012,10.141,0.0,neet,Male
+Belize,BLZ,2013,14.108,1.0,neet,Male
+Belize,BLZ,2014,14.704,0.0,neet,Male
+Belize,BLZ,2015,14.016,0.0,neet,Male
+Belize,BLZ,2016,15.033,0.0,neet,Male
+Belize,BLZ,2017,14.854,0.0,neet,Male
+Belize,BLZ,2018,13.508,0.0,neet,Male
+Belize,BLZ,2019,14.698,0.0,neet,Male
+Belize,BLZ,2024,13.665,0.0,neet,Male
+Belize,BLZ,2025,14.599,0.0,neet,Male
+Benin,BEN,2011,10.892,0.0,neet,Male
+Benin,BEN,2013,11.2,0.0,neet,Male
+Benin,BEN,2019,12.982,0.0,neet,Male
+Benin,BEN,2022,11.766,0.0,neet,Male
+Bermuda,BMU,2010,8.18,0.0,neet,Male
+Bhutan,BTN,2018,11.511,0.0,neet,Male
+Bhutan,BTN,2019,7.804,0.0,neet,Male
+Bhutan,BTN,2020,8.148,0.0,neet,Male
+Bhutan,BTN,2021,6.932,0.0,neet,Male
+Bhutan,BTN,2022,14.351,0.0,neet,Male
+Bhutan,BTN,2023,16.917,0.0,neet,Male
+Bhutan,BTN,2024,17.594,0.0,neet,Male
+Bhutan,BTN,2025,12.575,0.0,neet,Male
+"Bolivia, Plurinational State of",BOL,1989,9.236,0.0,neet,Male
+"Bolivia, Plurinational State of",BOL,1990,7.633,0.0,neet,Male
+"Bolivia, Plurinational State of",BOL,1991,5.296,0.0,neet,Male
+"Bolivia, Plurinational State of",BOL,1992,5.175,0.0,neet,Male
+"Bolivia, Plurinational State of",BOL,1993,5.948,0.0,neet,Male
+"Bolivia, Plurinational State of",BOL,1994,3.95,0.0,neet,Male
+"Bolivia, Plurinational State of",BOL,1995,3.618,0.0,neet,Male
+"Bolivia, Plurinational State of",BOL,1999,6.197,0.0,neet,Male
+"Bolivia, Plurinational State of",BOL,2000,5.609,0.0,neet,Male
+"Bolivia, Plurinational State of",BOL,2001,14.867,0.0,neet,Male
+"Bolivia, Plurinational State of",BOL,2002,12.255,0.0,neet,Male
+"Bolivia, Plurinational State of",BOL,2004,5.441,1.0,neet,Male
+"Bolivia, Plurinational State of",BOL,2005,5.458,1.0,neet,Male
+"Bolivia, Plurinational State of",BOL,2006,3.855,0.0,neet,Male
+"Bolivia, Plurinational State of",BOL,2007,4.115,0.0,neet,Male
+"Bolivia, Plurinational State of",BOL,2008,4.005,0.0,neet,Male
+"Bolivia, Plurinational State of",BOL,2009,3.299,0.0,neet,Male
+"Bolivia, Plurinational State of",BOL,2011,4.122,0.0,neet,Male
+"Bolivia, Plurinational State of",BOL,2012,3.418,0.0,neet,Male
+"Bolivia, Plurinational State of",BOL,2013,4.12,0.0,neet,Male
+"Bolivia, Plurinational State of",BOL,2014,3.756,0.0,neet,Male
+"Bolivia, Plurinational State of",BOL,2015,6.785,0.0,neet,Male
+"Bolivia, Plurinational State of",BOL,2016,4.704,0.0,neet,Male
+"Bolivia, Plurinational State of",BOL,2017,5.014,0.0,neet,Male
+"Bolivia, Plurinational State of",BOL,2018,4.108,0.0,neet,Male
+"Bolivia, Plurinational State of",BOL,2019,6.413,0.0,neet,Male
+"Bolivia, Plurinational State of",BOL,2020,9.434,0.0,neet,Male
+"Bolivia, Plurinational State of",BOL,2021,6.939,1.0,neet,Male
+"Bolivia, Plurinational State of",BOL,2022,5.665,0.0,neet,Male
+"Bolivia, Plurinational State of",BOL,2023,5.656,0.0,neet,Male
+"Bolivia, Plurinational State of",BOL,2024,4.938,0.0,neet,Male
+"Bolivia, Plurinational State of",BOL,2025,4.548,0.0,neet,Male
+Bosnia and Herzegovina,BIH,2001,30.426,0.0,neet,Male
+Bosnia and Herzegovina,BIH,2006,34.744,1.0,neet,Male
+Bosnia and Herzegovina,BIH,2007,32.239,0.0,neet,Male
+Bosnia and Herzegovina,BIH,2008,26.163,0.0,neet,Male
+Bosnia and Herzegovina,BIH,2009,26.836,0.0,neet,Male
+Bosnia and Herzegovina,BIH,2010,28.847,0.0,neet,Male
+Bosnia and Herzegovina,BIH,2011,29.786,0.0,neet,Male
+Bosnia and Herzegovina,BIH,2012,31.186,0.0,neet,Male
+Bosnia and Herzegovina,BIH,2013,28.235,0.0,neet,Male
+Bosnia and Herzegovina,BIH,2014,29.052,0.0,neet,Male
+Bosnia and Herzegovina,BIH,2015,29.944,0.0,neet,Male
+Bosnia and Herzegovina,BIH,2016,28.598,0.0,neet,Male
+Bosnia and Herzegovina,BIH,2017,25.857,0.0,neet,Male
+Bosnia and Herzegovina,BIH,2018,23.006,0.0,neet,Male
+Bosnia and Herzegovina,BIH,2019,22.501,0.0,neet,Male
+Bosnia and Herzegovina,BIH,2020,20.412,1.0,neet,Male
+Bosnia and Herzegovina,BIH,2021,18.773,1.0,neet,Male
+Bosnia and Herzegovina,BIH,2022,17.193,1.0,neet,Male
+Bosnia and Herzegovina,BIH,2023,16.909,1.0,neet,Male
+Bosnia and Herzegovina,BIH,2024,14.742,0.0,neet,Male
+Bosnia and Herzegovina,BIH,2025,15.562,0.0,neet,Male
+Botswana,BWA,1996,38.313,1.0,neet,Male
+Botswana,BWA,2006,36.075,0.0,neet,Male
+Botswana,BWA,2009,28.785,0.0,neet,Male
+Botswana,BWA,2019,29.193,1.0,neet,Male
+Botswana,BWA,2020,35.063,0.0,neet,Male
+Botswana,BWA,2021,30.12,0.0,neet,Male
+Botswana,BWA,2022,33.705,0.0,neet,Male
+Botswana,BWA,2023,34.76,0.0,neet,Male
+Botswana,BWA,2024,37.794,0.0,neet,Male
+Brazil,BRA,1989,8.456,0.0,neet,Male
+Brazil,BRA,1990,9.6,0.0,neet,Male
+Brazil,BRA,1992,10.796,0.0,neet,Male
+Brazil,BRA,1995,10.613,1.0,neet,Male
+Brazil,BRA,1996,11.89,0.0,neet,Male
+Brazil,BRA,1997,11.266,0.0,neet,Male
+Brazil,BRA,1998,11.264,0.0,neet,Male
+Brazil,BRA,1999,11.286,0.0,neet,Male
+Brazil,BRA,2001,11.354,0.0,neet,Male
+Brazil,BRA,2002,11.934,0.0,neet,Male
+Brazil,BRA,2003,11.891,0.0,neet,Male
+Brazil,BRA,2004,11.66,0.0,neet,Male
+Brazil,BRA,2005,11.821,0.0,neet,Male
+Brazil,BRA,2006,12.032,0.0,neet,Male
+Brazil,BRA,2007,12.143,0.0,neet,Male
+Brazil,BRA,2008,11.885,0.0,neet,Male
+Brazil,BRA,2009,12.36,0.0,neet,Male
+Brazil,BRA,2011,13.015,0.0,neet,Male
+Brazil,BRA,2012,13.966,1.0,neet,Male
+Brazil,BRA,2013,14.484,0.0,neet,Male
+Brazil,BRA,2014,14.318,0.0,neet,Male
+Brazil,BRA,2015,15.74,0.0,neet,Male
+Brazil,BRA,2016,18.125,0.0,neet,Male
+Brazil,BRA,2017,19.362,0.0,neet,Male
+Brazil,BRA,2018,19.302,0.0,neet,Male
+Brazil,BRA,2019,18.643,0.0,neet,Male
+Brazil,BRA,2020,20.879,0.0,neet,Male
+Brazil,BRA,2021,18.627,0.0,neet,Male
+Brazil,BRA,2022,16.25,0.0,neet,Male
+Brazil,BRA,2023,15.927,0.0,neet,Male
+Brazil,BRA,2024,14.509,0.0,neet,Male
+Brazil,BRA,2025,14.639,0.0,neet,Male
+Brunei Darussalam,BRN,2014,15.398,1.0,neet,Male
+Brunei Darussalam,BRN,2017,19.986,0.0,neet,Male
+Brunei Darussalam,BRN,2018,18.627,0.0,neet,Male
+Brunei Darussalam,BRN,2019,18.603,0.0,neet,Male
+Brunei Darussalam,BRN,2020,20.3,0.0,neet,Male
+Brunei Darussalam,BRN,2021,17.494,0.0,neet,Male
+Brunei Darussalam,BRN,2022,19.191,0.0,neet,Male
+Brunei Darussalam,BRN,2023,14.356,0.0,neet,Male
+Brunei Darussalam,BRN,2024,16.345,0.0,neet,Male
+Brunei Darussalam,BRN,2025,17.382,0.0,neet,Male
+Bulgaria,BGR,2001,29.557,0.0,neet,Male
+Bulgaria,BGR,2002,28.147,0.0,neet,Male
+Bulgaria,BGR,2003,27.519,0.0,neet,Male
+Bulgaria,BGR,2004,22.905,0.0,neet,Male
+Bulgaria,BGR,2005,23.659,0.0,neet,Male
+Bulgaria,BGR,2006,19.894,0.0,neet,Male
+Bulgaria,BGR,2007,17.726,0.0,neet,Male
+Bulgaria,BGR,2008,14.964,0.0,neet,Male
+Bulgaria,BGR,2009,17.433,0.0,neet,Male
+Bulgaria,BGR,2010,20.565,0.0,neet,Male
+Bulgaria,BGR,2011,22.417,0.0,neet,Male
+Bulgaria,BGR,2012,21.715,0.0,neet,Male
+Bulgaria,BGR,2013,21.267,0.0,neet,Male
+Bulgaria,BGR,2014,19.534,0.0,neet,Male
+Bulgaria,BGR,2015,17.799,0.0,neet,Male
+Bulgaria,BGR,2016,16.831,0.0,neet,Male
+Bulgaria,BGR,2017,13.745,0.0,neet,Male
+Bulgaria,BGR,2018,11.995,0.0,neet,Male
+Bulgaria,BGR,2019,13.301,0.0,neet,Male
+Bulgaria,BGR,2020,14.166,0.0,neet,Male
+Bulgaria,BGR,2021,13.212,0.0,neet,Male
+Bulgaria,BGR,2022,11.286,0.0,neet,Male
+Bulgaria,BGR,2023,11.458,0.0,neet,Male
+Bulgaria,BGR,2024,9.853,0.0,neet,Male
+Bulgaria,BGR,2025,10.86,0.0,neet,Male
+Burkina Faso,BFA,2006,10.424,0.0,neet,Male
+Burkina Faso,BFA,2018,30.454,0.0,neet,Male
+Burkina Faso,BFA,2019,8.401,0.0,neet,Male
+Burkina Faso,BFA,2022,11.201,0.0,neet,Male
+Burkina Faso,BFA,2023,27.038,0.0,neet,Male
+Burkina Faso,BFA,2024,15.84,0.0,neet,Male
+Burkina Faso,BFA,2025,18.885,0.0,neet,Male
+Burundi,BDI,2006,10.614,0.0,neet,Male
+Burundi,BDI,2014,5.176,0.0,neet,Male
+Burundi,BDI,2017,6.44,0.0,neet,Male
+Burundi,BDI,2020,11.458,0.0,neet,Male
+Cambodia,KHM,1996,3.826,0.0,neet,Male
+Cambodia,KHM,1997,7.441,0.0,neet,Male
+Cambodia,KHM,1998,16.71,0.0,neet,Male
+Cambodia,KHM,1999,3.786,0.0,neet,Male
+Cambodia,KHM,2000,7.045,1.0,neet,Male
+Cambodia,KHM,2001,3.926,0.0,neet,Male
+Cambodia,KHM,2003,6.997,0.0,neet,Male
+Cambodia,KHM,2007,4.44,1.0,neet,Male
+Cambodia,KHM,2008,4.358,0.0,neet,Male
+Cambodia,KHM,2009,3.67,0.0,neet,Male
+Cambodia,KHM,2010,2.588,0.0,neet,Male
+Cambodia,KHM,2011,2.711,0.0,neet,Male
+Cambodia,KHM,2012,10.263,1.0,neet,Male
+Cambodia,KHM,2013,2.51,0.0,neet,Male
+Cambodia,KHM,2014,3.096,0.0,neet,Male
+Cambodia,KHM,2015,2.567,0.0,neet,Male
+Cambodia,KHM,2016,2.984,0.0,neet,Male
+Cambodia,KHM,2017,3.328,0.0,neet,Male
+Cambodia,KHM,2019,10.043,1.0,neet,Male
+Cambodia,KHM,2020,4.101,0.0,neet,Male
+Cambodia,KHM,2021,4.27,0.0,neet,Male
+Cambodia,KHM,2023,4.333,0.0,neet,Male
+Cambodia,KHM,2025,8.251,0.0,neet,Male
+Cameroon,CMR,2005,41.068,0.0,neet,Male
+Cameroon,CMR,2007,6.017,1.0,neet,Male
+Cameroon,CMR,2010,4.68,0.0,neet,Male
+Cameroon,CMR,2014,10.537,0.0,neet,Male
+Cameroon,CMR,2021,14.703,0.0,neet,Male
+Canada,CAN,1976,14.616,1.0,neet,Male
+Canada,CAN,1977,15.548,0.0,neet,Male
+Canada,CAN,1978,15.322,0.0,neet,Male
+Canada,CAN,1979,14.146,0.0,neet,Male
+Canada,CAN,1980,14.668,0.0,neet,Male
+Canada,CAN,1981,14.65,0.0,neet,Male
+Canada,CAN,1982,20.004,0.0,neet,Male
+Canada,CAN,1983,20.256,0.0,neet,Male
+Canada,CAN,1984,18.111,0.0,neet,Male
+Canada,CAN,1985,16.51,0.0,neet,Male
+Canada,CAN,1986,15.665,0.0,neet,Male
+Canada,CAN,1987,14.033,0.0,neet,Male
+Canada,CAN,1988,12.815,0.0,neet,Male
+Canada,CAN,1989,12.297,0.0,neet,Male
+Canada,CAN,1990,13.764,0.0,neet,Male
+Canada,CAN,1991,16.53,0.0,neet,Male
+Canada,CAN,1992,16.868,0.0,neet,Male
+Canada,CAN,1993,16.644,0.0,neet,Male
+Canada,CAN,1994,15.8,0.0,neet,Male
+Canada,CAN,1995,14.972,0.0,neet,Male
+Canada,CAN,1996,15.222,0.0,neet,Male
+Canada,CAN,1997,14.439,0.0,neet,Male
+Canada,CAN,1998,14.396,0.0,neet,Male
+Canada,CAN,1999,13.465,0.0,neet,Male
+Canada,CAN,2000,13.151,0.0,neet,Male
+Canada,CAN,2001,12.922,0.0,neet,Male
+Canada,CAN,2002,12.972,0.0,neet,Male
+Canada,CAN,2003,13.444,0.0,neet,Male
+Canada,CAN,2004,13.132,0.0,neet,Male
+Canada,CAN,2005,12.788,0.0,neet,Male
+Canada,CAN,2006,12.403,0.0,neet,Male
+Canada,CAN,2007,11.596,0.0,neet,Male
+Canada,CAN,2008,12.546,0.0,neet,Male
+Canada,CAN,2009,14.981,0.0,neet,Male
+Canada,CAN,2010,14.409,0.0,neet,Male
+Canada,CAN,2011,13.486,0.0,neet,Male
+Canada,CAN,2012,13.767,0.0,neet,Male
+Canada,CAN,2013,13.258,0.0,neet,Male
+Canada,CAN,2014,14.302,0.0,neet,Male
+Canada,CAN,2015,13.892,0.0,neet,Male
+Canada,CAN,2016,13.626,0.0,neet,Male
+Canada,CAN,2017,12.542,0.0,neet,Male
+Canada,CAN,2018,12.735,0.0,neet,Male
+Canada,CAN,2019,12.812,0.0,neet,Male
+Canada,CAN,2020,18.997,0.0,neet,Male
+Canada,CAN,2021,14.165,0.0,neet,Male
+Canada,CAN,2022,12.841,0.0,neet,Male
+Canada,CAN,2023,12.508,0.0,neet,Male
+Canada,CAN,2024,14.01,0.0,neet,Male
+Canada,CAN,2025,13.917,0.0,neet,Male
+Cape Verde,CPV,2009,35.131,0.0,neet,Male
+Cape Verde,CPV,2017,29.9,0.0,neet,Male
+Cape Verde,CPV,2018,27.68,0.0,neet,Male
+Cape Verde,CPV,2019,27.1,0.0,neet,Male
+Chad,TCD,2018,24.814,0.0,neet,Male
+Chad,TCD,2022,32.979,0.0,neet,Male
+Chile,CHL,1990,15.711,1.0,neet,Male
+Chile,CHL,1992,12.34,0.0,neet,Male
+Chile,CHL,1994,13.509,0.0,neet,Male
+Chile,CHL,1996,11.604,0.0,neet,Male
+Chile,CHL,1998,15.736,0.0,neet,Male
+Chile,CHL,2000,17.553,0.0,neet,Male
+Chile,CHL,2003,14.018,0.0,neet,Male
+Chile,CHL,2006,14.431,0.0,neet,Male
+Chile,CHL,2009,18.683,0.0,neet,Male
+Chile,CHL,2010,14.714,1.0,neet,Male
+Chile,CHL,2011,14.023,0.0,neet,Male
+Chile,CHL,2012,13.518,0.0,neet,Male
+Chile,CHL,2013,14.044,0.0,neet,Male
+Chile,CHL,2014,14.361,0.0,neet,Male
+Chile,CHL,2015,15.075,0.0,neet,Male
+Chile,CHL,2016,14.029,0.0,neet,Male
+Chile,CHL,2017,14.928,0.0,neet,Male
+Chile,CHL,2020,17.907,1.0,neet,Male
+Chile,CHL,2021,13.485,0.0,neet,Male
+Chile,CHL,2022,12.849,0.0,neet,Male
+Chile,CHL,2023,13.986,0.0,neet,Male
+Chile,CHL,2024,12.607,0.0,neet,Male
+Chile,CHL,2025,12.473,0.0,neet,Male
+China,CHN,2000,10.948,0.0,neet,Male
+Colombia,COL,2002,19.693,0.0,neet,Male
+Colombia,COL,2003,18.153,0.0,neet,Male
+Colombia,COL,2004,18.515,0.0,neet,Male
+Colombia,COL,2005,16.906,0.0,neet,Male
+Colombia,COL,2007,16.888,1.0,neet,Male
+Colombia,COL,2008,15.764,0.0,neet,Male
+Colombia,COL,2009,15.42,0.0,neet,Male
+Colombia,COL,2010,14.9,1.0,neet,Male
+Colombia,COL,2011,14.448,0.0,neet,Male
+Colombia,COL,2012,14.074,0.0,neet,Male
+Colombia,COL,2013,13.951,0.0,neet,Male
+Colombia,COL,2014,13.76,0.0,neet,Male
+Colombia,COL,2015,12.778,0.0,neet,Male
+Colombia,COL,2016,13.66,0.0,neet,Male
+Colombia,COL,2017,13.869,0.0,neet,Male
+Colombia,COL,2018,14.827,0.0,neet,Male
+Colombia,COL,2019,16.106,0.0,neet,Male
+Colombia,COL,2021,18.743,0.0,neet,Male
+Colombia,COL,2022,17.306,1.0,neet,Male
+Colombia,COL,2023,16.648,0.0,neet,Male
+Colombia,COL,2024,16.621,0.0,neet,Male
+Colombia,COL,2025,15.024,0.0,neet,Male
+Comoros,COM,2004,32.926,0.0,neet,Male
+Comoros,COM,2014,21.353,0.0,neet,Male
+Comoros,COM,2021,19.606,0.0,neet,Male
+Congo,COG,2005,26.443,1.0,neet,Male
+Congo,COG,2009,21.576,1.0,neet,Male
+"Congo, Democratic Republic of the",COD,2005,13.502,1.0,neet,Male
+"Congo, Democratic Republic of the",COD,2012,16.431,1.0,neet,Male
+"Congo, Democratic Republic of the",COD,2020,28.66,0.0,neet,Male
+Cook Islands,COK,2016,15.216,1.0,neet,Male
+Cook Islands,COK,2019,8.329,0.0,neet,Male
+Cook Islands,COK,2023,22.655,0.0,neet,Male
+Costa Rica,CRI,2001,12.047,1.0,neet,Male
+Costa Rica,CRI,2002,11.535,0.0,neet,Male
+Costa Rica,CRI,2003,12.448,0.0,neet,Male
+Costa Rica,CRI,2004,10.589,0.0,neet,Male
+Costa Rica,CRI,2005,9.346,0.0,neet,Male
+Costa Rica,CRI,2006,10.13,0.0,neet,Male
+Costa Rica,CRI,2007,8.633,0.0,neet,Male
+Costa Rica,CRI,2008,9.594,0.0,neet,Male
+Costa Rica,CRI,2009,12.751,1.0,neet,Male
+Costa Rica,CRI,2010,13.677,0.0,neet,Male
+Costa Rica,CRI,2011,15.587,1.0,neet,Male
+Costa Rica,CRI,2012,12.752,0.0,neet,Male
+Costa Rica,CRI,2013,12.844,0.0,neet,Male
+Costa Rica,CRI,2014,13.869,0.0,neet,Male
+Costa Rica,CRI,2015,13.294,0.0,neet,Male
+Costa Rica,CRI,2016,15.898,0.0,neet,Male
+Costa Rica,CRI,2017,15.486,0.0,neet,Male
+Costa Rica,CRI,2018,14.387,0.0,neet,Male
+Costa Rica,CRI,2019,14.41,0.0,neet,Male
+Costa Rica,CRI,2020,16.403,0.0,neet,Male
+Costa Rica,CRI,2021,16.023,0.0,neet,Male
+Costa Rica,CRI,2022,13.596,0.0,neet,Male
+Costa Rica,CRI,2023,18.58,0.0,neet,Male
+Costa Rica,CRI,2024,15.61,0.0,neet,Male
+Costa Rica,CRI,2025,16.517,0.0,neet,Male
+Croatia,HRV,2002,19.248,0.0,neet,Male
+Croatia,HRV,2003,18.877,0.0,neet,Male
+Croatia,HRV,2004,15.697,0.0,neet,Male
+Croatia,HRV,2005,17.361,0.0,neet,Male
+Croatia,HRV,2006,13.901,0.0,neet,Male
+Croatia,HRV,2007,12.401,0.0,neet,Male
+Croatia,HRV,2008,11.249,0.0,neet,Male
+Croatia,HRV,2009,13.512,0.0,neet,Male
+Croatia,HRV,2010,17.141,0.0,neet,Male
+Croatia,HRV,2011,17.759,0.0,neet,Male
+Croatia,HRV,2012,18.066,0.0,neet,Male
+Croatia,HRV,2013,20.604,0.0,neet,Male
+Croatia,HRV,2014,21.422,0.0,neet,Male
+Croatia,HRV,2015,20.433,0.0,neet,Male
+Croatia,HRV,2016,18.817,0.0,neet,Male
+Croatia,HRV,2017,15.469,0.0,neet,Male
+Croatia,HRV,2018,12.881,0.0,neet,Male
+Croatia,HRV,2019,11.981,0.0,neet,Male
+Croatia,HRV,2020,12.176,0.0,neet,Male
+Croatia,HRV,2021,11.817,0.0,neet,Male
+Croatia,HRV,2022,11.61,0.0,neet,Male
+Croatia,HRV,2023,10.07,0.0,neet,Male
+Croatia,HRV,2024,8.406,0.0,neet,Male
+Croatia,HRV,2025,9.739,0.0,neet,Male
+Curaçao,CUW,2018,4.52,0.0,neet,Male
+Curaçao,CUW,2020,18.81,0.0,neet,Male
+Cyprus,CYP,1999,10.491,1.0,neet,Male
+Cyprus,CYP,2000,5.666,0.0,neet,Male
+Cyprus,CYP,2001,4.585,0.0,neet,Male
+Cyprus,CYP,2002,6.038,0.0,neet,Male
+Cyprus,CYP,2003,6.274,0.0,neet,Male
+Cyprus,CYP,2004,18.049,0.0,neet,Male
+Cyprus,CYP,2005,17.276,0.0,neet,Male
+Cyprus,CYP,2006,10.16,0.0,neet,Male
+Cyprus,CYP,2007,8.327,0.0,neet,Male
+Cyprus,CYP,2008,8.189,0.0,neet,Male
+Cyprus,CYP,2009,8.592,0.0,neet,Male
+Cyprus,CYP,2010,10.392,0.0,neet,Male
+Cyprus,CYP,2011,15.143,0.0,neet,Male
+Cyprus,CYP,2012,17.786,0.0,neet,Male
+Cyprus,CYP,2013,20.586,0.0,neet,Male
+Cyprus,CYP,2014,18.987,0.0,neet,Male
+Cyprus,CYP,2015,15.931,0.0,neet,Male
+Cyprus,CYP,2016,15.018,0.0,neet,Male
+Cyprus,CYP,2017,16.15,0.0,neet,Male
+Cyprus,CYP,2018,14.814,0.0,neet,Male
+Cyprus,CYP,2019,14.222,0.0,neet,Male
+Cyprus,CYP,2020,15.298,0.0,neet,Male
+Cyprus,CYP,2021,13.846,0.0,neet,Male
+Cyprus,CYP,2022,13.172,0.0,neet,Male
+Cyprus,CYP,2023,12.68,0.0,neet,Male
+Cyprus,CYP,2024,11.696,0.0,neet,Male
+Cyprus,CYP,2025,8.727,0.0,neet,Male
+Czechia,CZE,2001,59.628,0.0,neet,Male
+Czechia,CZE,2002,11.402,0.0,neet,Male
+Czechia,CZE,2003,11.22,0.0,neet,Male
+Czechia,CZE,2004,11.929,0.0,neet,Male
+Czechia,CZE,2005,11.304,0.0,neet,Male
+Czechia,CZE,2006,7.601,0.0,neet,Male
+Czechia,CZE,2007,5.008,0.0,neet,Male
+Czechia,CZE,2008,4.888,0.0,neet,Male
+Czechia,CZE,2009,7.317,0.0,neet,Male
+Czechia,CZE,2010,7.661,0.0,neet,Male
+Czechia,CZE,2011,7.573,0.0,neet,Male
+Czechia,CZE,2012,8.425,0.0,neet,Male
+Czechia,CZE,2013,7.909,0.0,neet,Male
+Czechia,CZE,2014,6.674,0.0,neet,Male
+Czechia,CZE,2015,5.769,0.0,neet,Male
+Czechia,CZE,2016,5.667,0.0,neet,Male
+Czechia,CZE,2017,4.48,0.0,neet,Male
+Czechia,CZE,2018,3.627,0.0,neet,Male
+Czechia,CZE,2019,3.41,0.0,neet,Male
+Czechia,CZE,2020,4.333,0.0,neet,Male
+Czechia,CZE,2021,4.896,0.0,neet,Male
+Czechia,CZE,2022,5.877,0.0,neet,Male
+Czechia,CZE,2023,4.419,0.0,neet,Male
+Czechia,CZE,2024,3.27,0.0,neet,Male
+Czechia,CZE,2025,4.1,0.0,neet,Male
+Côte d'Ivoire,CIV,2012,16.668,1.0,neet,Male
+Côte d'Ivoire,CIV,2013,10.099,0.0,neet,Male
+Côte d'Ivoire,CIV,2016,13.636,0.0,neet,Male
+Côte d'Ivoire,CIV,2017,25.359,0.0,neet,Male
+Côte d'Ivoire,CIV,2019,11.878,0.0,neet,Male
+Côte d'Ivoire,CIV,2022,12.86,0.0,neet,Male
+Denmark,DNK,1983,11.748,0.0,neet,Male
+Denmark,DNK,1984,9.439,0.0,neet,Male
+Denmark,DNK,1985,7.721,0.0,neet,Male
+Denmark,DNK,1986,6.4,0.0,neet,Male
+Denmark,DNK,1987,6.487,0.0,neet,Male
+Denmark,DNK,1988,6.995,0.0,neet,Male
+Denmark,DNK,1989,7.565,0.0,neet,Male
+Denmark,DNK,1990,7.668,0.0,neet,Male
+Denmark,DNK,1991,7.281,0.0,neet,Male
+Denmark,DNK,1992,10.196,0.0,neet,Male
+Denmark,DNK,1993,12.894,0.0,neet,Male
+Denmark,DNK,1994,5.403,0.0,neet,Male
+Denmark,DNK,1995,3.705,0.0,neet,Male
+Denmark,DNK,1996,8.02,0.0,neet,Male
+Denmark,DNK,1997,5.493,0.0,neet,Male
+Denmark,DNK,1998,3.718,0.0,neet,Male
+Denmark,DNK,1999,5.142,0.0,neet,Male
+Denmark,DNK,2000,3.919,0.0,neet,Male
+Denmark,DNK,2001,4.241,0.0,neet,Male
+Denmark,DNK,2002,4.579,0.0,neet,Male
+Denmark,DNK,2003,5.915,0.0,neet,Male
+Denmark,DNK,2004,4.952,0.0,neet,Male
+Denmark,DNK,2005,3.595,0.0,neet,Male
+Denmark,DNK,2006,3.449,0.0,neet,Male
+Denmark,DNK,2007,4.787,0.0,neet,Male
+Denmark,DNK,2008,5.3,0.0,neet,Male
+Denmark,DNK,2009,7.032,0.0,neet,Male
+Denmark,DNK,2010,7.483,0.0,neet,Male
+Denmark,DNK,2011,7.194,0.0,neet,Male
+Denmark,DNK,2012,7.36,0.0,neet,Male
+Denmark,DNK,2013,6.893,0.0,neet,Male
+Denmark,DNK,2014,6.804,0.0,neet,Male
+Denmark,DNK,2015,7.13,0.0,neet,Male
+Denmark,DNK,2016,7.497,0.0,neet,Male
+Denmark,DNK,2017,7.532,0.0,neet,Male
+Denmark,DNK,2018,7.761,0.0,neet,Male
+Denmark,DNK,2019,7.987,0.0,neet,Male
+Denmark,DNK,2020,7.714,0.0,neet,Male
+Denmark,DNK,2021,7.075,0.0,neet,Male
+Denmark,DNK,2022,6.559,0.0,neet,Male
+Denmark,DNK,2023,7.28,0.0,neet,Male
+Denmark,DNK,2024,6.606,0.0,neet,Male
+Denmark,DNK,2025,7.691,1.0,neet,Male
+Djibouti,DJI,2017,47.691,1.0,neet,Male
+Djibouti,DJI,2025,38.6,0.0,neet,Male
+Dominican Republic,DOM,2000,10.995,1.0,neet,Male
+Dominican Republic,DOM,2001,12.479,0.0,neet,Male
+Dominican Republic,DOM,2002,12.704,0.0,neet,Male
+Dominican Republic,DOM,2003,13.11,0.0,neet,Male
+Dominican Republic,DOM,2004,12.447,0.0,neet,Male
+Dominican Republic,DOM,2005,14.295,0.0,neet,Male
+Dominican Republic,DOM,2006,12.881,0.0,neet,Male
+Dominican Republic,DOM,2007,12.844,0.0,neet,Male
+Dominican Republic,DOM,2008,12.705,0.0,neet,Male
+Dominican Republic,DOM,2009,15.575,0.0,neet,Male
+Dominican Republic,DOM,2010,14.525,0.0,neet,Male
+Dominican Republic,DOM,2011,14.993,0.0,neet,Male
+Dominican Republic,DOM,2012,15.506,0.0,neet,Male
+Dominican Republic,DOM,2013,15.012,0.0,neet,Male
+Dominican Republic,DOM,2014,12.901,0.0,neet,Male
+Dominican Republic,DOM,2015,19.537,1.0,neet,Male
+Dominican Republic,DOM,2016,19.203,0.0,neet,Male
+Dominican Republic,DOM,2017,18.27,0.0,neet,Male
+Dominican Republic,DOM,2018,18.104,0.0,neet,Male
+Dominican Republic,DOM,2019,18.775,0.0,neet,Male
+Dominican Republic,DOM,2020,31.085,1.0,neet,Male
+Dominican Republic,DOM,2021,21.117,0.0,neet,Male
+Dominican Republic,DOM,2022,21.452,0.0,neet,Male
+Dominican Republic,DOM,2023,20.671,0.0,neet,Male
+Dominican Republic,DOM,2024,20.659,0.0,neet,Male
+Dominican Republic,DOM,2025,19.93,0.0,neet,Male
+Ecuador,ECU,2000,10.405,1.0,neet,Male
+Ecuador,ECU,2001,8.801,1.0,neet,Male
+Ecuador,ECU,2003,11.876,0.0,neet,Male
+Ecuador,ECU,2004,9.486,0.0,neet,Male
+Ecuador,ECU,2005,7.907,0.0,neet,Male
+Ecuador,ECU,2006,7.574,1.0,neet,Male
+Ecuador,ECU,2007,7.668,0.0,neet,Male
+Ecuador,ECU,2008,7.853,0.0,neet,Male
+Ecuador,ECU,2009,8.602,0.0,neet,Male
+Ecuador,ECU,2010,8.196,0.0,neet,Male
+Ecuador,ECU,2011,8.317,0.0,neet,Male
+Ecuador,ECU,2012,9.128,1.0,neet,Male
+Ecuador,ECU,2013,9.375,0.0,neet,Male
+Ecuador,ECU,2014,10.808,0.0,neet,Male
+Ecuador,ECU,2015,10.5,0.0,neet,Male
+Ecuador,ECU,2016,10.236,0.0,neet,Male
+Ecuador,ECU,2017,9.267,0.0,neet,Male
+Ecuador,ECU,2018,9.826,0.0,neet,Male
+Ecuador,ECU,2019,9.965,0.0,neet,Male
+Ecuador,ECU,2021,10.592,0.0,neet,Male
+Ecuador,ECU,2022,10.547,0.0,neet,Male
+Ecuador,ECU,2023,11.288,0.0,neet,Male
+Ecuador,ECU,2024,11.091,0.0,neet,Male
+Ecuador,ECU,2025,10.026,0.0,neet,Male
+Egypt,EGY,2008,15.679,1.0,neet,Male
+Egypt,EGY,2009,16.197,0.0,neet,Male
+Egypt,EGY,2010,15.795,0.0,neet,Male
+Egypt,EGY,2011,17.954,0.0,neet,Male
+Egypt,EGY,2012,19.614,0.0,neet,Male
+Egypt,EGY,2013,17.921,0.0,neet,Male
+Egypt,EGY,2014,17.026,0.0,neet,Male
+Egypt,EGY,2015,19.762,0.0,neet,Male
+Egypt,EGY,2016,19.879,1.0,neet,Male
+Egypt,EGY,2017,19.583,0.0,neet,Male
+Egypt,EGY,2018,18.599,0.0,neet,Male
+Egypt,EGY,2019,16.438,0.0,neet,Male
+Egypt,EGY,2020,17.178,0.0,neet,Male
+Egypt,EGY,2021,16.749,0.0,neet,Male
+Egypt,EGY,2022,15.833,0.0,neet,Male
+Egypt,EGY,2023,14.616,0.0,neet,Male
+Egypt,EGY,2024,14.761,1.0,neet,Male
+El Salvador,SLV,2009,15.45,0.0,neet,Male
+El Salvador,SLV,2010,13.594,1.0,neet,Male
+El Salvador,SLV,2011,12.882,0.0,neet,Male
+El Salvador,SLV,2012,12.28,0.0,neet,Male
+El Salvador,SLV,2013,12.758,0.0,neet,Male
+El Salvador,SLV,2014,16.129,0.0,neet,Male
+El Salvador,SLV,2015,15.549,0.0,neet,Male
+El Salvador,SLV,2016,15.394,0.0,neet,Male
+El Salvador,SLV,2017,14.914,0.0,neet,Male
+El Salvador,SLV,2018,14.522,0.0,neet,Male
+El Salvador,SLV,2019,14.902,0.0,neet,Male
+El Salvador,SLV,2020,14.542,0.0,neet,Male
+El Salvador,SLV,2021,14.056,0.0,neet,Male
+El Salvador,SLV,2022,12.374,0.0,neet,Male
+El Salvador,SLV,2023,11.49,0.0,neet,Male
+El Salvador,SLV,2024,11.136,0.0,neet,Male
+El Salvador,SLV,2025,9.646,0.0,neet,Male
+Equatorial Guinea,GNQ,2023,11.449,0.0,neet,Male
+Estonia,EST,1997,13.078,1.0,neet,Male
+Estonia,EST,1998,14.764,0.0,neet,Male
+Estonia,EST,1999,16.672,0.0,neet,Male
+Estonia,EST,2000,17.631,0.0,neet,Male
+Estonia,EST,2001,16.265,0.0,neet,Male
+Estonia,EST,2002,6.913,0.0,neet,Male
+Estonia,EST,2003,10.518,0.0,neet,Male
+Estonia,EST,2004,13.556,0.0,neet,Male
+Estonia,EST,2005,7.859,0.0,neet,Male
+Estonia,EST,2006,6.563,0.0,neet,Male
+Estonia,EST,2007,8.755,0.0,neet,Male
+Estonia,EST,2008,8.495,0.0,neet,Male
+Estonia,EST,2009,14.439,0.0,neet,Male
+Estonia,EST,2010,14.578,0.0,neet,Male
+Estonia,EST,2011,11.762,0.0,neet,Male
+Estonia,EST,2012,11.222,0.0,neet,Male
+Estonia,EST,2013,10.835,0.0,neet,Male
+Estonia,EST,2014,11.861,0.0,neet,Male
+Estonia,EST,2015,9.818,0.0,neet,Male
+Estonia,EST,2016,7.35,0.0,neet,Male
+Estonia,EST,2017,9.284,0.0,neet,Male
+Estonia,EST,2018,11.08,0.0,neet,Male
+Estonia,EST,2019,7.958,0.0,neet,Male
+Estonia,EST,2020,8.611,0.0,neet,Male
+Estonia,EST,2021,12.12,0.0,neet,Male
+Estonia,EST,2022,13.607,0.0,neet,Male
+Estonia,EST,2023,12.005,0.0,neet,Male
+Estonia,EST,2024,11.872,0.0,neet,Male
+Estonia,EST,2025,11.721,0.0,neet,Male
+Eswatini,SWZ,2016,29.917,0.0,neet,Male
+Eswatini,SWZ,2021,29.88,0.0,neet,Male
+Eswatini,SWZ,2023,33.854,0.0,neet,Male
+Ethiopia,ETH,2013,5.663,0.0,neet,Male
+Ethiopia,ETH,2021,9.869,0.0,neet,Male
+"Falkland Islands, Malvinas",FLK,2012,2.55,0.0,neet,Male
+Fiji,FJI,2005,8.964,1.0,neet,Male
+Fiji,FJI,2007,19.731,0.0,neet,Male
+Fiji,FJI,2011,10.027,0.0,neet,Male
+Fiji,FJI,2014,11.43,0.0,neet,Male
+Fiji,FJI,2016,10.828,0.0,neet,Male
+Fiji,FJI,2024,15.348,0.0,neet,Male
+Finland,FIN,1996,14.947,0.0,neet,Male
+Finland,FIN,1997,9.072,0.0,neet,Male
+Finland,FIN,1998,8.808,0.0,neet,Male
+Finland,FIN,1999,9.499,0.0,neet,Male
+Finland,FIN,2000,9.536,0.0,neet,Male
+Finland,FIN,2001,8.233,0.0,neet,Male
+Finland,FIN,2002,8.595,0.0,neet,Male
+Finland,FIN,2003,10.795,0.0,neet,Male
+Finland,FIN,2004,9.31,0.0,neet,Male
+Finland,FIN,2005,8.055,0.0,neet,Male
+Finland,FIN,2006,7.451,0.0,neet,Male
+Finland,FIN,2007,6.184,0.0,neet,Male
+Finland,FIN,2008,8.278,0.0,neet,Male
+Finland,FIN,2009,10.938,0.0,neet,Male
+Finland,FIN,2010,9.335,0.0,neet,Male
+Finland,FIN,2011,8.425,0.0,neet,Male
+Finland,FIN,2012,8.299,0.0,neet,Male
+Finland,FIN,2013,10.679,0.0,neet,Male
+Finland,FIN,2014,11.009,0.0,neet,Male
+Finland,FIN,2015,12.158,0.0,neet,Male
+Finland,FIN,2016,9.871,0.0,neet,Male
+Finland,FIN,2017,9.454,0.0,neet,Male
+Finland,FIN,2018,7.578,0.0,neet,Male
+Finland,FIN,2019,7.468,0.0,neet,Male
+Finland,FIN,2020,10.257,0.0,neet,Male
+Finland,FIN,2021,9.754,0.0,neet,Male
+Finland,FIN,2022,8.851,0.0,neet,Male
+Finland,FIN,2023,10.389,0.0,neet,Male
+Finland,FIN,2024,8.919,0.0,neet,Male
+Finland,FIN,2025,9.639,0.0,neet,Male
+France,FRA,1983,10.863,1.0,neet,Male
+France,FRA,1984,13.557,0.0,neet,Male
+France,FRA,1985,14.47,0.0,neet,Male
+France,FRA,1986,13.283,0.0,neet,Male
+France,FRA,1987,12.22,0.0,neet,Male
+France,FRA,1988,11.122,0.0,neet,Male
+France,FRA,1989,9.656,0.0,neet,Male
+France,FRA,1990,9.694,0.0,neet,Male
+France,FRA,1991,8.773,0.0,neet,Male
+France,FRA,1992,9.367,0.0,neet,Male
+France,FRA,1993,11.259,0.0,neet,Male
+France,FRA,1994,12.193,0.0,neet,Male
+France,FRA,1995,10.418,0.0,neet,Male
+France,FRA,1996,10.974,0.0,neet,Male
+France,FRA,1997,11.504,0.0,neet,Male
+France,FRA,1998,10.418,0.0,neet,Male
+France,FRA,1999,11.54,0.0,neet,Male
+France,FRA,2000,8.843,0.0,neet,Male
+France,FRA,2001,8.25,0.0,neet,Male
+France,FRA,2002,9.263,0.0,neet,Male
+France,FRA,2003,8.703,0.0,neet,Male
+France,FRA,2004,10.281,0.0,neet,Male
+France,FRA,2005,10.643,1.0,neet,Male
+France,FRA,2006,10.689,0.0,neet,Male
+France,FRA,2007,10.343,0.0,neet,Male
+France,FRA,2008,10.594,0.0,neet,Male
+France,FRA,2009,14.801,0.0,neet,Male
+France,FRA,2010,12.704,0.0,neet,Male
+France,FRA,2011,12.018,0.0,neet,Male
+France,FRA,2012,13.258,0.0,neet,Male
+France,FRA,2013,13.649,0.0,neet,Male
+France,FRA,2014,14.124,0.0,neet,Male
+France,FRA,2015,14.79,0.0,neet,Male
+France,FRA,2016,14.337,0.0,neet,Male
+France,FRA,2017,14.301,0.0,neet,Male
+France,FRA,2018,14.13,0.0,neet,Male
+France,FRA,2019,13.166,0.0,neet,Male
+France,FRA,2020,13.206,0.0,neet,Male
+France,FRA,2021,12.534,0.0,neet,Male
+France,FRA,2022,12.823,0.0,neet,Male
+France,FRA,2023,13.162,0.0,neet,Male
+France,FRA,2024,13.694,0.0,neet,Male
+France,FRA,2025,11.616,0.0,neet,Male
+Gabon,GAB,2024,18.675,0.0,neet,Male
+Gambia,GMB,2012,19.628,1.0,neet,Male
+Gambia,GMB,2018,28.463,1.0,neet,Male
+Gambia,GMB,2023,40.971,0.0,neet,Male
+Gambia,GMB,2025,37.236,0.0,neet,Male
+Georgia,GEO,2012,25.779,0.0,neet,Male
+Georgia,GEO,2013,25.91,0.0,neet,Male
+Georgia,GEO,2014,24.852,0.0,neet,Male
+Georgia,GEO,2015,21.945,0.0,neet,Male
+Georgia,GEO,2016,22.465,0.0,neet,Male
+Georgia,GEO,2017,21.229,0.0,neet,Male
+Georgia,GEO,2018,23.229,0.0,neet,Male
+Georgia,GEO,2019,23.33,0.0,neet,Male
+Georgia,GEO,2020,23.575,1.0,neet,Male
+Georgia,GEO,2021,20.695,0.0,neet,Male
+Georgia,GEO,2022,18.639,0.0,neet,Male
+Georgia,GEO,2023,16.659,0.0,neet,Male
+Georgia,GEO,2024,13.787,0.0,neet,Male
+Georgia,GEO,2025,14.932,0.0,neet,Male
+Germany,DEU,1983,5.404,0.0,neet,Male
+Germany,DEU,1984,5.584,0.0,neet,Male
+Germany,DEU,1985,6.218,0.0,neet,Male
+Germany,DEU,1986,4.897,0.0,neet,Male
+Germany,DEU,1987,5.732,0.0,neet,Male
+Germany,DEU,1988,4.615,0.0,neet,Male
+Germany,DEU,1989,5.373,0.0,neet,Male
+Germany,DEU,1990,3.816,0.0,neet,Male
+Germany,DEU,1991,4.625,0.0,neet,Male
+Germany,DEU,1996,7.504,0.0,neet,Male
+Germany,DEU,1997,8.002,0.0,neet,Male
+Germany,DEU,1998,7.796,0.0,neet,Male
+Germany,DEU,1999,7.017,0.0,neet,Male
+Germany,DEU,2000,6.87,0.0,neet,Male
+Germany,DEU,2001,6.918,0.0,neet,Male
+Germany,DEU,2002,7.953,0.0,neet,Male
+Germany,DEU,2003,9.743,0.0,neet,Male
+Germany,DEU,2004,9.886,0.0,neet,Male
+Germany,DEU,2005,10.614,0.0,neet,Male
+Germany,DEU,2006,8.657,0.0,neet,Male
+Germany,DEU,2007,9.22,0.0,neet,Male
+Germany,DEU,2008,7.729,0.0,neet,Male
+Germany,DEU,2009,7.256,0.0,neet,Male
+Germany,DEU,2010,7.461,0.0,neet,Male
+Germany,DEU,2011,7.771,0.0,neet,Male
+Germany,DEU,2012,6.432,0.0,neet,Male
+Germany,DEU,2013,5.653,0.0,neet,Male
+Germany,DEU,2014,5.585,0.0,neet,Male
+Germany,DEU,2015,5.413,0.0,neet,Male
+Germany,DEU,2016,6.036,0.0,neet,Male
+Germany,DEU,2017,5.836,0.0,neet,Male
+Germany,DEU,2018,5.473,0.0,neet,Male
+Germany,DEU,2019,5.095,0.0,neet,Male
+Germany,DEU,2020,6.804,0.0,neet,Male
+Germany,DEU,2021,7.427,0.0,neet,Male
+Germany,DEU,2022,6.46,0.0,neet,Male
+Germany,DEU,2023,7.414,0.0,neet,Male
+Germany,DEU,2024,7.336,0.0,neet,Male
+Germany,DEU,2025,8.002,0.0,neet,Male
+Ghana,GHA,1991,17.554,0.0,neet,Male
+Ghana,GHA,2000,27.478,0.0,neet,Male
+Ghana,GHA,2006,22.554,1.0,neet,Male
+Ghana,GHA,2010,16.811,0.0,neet,Male
+Ghana,GHA,2013,10.889,1.0,neet,Male
+Ghana,GHA,2015,24.02,1.0,neet,Male
+Ghana,GHA,2017,20.759,1.0,neet,Male
+Ghana,GHA,2021,18.363,0.0,neet,Male
+Ghana,GHA,2022,25.242,0.0,neet,Male
+Ghana,GHA,2023,19.714,0.0,neet,Male
+Ghana,GHA,2024,21.501,0.0,neet,Male
+Ghana,GHA,2025,15.952,0.0,neet,Male
+Greece,GRC,1987,10.784,0.0,neet,Male
+Greece,GRC,1988,10.782,0.0,neet,Male
+Greece,GRC,1989,10.938,0.0,neet,Male
+Greece,GRC,1990,10.887,0.0,neet,Male
+Greece,GRC,1991,12.99,0.0,neet,Male
+Greece,GRC,1992,10.998,0.0,neet,Male
+Greece,GRC,1993,13.975,0.0,neet,Male
+Greece,GRC,1994,11.451,0.0,neet,Male
+Greece,GRC,1995,11.166,0.0,neet,Male
+Greece,GRC,1996,11.79,0.0,neet,Male
+Greece,GRC,1997,12.224,0.0,neet,Male
+Greece,GRC,1998,20.233,0.0,neet,Male
+Greece,GRC,1999,20.622,0.0,neet,Male
+Greece,GRC,2000,20.365,0.0,neet,Male
+Greece,GRC,2001,20.632,0.0,neet,Male
+Greece,GRC,2002,20.087,0.0,neet,Male
+Greece,GRC,2003,25.204,0.0,neet,Male
+Greece,GRC,2004,19.883,0.0,neet,Male
+Greece,GRC,2005,18.848,0.0,neet,Male
+Greece,GRC,2006,9.729,0.0,neet,Male
+Greece,GRC,2007,9.639,0.0,neet,Male
+Greece,GRC,2008,10.394,0.0,neet,Male
+Greece,GRC,2009,10.607,0.0,neet,Male
+Greece,GRC,2010,13.625,0.0,neet,Male
+Greece,GRC,2011,16.78,0.0,neet,Male
+Greece,GRC,2012,19.954,0.0,neet,Male
+Greece,GRC,2013,21.479,0.0,neet,Male
+Greece,GRC,2014,19.316,0.0,neet,Male
+Greece,GRC,2015,17.904,0.0,neet,Male
+Greece,GRC,2016,16.296,0.0,neet,Male
+Greece,GRC,2017,15.583,0.0,neet,Male
+Greece,GRC,2018,14.756,0.0,neet,Male
+Greece,GRC,2019,12.837,0.0,neet,Male
+Greece,GRC,2020,13.416,0.0,neet,Male
+Greece,GRC,2021,12.071,0.0,neet,Male
+Greece,GRC,2022,10.659,0.0,neet,Male
+Greece,GRC,2023,12.63,0.0,neet,Male
+Greece,GRC,2024,10.781,0.0,neet,Male
+Greece,GRC,2025,10.679,0.0,neet,Male
+Grenada,GRD,2018,19.919,0.0,neet,Male
+Grenada,GRD,2019,23.873,0.0,neet,Male
+Grenada,GRD,2020,29.355,0.0,neet,Male
+Grenada,GRD,2021,26.617,0.0,neet,Male
+Grenada,GRD,2023,19.565,0.0,neet,Male
+Guatemala,GTM,2002,6.329,1.0,neet,Male
+Guatemala,GTM,2003,5.464,1.0,neet,Male
+Guatemala,GTM,2004,9.503,1.0,neet,Male
+Guatemala,GTM,2006,5.43,1.0,neet,Male
+Guatemala,GTM,2010,10.587,1.0,neet,Male
+Guatemala,GTM,2011,7.65,0.0,neet,Male
+Guatemala,GTM,2012,5.986,0.0,neet,Male
+Guatemala,GTM,2013,9.626,1.0,neet,Male
+Guatemala,GTM,2014,8.102,1.0,neet,Male
+Guatemala,GTM,2015,6.718,0.0,neet,Male
+Guatemala,GTM,2016,8.345,0.0,neet,Male
+Guatemala,GTM,2017,7.09,0.0,neet,Male
+Guatemala,GTM,2018,8.81,0.0,neet,Male
+Guatemala,GTM,2019,9.508,0.0,neet,Male
+Guatemala,GTM,2021,10.412,0.0,neet,Male
+Guatemala,GTM,2022,12.897,1.0,neet,Male
+Guatemala,GTM,2023,7.511,0.0,neet,Male
+Guatemala,GTM,2024,9.204,1.0,neet,Male
+Guatemala,GTM,2025,8.43,0.0,neet,Male
+Guernsey,GGY,2013,3.23,0.0,neet,Male
+Guernsey,GGY,2015,3.26,0.0,neet,Male
+Guernsey,GGY,2016,1.66,0.0,neet,Male
+Guinea,GIN,2002,17.298,0.0,neet,Male
+Guinea,GIN,2014,11.872,0.0,neet,Male
+Guinea,GIN,2019,24.845,0.0,neet,Male
+Guinea-Bissau,GNB,2018,14.662,0.0,neet,Male
+Guinea-Bissau,GNB,2019,28.562,0.0,neet,Male
+Guinea-Bissau,GNB,2022,11.198,0.0,neet,Male
+Guyana,GUY,2018,33.787,1.0,neet,Male
+Guyana,GUY,2019,38.281,0.0,neet,Male
+Guyana,GUY,2020,41.726,0.0,neet,Male
+Guyana,GUY,2021,38.494,0.0,neet,Male
+Guyana,GUY,2024,23.554,0.0,neet,Male
+Haiti,HTI,2003,39.828,0.0,neet,Male
+Haiti,HTI,2012,14.247,0.0,neet,Male
+Honduras,HND,2005,10.203,1.0,neet,Male
+Honduras,HND,2006,9.356,0.0,neet,Male
+Honduras,HND,2007,11.318,0.0,neet,Male
+Honduras,HND,2008,9.278,1.0,neet,Male
+Honduras,HND,2009,10.101,0.0,neet,Male
+Honduras,HND,2010,10.166,0.0,neet,Male
+Honduras,HND,2011,12.246,0.0,neet,Male
+Honduras,HND,2012,12.571,0.0,neet,Male
+Honduras,HND,2013,11.137,0.0,neet,Male
+Honduras,HND,2014,13.945,0.0,neet,Male
+Honduras,HND,2015,11.6,0.0,neet,Male
+Honduras,HND,2016,12.673,0.0,neet,Male
+Honduras,HND,2017,12.113,0.0,neet,Male
+Honduras,HND,2018,11.562,1.0,neet,Male
+Honduras,HND,2019,12.331,0.0,neet,Male
+Honduras,HND,2021,21.633,0.0,neet,Male
+Honduras,HND,2022,15.734,0.0,neet,Male
+Honduras,HND,2023,17.077,0.0,neet,Male
+Honduras,HND,2024,16.619,0.0,neet,Male
+Honduras,HND,2025,15.837,0.0,neet,Male
+"Hong Kong, China",HKG,2009,7.87,0.0,neet,Male
+"Hong Kong, China",HKG,2010,7.319,1.0,neet,Male
+"Hong Kong, China",HKG,2011,6.5,0.0,neet,Male
+"Hong Kong, China",HKG,2012,6.52,0.0,neet,Male
+"Hong Kong, China",HKG,2013,7.151,0.0,neet,Male
+"Hong Kong, China",HKG,2014,6.871,0.0,neet,Male
+"Hong Kong, China",HKG,2015,6.441,0.0,neet,Male
+"Hong Kong, China",HKG,2016,6.289,0.0,neet,Male
+"Hong Kong, China",HKG,2017,6.603,0.0,neet,Male
+"Hong Kong, China",HKG,2018,6.865,0.0,neet,Male
+"Hong Kong, China",HKG,2019,7.392,0.0,neet,Male
+"Hong Kong, China",HKG,2020,9.7,0.0,neet,Male
+"Hong Kong, China",HKG,2021,8.135,0.0,neet,Male
+"Hong Kong, China",HKG,2022,6.917,0.0,neet,Male
+"Hong Kong, China",HKG,2023,6.252,0.0,neet,Male
+"Hong Kong, China",HKG,2024,6.257,0.0,neet,Male
+"Hong Kong, China",HKG,2025,6.097,0.0,neet,Male
+Hungary,HUN,1996,17.26,0.0,neet,Male
+Hungary,HUN,1997,14.736,0.0,neet,Male
+Hungary,HUN,1998,17.717,0.0,neet,Male
+Hungary,HUN,1999,13.705,0.0,neet,Male
+Hungary,HUN,2000,12.73,0.0,neet,Male
+Hungary,HUN,2001,11.423,0.0,neet,Male
+Hungary,HUN,2002,11.936,0.0,neet,Male
+Hungary,HUN,2003,10.089,0.0,neet,Male
+Hungary,HUN,2004,10.33,0.0,neet,Male
+Hungary,HUN,2005,16.801,0.0,neet,Male
+Hungary,HUN,2006,11.033,0.0,neet,Male
+Hungary,HUN,2007,9.925,0.0,neet,Male
+Hungary,HUN,2008,10.056,0.0,neet,Male
+Hungary,HUN,2009,12.717,0.0,neet,Male
+Hungary,HUN,2010,11.708,0.0,neet,Male
+Hungary,HUN,2011,12.137,0.0,neet,Male
+Hungary,HUN,2012,13.648,0.0,neet,Male
+Hungary,HUN,2013,13.609,0.0,neet,Male
+Hungary,HUN,2014,12.005,0.0,neet,Male
+Hungary,HUN,2015,10.425,0.0,neet,Male
+Hungary,HUN,2016,8.857,0.0,neet,Male
+Hungary,HUN,2017,7.906,0.0,neet,Male
+Hungary,HUN,2018,7.603,0.0,neet,Male
+Hungary,HUN,2019,8.928,0.0,neet,Male
+Hungary,HUN,2020,9.554,0.0,neet,Male
+Hungary,HUN,2021,8.197,0.0,neet,Male
+Hungary,HUN,2022,8.385,0.0,neet,Male
+Hungary,HUN,2023,8.595,0.0,neet,Male
+Hungary,HUN,2024,8.581,0.0,neet,Male
+Hungary,HUN,2025,8.203,0.0,neet,Male
+Iceland,ISL,1995,9.686,0.0,neet,Male
+Iceland,ISL,1996,6.159,0.0,neet,Male
+Iceland,ISL,1997,4.442,0.0,neet,Male
+Iceland,ISL,1998,2.426,0.0,neet,Male
+Iceland,ISL,1999,2.21,0.0,neet,Male
+Iceland,ISL,2000,2.021,0.0,neet,Male
+Iceland,ISL,2001,2.933,0.0,neet,Male
+Iceland,ISL,2002,6.872,0.0,neet,Male
+Iceland,ISL,2003,5.311,0.0,neet,Male
+Iceland,ISL,2004,5.314,0.0,neet,Male
+Iceland,ISL,2005,5.052,0.0,neet,Male
+Iceland,ISL,2006,4.311,0.0,neet,Male
+Iceland,ISL,2007,3.592,0.0,neet,Male
+Iceland,ISL,2008,4.671,0.0,neet,Male
+Iceland,ISL,2009,10.057,0.0,neet,Male
+Iceland,ISL,2010,7.941,0.0,neet,Male
+Iceland,ISL,2011,8.078,0.0,neet,Male
+Iceland,ISL,2012,7.616,0.0,neet,Male
+Iceland,ISL,2013,7.898,0.0,neet,Male
+Iceland,ISL,2014,6.148,0.0,neet,Male
+Iceland,ISL,2015,6.257,0.0,neet,Male
+Iceland,ISL,2016,4.87,0.0,neet,Male
+Iceland,ISL,2017,4.28,0.0,neet,Male
+Iceland,ISL,2018,4.817,0.0,neet,Male
+Iceland,ISL,2019,6.68,0.0,neet,Male
+Iceland,ISL,2020,7.066,0.0,neet,Male
+Iceland,ISL,2021,8.251,0.0,neet,Male
+Iceland,ISL,2022,7.771,0.0,neet,Male
+Iceland,ISL,2023,7.952,0.0,neet,Male
+Iceland,ISL,2024,4.307,0.0,neet,Male
+Iceland,ISL,2025,4.77,0.0,neet,Male
+India,IND,1994,8.719,1.0,neet,Male
+India,IND,2000,10.29,0.0,neet,Male
+India,IND,2004,7.58,0.0,neet,Male
+India,IND,2005,9.822,0.0,neet,Male
+India,IND,2010,9.874,0.0,neet,Male
+India,IND,2012,8.571,0.0,neet,Male
+India,IND,2018,15.302,0.0,neet,Male
+India,IND,2019,16.032,0.0,neet,Male
+India,IND,2020,17.651,0.0,neet,Male
+India,IND,2021,13.722,0.0,neet,Male
+India,IND,2022,11.16,0.0,neet,Male
+India,IND,2023,10.231,0.0,neet,Male
+India,IND,2024,10.325,0.0,neet,Male
+India,IND,2025,12.15,0.0,neet,Male
+Indonesia,IDN,1996,16.622,0.0,neet,Male
+Indonesia,IDN,1997,16.878,0.0,neet,Male
+Indonesia,IDN,1998,18.773,0.0,neet,Male
+Indonesia,IDN,1999,20.59,0.0,neet,Male
+Indonesia,IDN,2000,19.961,0.0,neet,Male
+Indonesia,IDN,2001,19.73,0.0,neet,Male
+Indonesia,IDN,2002,21.313,0.0,neet,Male
+Indonesia,IDN,2003,21.519,0.0,neet,Male
+Indonesia,IDN,2004,21.557,0.0,neet,Male
+Indonesia,IDN,2005,23.043,0.0,neet,Male
+Indonesia,IDN,2006,21.701,0.0,neet,Male
+Indonesia,IDN,2007,21.054,0.0,neet,Male
+Indonesia,IDN,2008,19.709,1.0,neet,Male
+Indonesia,IDN,2009,19.612,0.0,neet,Male
+Indonesia,IDN,2010,18.741,0.0,neet,Male
+Indonesia,IDN,2011,18.195,0.0,neet,Male
+Indonesia,IDN,2012,15.079,0.0,neet,Male
+Indonesia,IDN,2013,15.591,1.0,neet,Male
+Indonesia,IDN,2014,15.381,0.0,neet,Male
+Indonesia,IDN,2015,16.629,0.0,neet,Male
+Indonesia,IDN,2016,16.082,0.0,neet,Male
+Indonesia,IDN,2017,15.271,0.0,neet,Male
+Indonesia,IDN,2018,15.8,0.0,neet,Male
+Indonesia,IDN,2019,15.084,0.0,neet,Male
+Indonesia,IDN,2020,16.89,0.0,neet,Male
+Indonesia,IDN,2021,18.889,1.0,neet,Male
+Indonesia,IDN,2022,17.675,0.0,neet,Male
+Indonesia,IDN,2023,16.965,0.0,neet,Male
+"Iran, Islamic Republic of",IRN,2005,21.924,0.0,neet,Male
+"Iran, Islamic Republic of",IRN,2006,21.852,0.0,neet,Male
+"Iran, Islamic Republic of",IRN,2007,21.073,1.0,neet,Male
+"Iran, Islamic Republic of",IRN,2008,21.438,0.0,neet,Male
+"Iran, Islamic Republic of",IRN,2009,22.196,0.0,neet,Male
+"Iran, Islamic Republic of",IRN,2010,22.099,0.0,neet,Male
+"Iran, Islamic Republic of",IRN,2011,21.031,0.0,neet,Male
+"Iran, Islamic Republic of",IRN,2012,20.265,0.0,neet,Male
+"Iran, Islamic Republic of",IRN,2013,18.349,0.0,neet,Male
+"Iran, Islamic Republic of",IRN,2014,18.39,0.0,neet,Male
+"Iran, Islamic Republic of",IRN,2015,18.554,0.0,neet,Male
+"Iran, Islamic Republic of",IRN,2016,19.38,0.0,neet,Male
+"Iran, Islamic Republic of",IRN,2017,19.333,0.0,neet,Male
+"Iran, Islamic Republic of",IRN,2018,19.062,1.0,neet,Male
+"Iran, Islamic Republic of",IRN,2019,18.0,0.0,neet,Male
+"Iran, Islamic Republic of",IRN,2020,18.258,0.0,neet,Male
+"Iran, Islamic Republic of",IRN,2021,16.935,0.0,neet,Male
+"Iran, Islamic Republic of",IRN,2022,17.189,0.0,neet,Male
+"Iran, Islamic Republic of",IRN,2023,16.184,0.0,neet,Male
+"Iran, Islamic Republic of",IRN,2024,15.416,0.0,neet,Male
+Iraq,IRQ,2007,21.657,1.0,neet,Male
+Iraq,IRQ,2012,16.883,0.0,neet,Male
+Iraq,IRQ,2021,22.121,0.0,neet,Male
+Ireland,IRL,1983,14.809,0.0,neet,Male
+Ireland,IRL,1984,16.364,0.0,neet,Male
+Ireland,IRL,1985,16.408,0.0,neet,Male
+Ireland,IRL,1986,17.852,0.0,neet,Male
+Ireland,IRL,1987,17.635,0.0,neet,Male
+Ireland,IRL,1988,15.525,0.0,neet,Male
+Ireland,IRL,1989,13.989,0.0,neet,Male
+Ireland,IRL,1990,11.723,0.0,neet,Male
+Ireland,IRL,1991,14.31,0.0,neet,Male
+Ireland,IRL,1992,14.917,0.0,neet,Male
+Ireland,IRL,1993,15.024,0.0,neet,Male
+Ireland,IRL,1994,14.405,0.0,neet,Male
+Ireland,IRL,1995,11.928,0.0,neet,Male
+Ireland,IRL,1996,11.146,0.0,neet,Male
+Ireland,IRL,1997,10.153,0.0,neet,Male
+Ireland,IRL,2002,12.164,0.0,neet,Male
+Ireland,IRL,2003,7.851,0.0,neet,Male
+Ireland,IRL,2004,9.208,0.0,neet,Male
+Ireland,IRL,2005,9.579,0.0,neet,Male
+Ireland,IRL,2006,8.509,0.0,neet,Male
+Ireland,IRL,2007,9.823,0.0,neet,Male
+Ireland,IRL,2008,13.614,0.0,neet,Male
+Ireland,IRL,2009,21.544,0.0,neet,Male
+Ireland,IRL,2010,22.182,0.0,neet,Male
+Ireland,IRL,2011,21.716,0.0,neet,Male
+Ireland,IRL,2012,21.868,0.0,neet,Male
+Ireland,IRL,2013,17.676,0.0,neet,Male
+Ireland,IRL,2014,15.793,0.0,neet,Male
+Ireland,IRL,2015,15.616,0.0,neet,Male
+Ireland,IRL,2016,13.551,0.0,neet,Male
+Ireland,IRL,2017,11.411,0.0,neet,Male
+Ireland,IRL,2018,10.265,0.0,neet,Male
+Ireland,IRL,2019,10.396,0.0,neet,Male
+Ireland,IRL,2020,12.778,0.0,neet,Male
+Ireland,IRL,2021,8.163,0.0,neet,Male
+Ireland,IRL,2022,5.16,0.0,neet,Male
+Ireland,IRL,2023,5.209,0.0,neet,Male
+Ireland,IRL,2024,6.568,0.0,neet,Male
+Ireland,IRL,2025,6.749,0.0,neet,Male
+Israel,ISR,2012,13.657,1.0,neet,Male
+Israel,ISR,2013,12.785,0.0,neet,Male
+Israel,ISR,2014,12.349,0.0,neet,Male
+Israel,ISR,2015,12.599,0.0,neet,Male
+Israel,ISR,2016,12.349,0.0,neet,Male
+Israel,ISR,2017,12.139,0.0,neet,Male
+Israel,ISR,2018,12.601,0.0,neet,Male
+Israel,ISR,2019,13.748,0.0,neet,Male
+Israel,ISR,2020,15.823,0.0,neet,Male
+Israel,ISR,2021,16.339,0.0,neet,Male
+Israel,ISR,2022,14.758,0.0,neet,Male
+Israel,ISR,2023,14.192,0.0,neet,Male
+Israel,ISR,2024,14.828,0.0,neet,Male
+Italy,ITA,1983,13.149,0.0,neet,Male
+Italy,ITA,1984,15.728,0.0,neet,Male
+Italy,ITA,1985,16.139,0.0,neet,Male
+Italy,ITA,1986,16.218,0.0,neet,Male
+Italy,ITA,1987,17.364,0.0,neet,Male
+Italy,ITA,1988,16.829,0.0,neet,Male
+Italy,ITA,1989,15.861,0.0,neet,Male
+Italy,ITA,1990,14.339,0.0,neet,Male
+Italy,ITA,1991,14.255,0.0,neet,Male
+Italy,ITA,1992,17.98,0.0,neet,Male
+Italy,ITA,1993,17.943,0.0,neet,Male
+Italy,ITA,1994,18.991,0.0,neet,Male
+Italy,ITA,1995,19.442,0.0,neet,Male
+Italy,ITA,1996,20.113,0.0,neet,Male
+Italy,ITA,1997,19.241,0.0,neet,Male
+Italy,ITA,1998,19.176,0.0,neet,Male
+Italy,ITA,1999,18.302,0.0,neet,Male
+Italy,ITA,2000,16.478,0.0,neet,Male
+Italy,ITA,2001,16.002,0.0,neet,Male
+Italy,ITA,2002,14.524,0.0,neet,Male
+Italy,ITA,2003,15.202,0.0,neet,Male
+Italy,ITA,2004,13.947,0.0,neet,Male
+Italy,ITA,2005,15.555,0.0,neet,Male
+Italy,ITA,2006,15.402,0.0,neet,Male
+Italy,ITA,2007,15.187,0.0,neet,Male
+Italy,ITA,2008,15.214,0.0,neet,Male
+Italy,ITA,2009,17.0,0.0,neet,Male
+Italy,ITA,2010,18.948,0.0,neet,Male
+Italy,ITA,2011,19.418,0.0,neet,Male
+Italy,ITA,2012,21.09,0.0,neet,Male
+Italy,ITA,2013,22.841,0.0,neet,Male
+Italy,ITA,2014,22.85,0.0,neet,Male
+Italy,ITA,2015,21.971,0.0,neet,Male
+Italy,ITA,2016,20.238,0.0,neet,Male
+Italy,ITA,2017,20.463,0.0,neet,Male
+Italy,ITA,2018,19.078,0.0,neet,Male
+Italy,ITA,2019,18.241,0.0,neet,Male
+Italy,ITA,2020,19.26,0.0,neet,Male
+Italy,ITA,2021,19.548,0.0,neet,Male
+Italy,ITA,2022,16.283,0.0,neet,Male
+Italy,ITA,2023,13.039,0.0,neet,Male
+Italy,ITA,2024,12.298,0.0,neet,Male
+Italy,ITA,2025,9.952,0.0,neet,Male
+Jamaica,JAM,2008,21.589,0.0,neet,Male
+Jamaica,JAM,2009,26.093,0.0,neet,Male
+Jamaica,JAM,2010,27.603,0.0,neet,Male
+Jamaica,JAM,2011,27.324,0.0,neet,Male
+Jamaica,JAM,2012,28.154,0.0,neet,Male
+Jamaica,JAM,2013,29.131,0.0,neet,Male
+Jamaica,JAM,2014,28.709,0.0,neet,Male
+Jamaica,JAM,2016,26.86,0.0,neet,Male
+Jamaica,JAM,2017,24.546,0.0,neet,Male
+Jamaica,JAM,2018,23.368,0.0,neet,Male
+Jamaica,JAM,2019,20.917,0.0,neet,Male
+Jamaica,JAM,2020,27.856,0.0,neet,Male
+Jamaica,JAM,2021,24.225,0.0,neet,Male
+Jamaica,JAM,2022,20.958,0.0,neet,Male
+Jamaica,JAM,2023,19.13,0.0,neet,Male
+Jamaica,JAM,2024,21.375,0.0,neet,Male
+Japan,JPN,2009,2.74,0.0,neet,Male
+Japan,JPN,2010,2.62,0.0,neet,Male
+Japan,JPN,2012,2.89,0.0,neet,Male
+Japan,JPN,2013,2.75,0.0,neet,Male
+Japan,JPN,2014,2.43,0.0,neet,Male
+Japan,JPN,2015,2.6,0.0,neet,Male
+Japan,JPN,2016,2.58,0.0,neet,Male
+Japan,JPN,2017,2.42,0.0,neet,Male
+Japan,JPN,2018,2.24,0.0,neet,Male
+Japan,JPN,2019,2.73,0.0,neet,Male
+Jordan,JOR,2017,28.796,1.0,neet,Male
+Jordan,JOR,2018,30.164,0.0,neet,Male
+Jordan,JOR,2019,29.317,0.0,neet,Male
+Jordan,JOR,2020,30.597,0.0,neet,Male
+Jordan,JOR,2021,28.333,0.0,neet,Male
+Jordan,JOR,2022,27.486,0.0,neet,Male
+Jordan,JOR,2023,26.285,0.0,neet,Male
+Jordan,JOR,2024,25.952,0.0,neet,Male
+Kenya,KEN,1999,28.084,0.0,neet,Male
+Kenya,KEN,2005,15.357,1.0,neet,Male
+Kenya,KEN,2016,9.196,0.0,neet,Male
+Kenya,KEN,2019,14.972,0.0,neet,Male
+Kenya,KEN,2021,12.08,0.0,neet,Male
+Kiribati,KIR,2015,46.19,0.0,neet,Male
+Kiribati,KIR,2019,53.456,0.0,neet,Male
+Kiribati,KIR,2020,51.583,0.0,neet,Male
+Kiribati,KIR,2023,31.493,0.0,neet,Male
+Kosovo,,2000,31.436,0.0,neet,Male
+Kosovo,,2012,31.021,1.0,neet,Male
+Kosovo,,2013,30.458,0.0,neet,Male
+Kosovo,,2014,26.477,0.0,neet,Male
+Kosovo,,2015,28.268,0.0,neet,Male
+Kosovo,,2016,26.475,0.0,neet,Male
+Kosovo,,2017,23.775,0.0,neet,Male
+Kosovo,,2018,29.545,0.0,neet,Male
+Kosovo,,2019,31.139,1.0,neet,Male
+Kosovo,,2020,33.778,1.0,neet,Male
+Kosovo,,2021,31.674,0.0,neet,Male
+Kosovo,,2022,32.091,0.0,neet,Male
+Kosovo,,2023,32.685,0.0,neet,Male
+Kosovo,,2024,29.065,0.0,neet,Male
+Kyrgyzstan,KGZ,2009,12.24,0.0,neet,Male
+Kyrgyzstan,KGZ,2010,12.643,0.0,neet,Male
+Kyrgyzstan,KGZ,2011,10.214,0.0,neet,Male
+Kyrgyzstan,KGZ,2012,10.674,0.0,neet,Male
+Kyrgyzstan,KGZ,2013,14.793,0.0,neet,Male
+Kyrgyzstan,KGZ,2014,13.317,0.0,neet,Male
+Kyrgyzstan,KGZ,2015,14.031,0.0,neet,Male
+Kyrgyzstan,KGZ,2016,12.368,0.0,neet,Male
+Kyrgyzstan,KGZ,2017,12.867,0.0,neet,Male
+Kyrgyzstan,KGZ,2018,12.157,1.0,neet,Male
+Kyrgyzstan,KGZ,2019,13.143,0.0,neet,Male
+Kyrgyzstan,KGZ,2020,14.887,0.0,neet,Male
+Kyrgyzstan,KGZ,2021,12.198,0.0,neet,Male
+Kyrgyzstan,KGZ,2022,11.94,0.0,neet,Male
+Kyrgyzstan,KGZ,2023,12.578,0.0,neet,Male
+Lao People's Democratic Republic,LAO,2010,4.337,1.0,neet,Male
+Lao People's Democratic Republic,LAO,2015,6.396,0.0,neet,Male
+Lao People's Democratic Republic,LAO,2017,23.605,1.0,neet,Male
+Lao People's Democratic Republic,LAO,2022,20.392,1.0,neet,Male
+Latvia,LVA,2002,13.206,0.0,neet,Male
+Latvia,LVA,2003,8.925,0.0,neet,Male
+Latvia,LVA,2004,8.351,0.0,neet,Male
+Latvia,LVA,2005,8.864,0.0,neet,Male
+Latvia,LVA,2006,7.926,0.0,neet,Male
+Latvia,LVA,2007,9.537,0.0,neet,Male
+Latvia,LVA,2008,10.183,0.0,neet,Male
+Latvia,LVA,2009,18.618,0.0,neet,Male
+Latvia,LVA,2010,18.697,0.0,neet,Male
+Latvia,LVA,2011,16.068,0.0,neet,Male
+Latvia,LVA,2012,15.139,0.0,neet,Male
+Latvia,LVA,2013,12.635,0.0,neet,Male
+Latvia,LVA,2014,11.306,0.0,neet,Male
+Latvia,LVA,2015,9.366,0.0,neet,Male
+Latvia,LVA,2016,12.629,0.0,neet,Male
+Latvia,LVA,2017,12.041,0.0,neet,Male
+Latvia,LVA,2018,8.665,0.0,neet,Male
+Latvia,LVA,2019,9.838,0.0,neet,Male
+Latvia,LVA,2020,8.552,0.0,neet,Male
+Latvia,LVA,2021,8.477,0.0,neet,Male
+Latvia,LVA,2022,10.445,0.0,neet,Male
+Latvia,LVA,2023,6.808,0.0,neet,Male
+Latvia,LVA,2024,10.622,0.0,neet,Male
+Latvia,LVA,2025,9.433,0.0,neet,Male
+Lebanon,LBN,2007,15.98,0.0,neet,Male
+Lebanon,LBN,2019,17.91,1.0,neet,Male
+Lesotho,LSO,2019,28.201,0.0,neet,Male
+Lesotho,LSO,2024,32.691,0.0,neet,Male
+Liberia,LBR,2010,19.075,1.0,neet,Male
+Liberia,LBR,2014,9.609,1.0,neet,Male
+Liberia,LBR,2016,8.92,0.0,neet,Male
+Liberia,LBR,2017,38.842,1.0,neet,Male
+Lithuania,LTU,1999,16.247,0.0,neet,Male
+Lithuania,LTU,2000,17.845,0.0,neet,Male
+Lithuania,LTU,2001,17.856,0.0,neet,Male
+Lithuania,LTU,2002,11.361,0.0,neet,Male
+Lithuania,LTU,2003,8.712,0.0,neet,Male
+Lithuania,LTU,2004,9.338,0.0,neet,Male
+Lithuania,LTU,2005,8.235,0.0,neet,Male
+Lithuania,LTU,2006,8.161,0.0,neet,Male
+Lithuania,LTU,2007,6.282,0.0,neet,Male
+Lithuania,LTU,2008,8.567,0.0,neet,Male
+Lithuania,LTU,2009,13.652,0.0,neet,Male
+Lithuania,LTU,2010,14.694,0.0,neet,Male
+Lithuania,LTU,2011,13.138,0.0,neet,Male
+Lithuania,LTU,2012,12.762,0.0,neet,Male
+Lithuania,LTU,2013,11.636,0.0,neet,Male
+Lithuania,LTU,2014,9.508,0.0,neet,Male
+Lithuania,LTU,2015,9.082,0.0,neet,Male
+Lithuania,LTU,2016,10.002,0.0,neet,Male
+Lithuania,LTU,2017,9.073,0.0,neet,Male
+Lithuania,LTU,2018,8.447,0.0,neet,Male
+Lithuania,LTU,2019,9.714,0.0,neet,Male
+Lithuania,LTU,2020,12.246,0.0,neet,Male
+Lithuania,LTU,2021,11.702,0.0,neet,Male
+Lithuania,LTU,2022,10.162,0.0,neet,Male
+Lithuania,LTU,2023,14.452,0.0,neet,Male
+Lithuania,LTU,2024,16.786,0.0,neet,Male
+Lithuania,LTU,2025,12.989,0.0,neet,Male
+Luxembourg,LUX,1983,5.553,0.0,neet,Male
+Luxembourg,LUX,1984,4.084,0.0,neet,Male
+Luxembourg,LUX,1985,5.301,0.0,neet,Male
+Luxembourg,LUX,1986,4.152,0.0,neet,Male
+Luxembourg,LUX,1987,3.34,0.0,neet,Male
+Luxembourg,LUX,1988,3.662,0.0,neet,Male
+Luxembourg,LUX,1989,2.319,0.0,neet,Male
+Luxembourg,LUX,1990,2.182,0.0,neet,Male
+Luxembourg,LUX,1991,2.751,0.0,neet,Male
+Luxembourg,LUX,1992,3.264,0.0,neet,Male
+Luxembourg,LUX,1993,2.769,0.0,neet,Male
+Luxembourg,LUX,1994,4.652,0.0,neet,Male
+Luxembourg,LUX,1995,4.264,0.0,neet,Male
+Luxembourg,LUX,1996,5.781,0.0,neet,Male
+Luxembourg,LUX,1997,4.648,0.0,neet,Male
+Luxembourg,LUX,1998,5.688,0.0,neet,Male
+Luxembourg,LUX,1999,5.434,0.0,neet,Male
+Luxembourg,LUX,2000,2.726,0.0,neet,Male
+Luxembourg,LUX,2001,4.424,0.0,neet,Male
+Luxembourg,LUX,2002,2.099,0.0,neet,Male
+Luxembourg,LUX,2003,4.463,0.0,neet,Male
+Luxembourg,LUX,2004,4.629,0.0,neet,Male
+Luxembourg,LUX,2005,4.274,0.0,neet,Male
+Luxembourg,LUX,2006,6.078,0.0,neet,Male
+Luxembourg,LUX,2007,4.743,0.0,neet,Male
+Luxembourg,LUX,2008,4.611,0.0,neet,Male
+Luxembourg,LUX,2009,5.901,0.0,neet,Male
+Luxembourg,LUX,2010,5.667,0.0,neet,Male
+Luxembourg,LUX,2011,4.606,0.0,neet,Male
+Luxembourg,LUX,2012,6.083,0.0,neet,Male
+Luxembourg,LUX,2013,5.959,0.0,neet,Male
+Luxembourg,LUX,2014,7.737,0.0,neet,Male
+Luxembourg,LUX,2015,6.181,0.0,neet,Male
+Luxembourg,LUX,2016,5.623,0.0,neet,Male
+Luxembourg,LUX,2017,6.561,0.0,neet,Male
+Luxembourg,LUX,2018,4.456,0.0,neet,Male
+Luxembourg,LUX,2019,5.085,0.0,neet,Male
+Luxembourg,LUX,2020,8.207,0.0,neet,Male
+Luxembourg,LUX,2021,10.994,0.0,neet,Male
+Luxembourg,LUX,2022,10.252,0.0,neet,Male
+Luxembourg,LUX,2023,5.967,0.0,neet,Male
+Luxembourg,LUX,2024,10.79,0.0,neet,Male
+"Macau, China",MAC,2009,8.42,0.0,neet,Male
+"Macau, China",MAC,2010,6.91,0.0,neet,Male
+"Macau, China",MAC,2011,6.28,0.0,neet,Male
+"Macau, China",MAC,2012,5.57,0.0,neet,Male
+"Macau, China",MAC,2013,5.59,0.0,neet,Male
+"Macau, China",MAC,2014,4.89,0.0,neet,Male
+"Macau, China",MAC,2015,5.25,0.0,neet,Male
+"Macau, China",MAC,2016,5.56,0.0,neet,Male
+Madagascar,MDG,2012,3.31,1.0,neet,Male
+Madagascar,MDG,2022,18.442,1.0,neet,Male
+Malawi,MWI,2005,13.908,1.0,neet,Male
+Malawi,MWI,2011,13.039,0.0,neet,Male
+Malawi,MWI,2013,13.826,1.0,neet,Male
+Malawi,MWI,2017,16.809,0.0,neet,Male
+Malawi,MWI,2020,13.665,0.0,neet,Male
+Malawi,MWI,2024,32.839,1.0,neet,Male
+Malaysia,MYS,1970,19.253,0.0,neet,Male
+Malaysia,MYS,1980,13.703,0.0,neet,Male
+Malaysia,MYS,1991,16.523,0.0,neet,Male
+Malaysia,MYS,2000,14.319,0.0,neet,Male
+Malaysia,MYS,2011,9.68,0.0,neet,Male
+Malaysia,MYS,2012,9.56,0.0,neet,Male
+Malaysia,MYS,2013,9.14,0.0,neet,Male
+Malaysia,MYS,2014,8.62,0.0,neet,Male
+Malaysia,MYS,2016,8.42,0.0,neet,Male
+Malaysia,MYS,2017,8.8,0.0,neet,Male
+Malaysia,MYS,2018,9.14,0.0,neet,Male
+Malaysia,MYS,2019,8.1,0.0,neet,Male
+Malaysia,MYS,2020,12.6,0.0,neet,Male
+Malaysia,MYS,2021,7.09,0.0,neet,Male
+Malaysia,MYS,2022,9.91,0.0,neet,Male
+Maldives,MDV,2009,29.327,0.0,neet,Male
+Maldives,MDV,2014,15.984,0.0,neet,Male
+Maldives,MDV,2016,22.457,1.0,neet,Male
+Maldives,MDV,2019,24.072,0.0,neet,Male
+Mali,MLI,2009,11.109,0.0,neet,Male
+Mali,MLI,2010,10.7,0.0,neet,Male
+Mali,MLI,2013,9.071,1.0,neet,Male
+Mali,MLI,2014,9.985,1.0,neet,Male
+Mali,MLI,2015,14.896,0.0,neet,Male
+Mali,MLI,2016,21.881,0.0,neet,Male
+Mali,MLI,2017,17.217,0.0,neet,Male
+Mali,MLI,2018,14.971,0.0,neet,Male
+Mali,MLI,2019,17.555,0.0,neet,Male
+Mali,MLI,2020,15.21,0.0,neet,Male
+Mali,MLI,2022,17.122,0.0,neet,Male
+Mali,MLI,2023,17.656,0.0,neet,Male
+Mali,MLI,2024,13.813,0.0,neet,Male
+Malta,MLT,2004,10.511,1.0,neet,Male
+Malta,MLT,2005,11.155,1.0,neet,Male
+Malta,MLT,2006,9.759,0.0,neet,Male
+Malta,MLT,2007,11.884,0.0,neet,Male
+Malta,MLT,2008,6.816,0.0,neet,Male
+Malta,MLT,2009,9.389,0.0,neet,Male
+Malta,MLT,2010,8.223,0.0,neet,Male
+Malta,MLT,2011,9.706,0.0,neet,Male
+Malta,MLT,2012,10.209,0.0,neet,Male
+Malta,MLT,2013,9.74,0.0,neet,Male
+Malta,MLT,2014,8.773,0.0,neet,Male
+Malta,MLT,2015,9.298,0.0,neet,Male
+Malta,MLT,2016,6.855,0.0,neet,Male
+Malta,MLT,2017,8.414,0.0,neet,Male
+Malta,MLT,2018,6.901,0.0,neet,Male
+Malta,MLT,2019,8.358,0.0,neet,Male
+Malta,MLT,2020,11.003,0.0,neet,Male
+Malta,MLT,2021,11.506,0.0,neet,Male
+Malta,MLT,2022,6.097,0.0,neet,Male
+Malta,MLT,2023,8.006,0.0,neet,Male
+Malta,MLT,2024,7.625,0.0,neet,Male
+Malta,MLT,2025,8.046,0.0,neet,Male
+Marshall Islands,MHL,2019,39.394,0.0,neet,Male
+Marshall Islands,MHL,2021,38.075,1.0,neet,Male
+Mauritania,MRT,2012,23.506,1.0,neet,Male
+Mauritania,MRT,2017,22.694,0.0,neet,Male
+Mauritania,MRT,2019,32.026,0.0,neet,Male
+Mauritius,MUS,2001,21.68,1.0,neet,Male
+Mauritius,MUS,2002,19.456,0.0,neet,Male
+Mauritius,MUS,2003,14.097,1.0,neet,Male
+Mauritius,MUS,2004,16.924,0.0,neet,Male
+Mauritius,MUS,2005,16.555,0.0,neet,Male
+Mauritius,MUS,2006,13.187,0.0,neet,Male
+Mauritius,MUS,2007,13.673,0.0,neet,Male
+Mauritius,MUS,2008,13.118,0.0,neet,Male
+Mauritius,MUS,2009,14.699,0.0,neet,Male
+Mauritius,MUS,2010,15.192,0.0,neet,Male
+Mauritius,MUS,2011,15.444,0.0,neet,Male
+Mauritius,MUS,2012,16.187,0.0,neet,Male
+Mauritius,MUS,2013,15.042,0.0,neet,Male
+Mauritius,MUS,2014,15.425,0.0,neet,Male
+Mauritius,MUS,2015,15.685,0.0,neet,Male
+Mauritius,MUS,2016,15.091,0.0,neet,Male
+Mauritius,MUS,2017,14.839,0.0,neet,Male
+Mauritius,MUS,2018,17.053,0.0,neet,Male
+Mauritius,MUS,2019,14.948,0.0,neet,Male
+Mauritius,MUS,2020,36.145,1.0,neet,Male
+Mauritius,MUS,2021,29.923,0.0,neet,Male
+Mauritius,MUS,2022,18.702,0.0,neet,Male
+Mauritius,MUS,2023,14.634,0.0,neet,Male
+Mauritius,MUS,2024,10.884,0.0,neet,Male
+Mexico,MEX,2005,8.623,1.0,neet,Male
+Mexico,MEX,2006,8.698,0.0,neet,Male
+Mexico,MEX,2007,8.859,1.0,neet,Male
+Mexico,MEX,2008,9.51,0.0,neet,Male
+Mexico,MEX,2009,10.903,0.0,neet,Male
+Mexico,MEX,2010,11.121,0.0,neet,Male
+Mexico,MEX,2011,10.683,0.0,neet,Male
+Mexico,MEX,2012,9.877,0.0,neet,Male
+Mexico,MEX,2013,9.466,0.0,neet,Male
+Mexico,MEX,2014,9.303,0.0,neet,Male
+Mexico,MEX,2015,8.795,0.0,neet,Male
+Mexico,MEX,2016,8.581,0.0,neet,Male
+Mexico,MEX,2017,8.081,0.0,neet,Male
+Mexico,MEX,2018,8.297,0.0,neet,Male
+Mexico,MEX,2019,8.883,0.0,neet,Male
+Mexico,MEX,2020,11.302,1.0,neet,Male
+Mexico,MEX,2021,9.447,0.0,neet,Male
+Mexico,MEX,2022,8.616,0.0,neet,Male
+Mexico,MEX,2023,7.945,0.0,neet,Male
+Mexico,MEX,2024,8.188,0.0,neet,Male
+Mexico,MEX,2025,8.686,0.0,neet,Male
+"Micronesia, Federated States of",FSM,2014,23.776,0.0,neet,Male
+Mongolia,MNG,2003,19.502,0.0,neet,Male
+Mongolia,MNG,2006,16.723,0.0,neet,Male
+Mongolia,MNG,2008,17.761,1.0,neet,Male
+Mongolia,MNG,2009,16.71,0.0,neet,Male
+Mongolia,MNG,2010,16.028,0.0,neet,Male
+Mongolia,MNG,2011,15.03,0.0,neet,Male
+Mongolia,MNG,2012,15.849,0.0,neet,Male
+Mongolia,MNG,2013,15.208,0.0,neet,Male
+Mongolia,MNG,2014,15.783,0.0,neet,Male
+Mongolia,MNG,2015,13.95,0.0,neet,Male
+Mongolia,MNG,2016,18.684,0.0,neet,Male
+Mongolia,MNG,2017,17.733,0.0,neet,Male
+Mongolia,MNG,2018,16.287,0.0,neet,Male
+Mongolia,MNG,2019,17.651,1.0,neet,Male
+Mongolia,MNG,2020,16.763,0.0,neet,Male
+Mongolia,MNG,2021,16.238,0.0,neet,Male
+Mongolia,MNG,2022,13.414,0.0,neet,Male
+Mongolia,MNG,2023,13.358,0.0,neet,Male
+Mongolia,MNG,2024,8.043,0.0,neet,Male
+Mongolia,MNG,2025,7.942,0.0,neet,Male
+Montenegro,MNE,2011,17.007,0.0,neet,Male
+Montenegro,MNE,2012,17.24,0.0,neet,Male
+Montenegro,MNE,2013,19.331,0.0,neet,Male
+Montenegro,MNE,2014,18.919,0.0,neet,Male
+Montenegro,MNE,2015,19.976,0.0,neet,Male
+Montenegro,MNE,2016,18.745,0.0,neet,Male
+Montenegro,MNE,2017,16.347,0.0,neet,Male
+Montenegro,MNE,2018,18.68,0.0,neet,Male
+Montenegro,MNE,2019,18.804,0.0,neet,Male
+Montenegro,MNE,2020,21.507,0.0,neet,Male
+Montenegro,MNE,2021,24.613,0.0,neet,Male
+Montenegro,MNE,2022,21.735,0.0,neet,Male
+Montenegro,MNE,2023,17.533,0.0,neet,Male
+Montenegro,MNE,2024,16.193,0.0,neet,Male
+Morocco,MAR,2014,16.567,0.0,neet,Male
+Mozambique,MOZ,2022,15.848,0.0,neet,Male
+Myanmar,MMR,2014,19.725,0.0,neet,Male
+Myanmar,MMR,2015,11.19,1.0,neet,Male
+Myanmar,MMR,2017,9.67,1.0,neet,Male
+Myanmar,MMR,2018,7.266,0.0,neet,Male
+Myanmar,MMR,2019,7.79,0.0,neet,Male
+Myanmar,MMR,2020,8.884,0.0,neet,Male
+Namibia,NAM,1994,20.425,0.0,neet,Male
+Namibia,NAM,2010,25.861,0.0,neet,Male
+Namibia,NAM,2012,26.987,1.0,neet,Male
+Namibia,NAM,2013,27.213,0.0,neet,Male
+Namibia,NAM,2014,27.811,0.0,neet,Male
+Namibia,NAM,2016,28.032,0.0,neet,Male
+Namibia,NAM,2018,29.372,0.0,neet,Male
+Namibia,NAM,2023,30.634,0.0,neet,Male
+Nauru,NRU,2006,51.376,0.0,neet,Male
+Nauru,NRU,2013,22.055,0.0,neet,Male
+Nauru,NRU,2021,33.366,0.0,neet,Male
+Nauru,NRU,2024,50.712,0.0,neet,Male
+Nepal,NPL,2008,13.056,1.0,neet,Male
+Nepal,NPL,2015,86.79,0.0,neet,Male
+Nepal,NPL,2017,21.156,1.0,neet,Male
+Netherlands,NLD,1983,9.646,0.0,neet,Male
+Netherlands,NLD,1985,7.508,0.0,neet,Male
+Netherlands,NLD,1987,5.598,0.0,neet,Male
+Netherlands,NLD,1988,5.367,0.0,neet,Male
+Netherlands,NLD,1989,4.579,0.0,neet,Male
+Netherlands,NLD,1990,3.962,0.0,neet,Male
+Netherlands,NLD,1991,3.757,0.0,neet,Male
+Netherlands,NLD,1992,3.452,0.0,neet,Male
+Netherlands,NLD,1993,4.65,0.0,neet,Male
+Netherlands,NLD,1994,6.044,0.0,neet,Male
+Netherlands,NLD,1995,6.593,0.0,neet,Male
+Netherlands,NLD,1996,10.847,0.0,neet,Male
+Netherlands,NLD,1997,10.044,0.0,neet,Male
+Netherlands,NLD,1998,6.766,0.0,neet,Male
+Netherlands,NLD,1999,7.377,0.0,neet,Male
+Netherlands,NLD,2000,2.715,0.0,neet,Male
+Netherlands,NLD,2001,2.693,0.0,neet,Male
+Netherlands,NLD,2002,2.88,0.0,neet,Male
+Netherlands,NLD,2003,4.162,0.0,neet,Male
+Netherlands,NLD,2004,4.654,0.0,neet,Male
+Netherlands,NLD,2005,6.347,0.0,neet,Male
+Netherlands,NLD,2006,5.027,0.0,neet,Male
+Netherlands,NLD,2007,3.946,0.0,neet,Male
+Netherlands,NLD,2008,4.121,0.0,neet,Male
+Netherlands,NLD,2009,5.141,0.0,neet,Male
+Netherlands,NLD,2010,4.899,0.0,neet,Male
+Netherlands,NLD,2011,4.215,0.0,neet,Male
+Netherlands,NLD,2012,4.722,0.0,neet,Male
+Netherlands,NLD,2013,5.761,0.0,neet,Male
+Netherlands,NLD,2014,5.229,0.0,neet,Male
+Netherlands,NLD,2015,4.497,0.0,neet,Male
+Netherlands,NLD,2016,4.516,0.0,neet,Male
+Netherlands,NLD,2017,4.554,0.0,neet,Male
+Netherlands,NLD,2018,4.165,0.0,neet,Male
+Netherlands,NLD,2019,4.401,0.0,neet,Male
+Netherlands,NLD,2020,5.213,0.0,neet,Male
+Netherlands,NLD,2021,3.439,0.0,neet,Male
+Netherlands,NLD,2022,3.053,0.0,neet,Male
+Netherlands,NLD,2023,3.517,0.0,neet,Male
+Netherlands,NLD,2024,4.108,0.0,neet,Male
+Netherlands,NLD,2025,3.778,0.0,neet,Male
+Netherlands Antilles,,2009,3.98,0.0,neet,Male
+Netherlands Antilles,,2011,4.58,0.0,neet,Male
+New Caledonia,NCL,2014,11.48,0.0,neet,Male
+New Caledonia,NCL,2017,36.623,0.0,neet,Male
+New Caledonia,NCL,2018,32.49,0.0,neet,Male
+New Caledonia,NCL,2019,26.982,0.0,neet,Male
+New Caledonia,NCL,2020,33.494,0.0,neet,Male
+New Caledonia,NCL,2022,22.878,0.0,neet,Male
+New Caledonia,NCL,2023,23.727,0.0,neet,Male
+New Zealand,NZL,2004,7.13,0.0,neet,Male
+New Zealand,NZL,2005,7.56,0.0,neet,Male
+New Zealand,NZL,2006,7.92,0.0,neet,Male
+New Zealand,NZL,2007,7.97,0.0,neet,Male
+New Zealand,NZL,2008,8.55,0.0,neet,Male
+New Zealand,NZL,2009,11.62,0.0,neet,Male
+New Zealand,NZL,2010,11.18,0.0,neet,Male
+New Zealand,NZL,2011,11.85,0.0,neet,Male
+New Zealand,NZL,2012,11.38,0.0,neet,Male
+New Zealand,NZL,2013,9.29,0.0,neet,Male
+New Zealand,NZL,2014,9.41,0.0,neet,Male
+New Zealand,NZL,2015,9.67,0.0,neet,Male
+New Zealand,NZL,2016,11.02,0.0,neet,Male
+New Zealand,NZL,2017,10.52,0.0,neet,Male
+New Zealand,NZL,2018,11.39,0.0,neet,Male
+New Zealand,NZL,2019,10.84,0.0,neet,Male
+New Zealand,NZL,2020,12.06,0.0,neet,Male
+New Zealand,NZL,2021,11.15,0.0,neet,Male
+New Zealand,NZL,2022,11.21,0.0,neet,Male
+New Zealand,NZL,2023,11.02,0.0,neet,Male
+New Zealand,NZL,2024,12.41,0.0,neet,Male
+Nicaragua,NIC,2001,12.049,1.0,neet,Male
+Nicaragua,NIC,2005,10.245,0.0,neet,Male
+Nicaragua,NIC,2012,7.358,1.0,neet,Male
+Nicaragua,NIC,2014,8.492,1.0,neet,Male
+Niger,NER,2011,6.267,1.0,neet,Male
+Niger,NER,2014,13.849,0.0,neet,Male
+Niger,NER,2017,56.938,1.0,neet,Male
+Niger,NER,2019,11.078,0.0,neet,Male
+Niger,NER,2022,8.749,0.0,neet,Male
+Nigeria,NGA,2011,23.039,1.0,neet,Male
+Nigeria,NGA,2013,23.124,0.0,neet,Male
+Nigeria,NGA,2016,23.162,0.0,neet,Male
+Nigeria,NGA,2019,21.184,0.0,neet,Male
+Nigeria,NGA,2022,8.82,0.0,neet,Male
+Nigeria,NGA,2023,8.52,0.0,neet,Male
+Nigeria,NGA,2024,10.519,1.0,neet,Male
+Niue,NIU,2017,12.644,0.0,neet,Male
+Niue,NIU,2022,13.83,0.0,neet,Male
+North Macedonia,MKD,2006,32.321,1.0,neet,Male
+North Macedonia,MKD,2007,32.07,0.0,neet,Male
+North Macedonia,MKD,2008,28.73,0.0,neet,Male
+North Macedonia,MKD,2009,25.673,0.0,neet,Male
+North Macedonia,MKD,2010,25.875,0.0,neet,Male
+North Macedonia,MKD,2011,24.961,0.0,neet,Male
+North Macedonia,MKD,2012,25.566,0.0,neet,Male
+North Macedonia,MKD,2013,23.377,0.0,neet,Male
+North Macedonia,MKD,2014,24.129,0.0,neet,Male
+North Macedonia,MKD,2015,24.809,0.0,neet,Male
+North Macedonia,MKD,2016,24.18,0.0,neet,Male
+North Macedonia,MKD,2017,24.142,0.0,neet,Male
+North Macedonia,MKD,2018,23.548,0.0,neet,Male
+North Macedonia,MKD,2019,17.683,0.0,neet,Male
+North Macedonia,MKD,2020,19.736,0.0,neet,Male
+North Macedonia,MKD,2021,18.764,0.0,neet,Male
+North Macedonia,MKD,2022,18.128,0.0,neet,Male
+North Macedonia,MKD,2023,18.689,0.0,neet,Male
+North Macedonia,MKD,2024,19.451,0.0,neet,Male
+North Macedonia,MKD,2025,20.992,0.0,neet,Male
+Norway,NOR,2003,11.264,0.0,neet,Male
+Norway,NOR,2004,10.2,0.0,neet,Male
+Norway,NOR,2005,12.745,0.0,neet,Male
+Norway,NOR,2006,5.1,0.0,neet,Male
+Norway,NOR,2007,4.867,0.0,neet,Male
+Norway,NOR,2008,4.445,0.0,neet,Male
+Norway,NOR,2009,5.869,0.0,neet,Male
+Norway,NOR,2010,6.114,0.0,neet,Male
+Norway,NOR,2011,5.814,0.0,neet,Male
+Norway,NOR,2012,6.099,0.0,neet,Male
+Norway,NOR,2013,6.386,0.0,neet,Male
+Norway,NOR,2014,6.398,0.0,neet,Male
+Norway,NOR,2015,6.908,0.0,neet,Male
+Norway,NOR,2016,6.691,0.0,neet,Male
+Norway,NOR,2017,6.135,0.0,neet,Male
+Norway,NOR,2018,6.16,0.0,neet,Male
+Norway,NOR,2019,5.686,0.0,neet,Male
+Norway,NOR,2020,7.105,0.0,neet,Male
+Norway,NOR,2021,7.398,0.0,neet,Male
+Norway,NOR,2022,6.862,0.0,neet,Male
+Norway,NOR,2023,5.918,0.0,neet,Male
+Norway,NOR,2024,6.359,0.0,neet,Male
+Norway,NOR,2025,6.225,0.0,neet,Male
+Oman,OMN,2022,20.76,0.0,neet,Male
+Pakistan,PAK,2005,14.541,0.0,neet,Male
+Pakistan,PAK,2006,9.166,1.0,neet,Male
+Pakistan,PAK,2007,8.035,0.0,neet,Male
+Pakistan,PAK,2008,7.636,0.0,neet,Male
+Pakistan,PAK,2009,7.269,0.0,neet,Male
+Pakistan,PAK,2010,7.606,0.0,neet,Male
+Pakistan,PAK,2011,8.296,0.0,neet,Male
+Pakistan,PAK,2012,14.345,0.0,neet,Male
+Pakistan,PAK,2013,8.089,1.0,neet,Male
+Pakistan,PAK,2014,7.551,0.0,neet,Male
+Pakistan,PAK,2015,7.407,0.0,neet,Male
+Pakistan,PAK,2016,13.888,0.0,neet,Male
+Pakistan,PAK,2018,7.545,0.0,neet,Male
+Pakistan,PAK,2019,7.6,0.0,neet,Male
+Pakistan,PAK,2020,20.052,1.0,neet,Male
+Pakistan,PAK,2021,13.59,0.0,neet,Male
+Pakistan,PAK,2025,13.133,0.0,neet,Male
+Palau,PLW,2000,26.91,0.0,neet,Male
+Palau,PLW,2014,11.131,0.0,neet,Male
+Palau,PLW,2020,16.962,0.0,neet,Male
+Palau,PLW,2023,12.252,0.0,neet,Male
+"Palestine, State of",PSE,2000,17.184,1.0,neet,Male
+"Palestine, State of",PSE,2001,25.305,0.0,neet,Male
+"Palestine, State of",PSE,2002,26.7,0.0,neet,Male
+"Palestine, State of",PSE,2003,22.663,0.0,neet,Male
+"Palestine, State of",PSE,2004,23.15,0.0,neet,Male
+"Palestine, State of",PSE,2005,21.038,0.0,neet,Male
+"Palestine, State of",PSE,2006,21.229,0.0,neet,Male
+"Palestine, State of",PSE,2007,21.974,0.0,neet,Male
+"Palestine, State of",PSE,2009,22.386,0.0,neet,Male
+"Palestine, State of",PSE,2010,22.742,0.0,neet,Male
+"Palestine, State of",PSE,2011,19.97,0.0,neet,Male
+"Palestine, State of",PSE,2012,21.463,0.0,neet,Male
+"Palestine, State of",PSE,2013,23.479,0.0,neet,Male
+"Palestine, State of",PSE,2014,25.953,0.0,neet,Male
+"Palestine, State of",PSE,2015,24.018,0.0,neet,Male
+"Palestine, State of",PSE,2016,24.35,0.0,neet,Male
+"Palestine, State of",PSE,2017,25.927,0.0,neet,Male
+"Palestine, State of",PSE,2018,26.326,0.0,neet,Male
+"Palestine, State of",PSE,2019,21.933,0.0,neet,Male
+"Palestine, State of",PSE,2020,25.39,0.0,neet,Male
+"Palestine, State of",PSE,2021,22.832,0.0,neet,Male
+"Palestine, State of",PSE,2022,19.936,0.0,neet,Male
+"Palestine, State of",PSE,2024,25.634,1.0,neet,Male
+"Palestine, State of",PSE,2025,24.817,0.0,neet,Male
+Panama,PAN,1997,15.961,1.0,neet,Male
+Panama,PAN,2003,15.6,0.0,neet,Male
+Panama,PAN,2006,11.461,1.0,neet,Male
+Panama,PAN,2007,9.632,0.0,neet,Male
+Panama,PAN,2008,12.108,0.0,neet,Male
+Panama,PAN,2009,10.47,0.0,neet,Male
+Panama,PAN,2010,10.742,1.0,neet,Male
+Panama,PAN,2011,11.917,0.0,neet,Male
+Panama,PAN,2012,8.886,0.0,neet,Male
+Panama,PAN,2013,8.684,0.0,neet,Male
+Panama,PAN,2014,10.235,0.0,neet,Male
+Panama,PAN,2015,9.959,0.0,neet,Male
+Panama,PAN,2016,10.299,0.0,neet,Male
+Panama,PAN,2017,10.63,0.0,neet,Male
+Panama,PAN,2018,9.905,0.0,neet,Male
+Panama,PAN,2019,10.952,0.0,neet,Male
+Panama,PAN,2020,15.182,1.0,neet,Male
+Panama,PAN,2021,15.715,1.0,neet,Male
+Panama,PAN,2022,13.229,0.0,neet,Male
+Panama,PAN,2023,9.169,0.0,neet,Male
+Panama,PAN,2024,10.276,0.0,neet,Male
+Panama,PAN,2025,11.52,0.0,neet,Male
+Papua New Guinea,PNG,2010,32.267,1.0,neet,Male
+Papua New Guinea,PNG,2022,24.385,0.0,neet,Male
+Paraguay,PRY,1998,11.097,1.0,neet,Male
+Paraguay,PRY,1999,12.666,1.0,neet,Male
+Paraguay,PRY,2001,11.076,1.0,neet,Male
+Paraguay,PRY,2002,12.456,1.0,neet,Male
+Paraguay,PRY,2003,11.45,0.0,neet,Male
+Paraguay,PRY,2004,9.381,0.0,neet,Male
+Paraguay,PRY,2005,9.071,0.0,neet,Male
+Paraguay,PRY,2006,9.169,0.0,neet,Male
+Paraguay,PRY,2007,9.787,0.0,neet,Male
+Paraguay,PRY,2008,7.24,0.0,neet,Male
+Paraguay,PRY,2009,9.044,0.0,neet,Male
+Paraguay,PRY,2010,10.718,0.0,neet,Male
+Paraguay,PRY,2011,10.131,0.0,neet,Male
+Paraguay,PRY,2012,8.395,0.0,neet,Male
+Paraguay,PRY,2013,8.144,0.0,neet,Male
+Paraguay,PRY,2014,9.407,0.0,neet,Male
+Paraguay,PRY,2015,10.8,0.0,neet,Male
+Paraguay,PRY,2016,10.011,0.0,neet,Male
+Paraguay,PRY,2017,10.328,0.0,neet,Male
+Peru,PER,1997,10.516,0.0,neet,Male
+Peru,PER,1998,10.786,0.0,neet,Male
+Peru,PER,1999,14.761,0.0,neet,Male
+Peru,PER,2000,17.236,0.0,neet,Male
+Peru,PER,2001,15.091,0.0,neet,Male
+Peru,PER,2002,9.508,1.0,neet,Male
+Peru,PER,2003,16.69,0.0,neet,Male
+Peru,PER,2004,15.442,0.0,neet,Male
+Peru,PER,2005,19.342,0.0,neet,Male
+Peru,PER,2006,13.504,0.0,neet,Male
+Peru,PER,2007,12.27,0.0,neet,Male
+Peru,PER,2008,12.06,0.0,neet,Male
+Peru,PER,2009,12.056,0.0,neet,Male
+Peru,PER,2010,11.969,0.0,neet,Male
+Peru,PER,2011,12.158,0.0,neet,Male
+Peru,PER,2012,11.733,0.0,neet,Male
+Peru,PER,2013,13.216,0.0,neet,Male
+Peru,PER,2014,13.243,0.0,neet,Male
+Peru,PER,2015,15.662,0.0,neet,Male
+Peru,PER,2016,16.085,0.0,neet,Male
+Peru,PER,2017,14.266,0.0,neet,Male
+Peru,PER,2018,14.459,0.0,neet,Male
+Peru,PER,2019,13.626,0.0,neet,Male
+Peru,PER,2020,22.052,1.0,neet,Male
+Peru,PER,2021,19.507,0.0,neet,Male
+Peru,PER,2022,19.882,0.0,neet,Male
+Philippines,PHL,2006,18.477,0.0,neet,Male
+Philippines,PHL,2007,18.991,0.0,neet,Male
+Philippines,PHL,2008,18.394,0.0,neet,Male
+Philippines,PHL,2009,18.659,0.0,neet,Male
+Philippines,PHL,2010,19.329,0.0,neet,Male
+Philippines,PHL,2011,18.051,0.0,neet,Male
+Philippines,PHL,2012,18.272,0.0,neet,Male
+Philippines,PHL,2013,18.189,0.0,neet,Male
+Philippines,PHL,2014,17.512,0.0,neet,Male
+Philippines,PHL,2015,17.704,0.0,neet,Male
+Philippines,PHL,2016,16.058,1.0,neet,Male
+Philippines,PHL,2017,15.79,0.0,neet,Male
+Philippines,PHL,2018,14.758,0.0,neet,Male
+Philippines,PHL,2019,14.193,0.0,neet,Male
+Philippines,PHL,2020,17.682,0.0,neet,Male
+Philippines,PHL,2021,14.541,1.0,neet,Male
+Philippines,PHL,2022,10.396,0.0,neet,Male
+Philippines,PHL,2023,2.135,0.0,neet,Male
+Philippines,PHL,2024,12.88,0.0,neet,Male
+Poland,POL,1997,12.275,0.0,neet,Male
+Poland,POL,2000,17.442,0.0,neet,Male
+Poland,POL,2001,15.986,0.0,neet,Male
+Poland,POL,2002,16.718,0.0,neet,Male
+Poland,POL,2003,16.285,0.0,neet,Male
+Poland,POL,2004,15.258,0.0,neet,Male
+Poland,POL,2005,14.302,0.0,neet,Male
+Poland,POL,2006,13.753,0.0,neet,Male
+Poland,POL,2007,10.736,0.0,neet,Male
+Poland,POL,2008,9.263,0.0,neet,Male
+Poland,POL,2009,11.396,0.0,neet,Male
+Poland,POL,2010,12.429,0.0,neet,Male
+Poland,POL,2011,12.979,0.0,neet,Male
+Poland,POL,2012,13.151,0.0,neet,Male
+Poland,POL,2013,13.896,0.0,neet,Male
+Poland,POL,2014,13.708,0.0,neet,Male
+Poland,POL,2015,12.059,1.0,neet,Male
+Poland,POL,2016,11.012,0.0,neet,Male
+Poland,POL,2017,9.438,0.0,neet,Male
+Poland,POL,2018,8.55,0.0,neet,Male
+Poland,POL,2019,8.376,0.0,neet,Male
+Poland,POL,2020,9.283,0.0,neet,Male
+Poland,POL,2021,11.555,0.0,neet,Male
+Poland,POL,2022,9.805,0.0,neet,Male
+Poland,POL,2023,10.115,0.0,neet,Male
+Poland,POL,2024,10.658,0.0,neet,Male
+Poland,POL,2025,9.134,0.0,neet,Male
+Portugal,PRT,1986,13.834,0.0,neet,Male
+Portugal,PRT,1987,12.109,0.0,neet,Male
+Portugal,PRT,1988,9.795,0.0,neet,Male
+Portugal,PRT,1989,7.526,0.0,neet,Male
+Portugal,PRT,1990,7.799,0.0,neet,Male
+Portugal,PRT,1991,6.303,0.0,neet,Male
+Portugal,PRT,1992,8.289,0.0,neet,Male
+Portugal,PRT,1993,7.897,0.0,neet,Male
+Portugal,PRT,1994,8.926,0.0,neet,Male
+Portugal,PRT,1995,9.866,0.0,neet,Male
+Portugal,PRT,1996,9.569,0.0,neet,Male
+Portugal,PRT,1997,8.198,0.0,neet,Male
+Portugal,PRT,1998,7.762,0.0,neet,Male
+Portugal,PRT,1999,7.999,0.0,neet,Male
+Portugal,PRT,2000,6.841,0.0,neet,Male
+Portugal,PRT,2001,7.0,0.0,neet,Male
+Portugal,PRT,2002,8.288,0.0,neet,Male
+Portugal,PRT,2003,8.953,0.0,neet,Male
+Portugal,PRT,2004,9.706,0.0,neet,Male
+Portugal,PRT,2005,10.192,0.0,neet,Male
+Portugal,PRT,2006,9.864,0.0,neet,Male
+Portugal,PRT,2007,9.758,0.0,neet,Male
+Portugal,PRT,2008,8.924,0.0,neet,Male
+Portugal,PRT,2009,10.658,0.0,neet,Male
+Portugal,PRT,2010,10.411,0.0,neet,Male
+Portugal,PRT,2011,12.263,0.0,neet,Male
+Portugal,PRT,2012,14.605,0.0,neet,Male
+Portugal,PRT,2013,14.279,0.0,neet,Male
+Portugal,PRT,2014,12.215,0.0,neet,Male
+Portugal,PRT,2015,10.334,0.0,neet,Male
+Portugal,PRT,2016,10.678,0.0,neet,Male
+Portugal,PRT,2017,9.12,0.0,neet,Male
+Portugal,PRT,2018,8.367,0.0,neet,Male
+Portugal,PRT,2019,7.405,0.0,neet,Male
+Portugal,PRT,2020,9.508,0.0,neet,Male
+Portugal,PRT,2021,8.556,0.0,neet,Male
+Portugal,PRT,2022,7.672,0.0,neet,Male
+Portugal,PRT,2023,8.872,0.0,neet,Male
+Portugal,PRT,2024,8.03,0.0,neet,Male
+Portugal,PRT,2025,6.96,0.0,neet,Male
+Puerto Rico,PRI,2015,22.982,0.0,neet,Male
+Puerto Rico,PRI,2020,20.708,0.0,neet,Male
+Republic of Korea,KOR,2000,11.377,0.0,neet,Male
+Republic of Korea,KOR,2001,12.34,0.0,neet,Male
+Republic of Korea,KOR,2002,11.327,0.0,neet,Male
+Republic of Moldova,MDA,2000,26.029,0.0,neet,Male
+Republic of Moldova,MDA,2001,27.059,0.0,neet,Male
+Republic of Moldova,MDA,2002,28.589,0.0,neet,Male
+Republic of Moldova,MDA,2003,29.212,0.0,neet,Male
+Republic of Moldova,MDA,2004,30.333,0.0,neet,Male
+Republic of Moldova,MDA,2005,30.16,0.0,neet,Male
+Republic of Moldova,MDA,2006,27.062,0.0,neet,Male
+Republic of Moldova,MDA,2007,27.194,0.0,neet,Male
+Republic of Moldova,MDA,2008,24.494,0.0,neet,Male
+Republic of Moldova,MDA,2009,24.749,0.0,neet,Male
+Republic of Moldova,MDA,2010,23.418,0.0,neet,Male
+Republic of Moldova,MDA,2011,23.344,0.0,neet,Male
+Republic of Moldova,MDA,2012,22.724,0.0,neet,Male
+Republic of Moldova,MDA,2013,22.616,0.0,neet,Male
+Republic of Moldova,MDA,2014,20.369,0.0,neet,Male
+Republic of Moldova,MDA,2015,18.488,0.0,neet,Male
+Republic of Moldova,MDA,2016,19.674,0.0,neet,Male
+Republic of Moldova,MDA,2017,18.356,0.0,neet,Male
+Republic of Moldova,MDA,2018,21.387,0.0,neet,Male
+Republic of Moldova,MDA,2019,18.884,0.0,neet,Male
+Republic of Moldova,MDA,2020,16.603,0.0,neet,Male
+Republic of Moldova,MDA,2021,13.8,0.0,neet,Male
+Republic of Moldova,MDA,2022,15.155,0.0,neet,Male
+Republic of Moldova,MDA,2023,14.556,0.0,neet,Male
+Republic of Moldova,MDA,2024,12.18,0.0,neet,Male
+Republic of Moldova,MDA,2025,8.104,0.0,neet,Male
+Romania,ROU,1997,15.574,1.0,neet,Male
+Romania,ROU,1998,16.369,0.0,neet,Male
+Romania,ROU,1999,16.306,0.0,neet,Male
+Romania,ROU,2000,16.088,0.0,neet,Male
+Romania,ROU,2001,14.813,0.0,neet,Male
+Romania,ROU,2002,18.832,0.0,neet,Male
+Romania,ROU,2003,17.37,0.0,neet,Male
+Romania,ROU,2004,21.285,0.0,neet,Male
+Romania,ROU,2005,20.003,0.0,neet,Male
+Romania,ROU,2006,19.361,0.0,neet,Male
+Romania,ROU,2007,19.154,0.0,neet,Male
+Romania,ROU,2008,17.967,0.0,neet,Male
+Romania,ROU,2009,18.442,0.0,neet,Male
+Romania,ROU,2010,14.176,0.0,neet,Male
+Romania,ROU,2011,16.302,0.0,neet,Male
+Romania,ROU,2012,15.179,0.0,neet,Male
+Romania,ROU,2013,15.307,0.0,neet,Male
+Romania,ROU,2014,15.34,0.0,neet,Male
+Romania,ROU,2015,14.983,0.0,neet,Male
+Romania,ROU,2016,14.106,0.0,neet,Male
+Romania,ROU,2017,12.061,0.0,neet,Male
+Romania,ROU,2018,11.35,0.0,neet,Male
+Romania,ROU,2019,11.52,0.0,neet,Male
+Romania,ROU,2020,11.574,0.0,neet,Male
+Romania,ROU,2021,14.736,0.0,neet,Male
+Romania,ROU,2022,14.294,0.0,neet,Male
+Romania,ROU,2023,13.623,0.0,neet,Male
+Romania,ROU,2024,13.529,0.0,neet,Male
+Romania,ROU,2025,13.211,0.0,neet,Male
+Russian Federation,RUS,2009,10.49,0.0,neet,Male
+Russian Federation,RUS,2010,10.58,0.0,neet,Male
+Russian Federation,RUS,2011,10.56,0.0,neet,Male
+Russian Federation,RUS,2012,9.93,0.0,neet,Male
+Russian Federation,RUS,2013,9.51,0.0,neet,Male
+Russian Federation,RUS,2014,9.71,0.0,neet,Male
+Russian Federation,RUS,2015,9.88,0.0,neet,Male
+Russian Federation,RUS,2016,10.58,0.0,neet,Male
+Russian Federation,RUS,2022,9.029,0.0,neet,Male
+Russian Federation,RUS,2023,7.571,0.0,neet,Male
+Russian Federation,RUS,2024,7.088,0.0,neet,Male
+Russian Federation,RUS,2025,5.456,0.0,neet,Male
+Rwanda,RWA,2014,4.296,1.0,neet,Male
+Rwanda,RWA,2017,20.903,1.0,neet,Male
+Rwanda,RWA,2018,21.487,0.0,neet,Male
+Rwanda,RWA,2019,24.114,0.0,neet,Male
+Rwanda,RWA,2020,22.685,0.0,neet,Male
+Rwanda,RWA,2021,27.256,0.0,neet,Male
+Rwanda,RWA,2022,27.261,0.0,neet,Male
+Rwanda,RWA,2023,24.498,0.0,neet,Male
+Rwanda,RWA,2024,21.757,0.0,neet,Male
+Rwanda,RWA,2025,12.717,0.0,neet,Male
+Réunion,REU,2012,29.35,0.0,neet,Male
+Saint Lucia,LCA,2016,35.196,0.0,neet,Male
+Saint Lucia,LCA,2017,35.082,1.0,neet,Male
+Saint Lucia,LCA,2018,33.846,0.0,neet,Male
+Saint Lucia,LCA,2019,32.122,0.0,neet,Male
+Saint Lucia,LCA,2020,38.304,0.0,neet,Male
+Saint Lucia,LCA,2021,39.589,0.0,neet,Male
+Saint Lucia,LCA,2022,30.289,0.0,neet,Male
+Saint Lucia,LCA,2023,29.468,0.0,neet,Male
+Saint Lucia,LCA,2024,24.308,0.0,neet,Male
+Saint Lucia,LCA,2025,26.227,0.0,neet,Male
+Samoa,WSM,2012,39.429,1.0,neet,Male
+Samoa,WSM,2017,22.383,1.0,neet,Male
+Samoa,WSM,2018,20.239,0.0,neet,Male
+Samoa,WSM,2022,27.611,1.0,neet,Male
+Sao Tome and Principe,STP,2017,39.828,0.0,neet,Male
+Saudi Arabia,SAU,2019,8.553,0.0,neet,Male
+Saudi Arabia,SAU,2020,14.547,0.0,neet,Male
+Saudi Arabia,SAU,2021,14.973,0.0,neet,Male
+Saudi Arabia,SAU,2022,13.504,0.0,neet,Male
+Saudi Arabia,SAU,2023,13.28,0.0,neet,Male
+Saudi Arabia,SAU,2024,12.552,0.0,neet,Male
+Saudi Arabia,SAU,2025,12.594,0.0,neet,Male
+Senegal,SEN,2011,15.898,1.0,neet,Male
+Senegal,SEN,2015,28.761,0.0,neet,Male
+Senegal,SEN,2016,18.935,0.0,neet,Male
+Senegal,SEN,2017,26.204,0.0,neet,Male
+Senegal,SEN,2019,21.613,0.0,neet,Male
+Senegal,SEN,2022,25.111,0.0,neet,Male
+Senegal,SEN,2023,21.332,0.0,neet,Male
+Senegal,SEN,2024,26.637,0.0,neet,Male
+Senegal,SEN,2025,25.614,0.0,neet,Male
+Serbia,SRB,2007,19.305,0.0,neet,Male
+Serbia,SRB,2008,19.395,1.0,neet,Male
+Serbia,SRB,2009,21.575,0.0,neet,Male
+Serbia,SRB,2010,22.813,0.0,neet,Male
+Serbia,SRB,2011,23.035,0.0,neet,Male
+Serbia,SRB,2012,22.027,1.0,neet,Male
+Serbia,SRB,2013,19.773,1.0,neet,Male
+Serbia,SRB,2014,21.497,1.0,neet,Male
+Serbia,SRB,2015,20.645,0.0,neet,Male
+Serbia,SRB,2016,17.511,0.0,neet,Male
+Serbia,SRB,2017,17.511,0.0,neet,Male
+Serbia,SRB,2018,16.48,0.0,neet,Male
+Serbia,SRB,2019,15.17,0.0,neet,Male
+Serbia,SRB,2020,17.198,0.0,neet,Male
+Serbia,SRB,2021,16.631,0.0,neet,Male
+Serbia,SRB,2022,13.281,0.0,neet,Male
+Serbia,SRB,2023,12.626,0.0,neet,Male
+Serbia,SRB,2024,12.697,0.0,neet,Male
+Serbia,SRB,2025,13.114,0.0,neet,Male
+Seychelles,SYC,2019,21.282,0.0,neet,Male
+Seychelles,SYC,2020,29.821,0.0,neet,Male
+Seychelles,SYC,2023,23.465,0.0,neet,Male
+Seychelles,SYC,2024,18.045,0.0,neet,Male
+Seychelles,SYC,2025,18.653,0.0,neet,Male
+Sierra Leone,SLE,2003,18.868,0.0,neet,Male
+Sierra Leone,SLE,2014,31.054,0.0,neet,Male
+Sierra Leone,SLE,2018,24.389,0.0,neet,Male
+Singapore,SGP,2013,2.8,0.0,neet,Male
+Singapore,SGP,2014,2.5,0.0,neet,Male
+Singapore,SGP,2015,2.7,0.0,neet,Male
+Singapore,SGP,2016,2.9,0.0,neet,Male
+Singapore,SGP,2017,3.6,0.0,neet,Male
+Singapore,SGP,2018,3.1,0.0,neet,Male
+Singapore,SGP,2019,3.19,0.0,neet,Male
+Singapore,SGP,2020,3.41,0.0,neet,Male
+Singapore,SGP,2021,7.78,0.0,neet,Male
+Singapore,SGP,2022,7.555,0.0,neet,Male
+Singapore,SGP,2023,7.528,0.0,neet,Male
+Singapore,SGP,2024,7.274,0.0,neet,Male
+Singapore,SGP,2025,7.702,0.0,neet,Male
+Slovakia,SVK,2002,23.82,0.0,neet,Male
+Slovakia,SVK,2003,19.951,0.0,neet,Male
+Slovakia,SVK,2004,18.906,0.0,neet,Male
+Slovakia,SVK,2005,15.424,0.0,neet,Male
+Slovakia,SVK,2006,12.156,0.0,neet,Male
+Slovakia,SVK,2007,10.02,0.0,neet,Male
+Slovakia,SVK,2008,9.795,0.0,neet,Male
+Slovakia,SVK,2009,12.603,0.0,neet,Male
+Slovakia,SVK,2010,14.037,0.0,neet,Male
+Slovakia,SVK,2011,14.165,0.0,neet,Male
+Slovakia,SVK,2012,14.805,0.0,neet,Male
+Slovakia,SVK,2013,14.505,0.0,neet,Male
+Slovakia,SVK,2014,13.767,0.0,neet,Male
+Slovakia,SVK,2015,13.582,0.0,neet,Male
+Slovakia,SVK,2016,11.271,0.0,neet,Male
+Slovakia,SVK,2017,10.673,0.0,neet,Male
+Slovakia,SVK,2018,8.572,0.0,neet,Male
+Slovakia,SVK,2019,9.221,0.0,neet,Male
+Slovakia,SVK,2020,9.773,0.0,neet,Male
+Slovakia,SVK,2021,10.682,1.0,neet,Male
+Slovakia,SVK,2022,10.387,0.0,neet,Male
+Slovakia,SVK,2023,10.24,0.0,neet,Male
+Slovakia,SVK,2024,8.853,0.0,neet,Male
+Slovakia,SVK,2025,8.125,0.0,neet,Male
+Slovenia,SVN,1996,10.537,1.0,neet,Male
+Slovenia,SVN,1997,11.204,0.0,neet,Male
+Slovenia,SVN,2000,10.866,0.0,neet,Male
+Slovenia,SVN,2001,9.31,0.0,neet,Male
+Slovenia,SVN,2002,8.318,0.0,neet,Male
+Slovenia,SVN,2003,7.076,0.0,neet,Male
+Slovenia,SVN,2004,5.957,0.0,neet,Male
+Slovenia,SVN,2005,8.188,0.0,neet,Male
+Slovenia,SVN,2006,8.412,0.0,neet,Male
+Slovenia,SVN,2007,6.8,0.0,neet,Male
+Slovenia,SVN,2008,6.73,0.0,neet,Male
+Slovenia,SVN,2009,7.913,0.0,neet,Male
+Slovenia,SVN,2010,8.078,0.0,neet,Male
+Slovenia,SVN,2011,7.768,0.0,neet,Male
+Slovenia,SVN,2012,9.692,0.0,neet,Male
+Slovenia,SVN,2013,9.85,0.0,neet,Male
+Slovenia,SVN,2014,9.664,0.0,neet,Male
+Slovenia,SVN,2015,9.95,0.0,neet,Male
+Slovenia,SVN,2016,9.084,0.0,neet,Male
+Slovenia,SVN,2017,6.749,0.0,neet,Male
+Slovenia,SVN,2018,6.079,0.0,neet,Male
+Slovenia,SVN,2019,6.047,0.0,neet,Male
+Slovenia,SVN,2020,6.929,0.0,neet,Male
+Slovenia,SVN,2021,6.802,0.0,neet,Male
+Slovenia,SVN,2022,7.48,0.0,neet,Male
+Slovenia,SVN,2023,7.082,0.0,neet,Male
+Slovenia,SVN,2024,7.59,0.0,neet,Male
+Slovenia,SVN,2025,7.696,0.0,neet,Male
+Solomon Islands,SLB,1999,44.598,0.0,neet,Male
+Solomon Islands,SLB,2013,5.096,0.0,neet,Male
+Somalia,SOM,2019,37.23,0.0,neet,Male
+Somalia,SOM,2022,42.073,0.0,neet,Male
+South Africa,ZAF,2000,27.782,1.0,neet,Male
+South Africa,ZAF,2001,29.772,0.0,neet,Male
+South Africa,ZAF,2002,30.38,0.0,neet,Male
+South Africa,ZAF,2003,31.085,0.0,neet,Male
+South Africa,ZAF,2004,29.733,0.0,neet,Male
+South Africa,ZAF,2005,29.424,0.0,neet,Male
+South Africa,ZAF,2006,28.245,0.0,neet,Male
+South Africa,ZAF,2007,27.696,0.0,neet,Male
+South Africa,ZAF,2011,32.655,0.0,neet,Male
+South Africa,ZAF,2013,29.256,0.0,neet,Male
+South Africa,ZAF,2014,28.759,0.0,neet,Male
+South Africa,ZAF,2015,27.948,0.0,neet,Male
+South Africa,ZAF,2016,28.588,0.0,neet,Male
+South Africa,ZAF,2017,28.228,0.0,neet,Male
+South Africa,ZAF,2018,28.986,0.0,neet,Male
+South Africa,ZAF,2019,30.653,0.0,neet,Male
+South Africa,ZAF,2020,30.983,0.0,neet,Male
+South Africa,ZAF,2021,31.246,0.0,neet,Male
+South Africa,ZAF,2022,33.741,0.0,neet,Male
+South Africa,ZAF,2023,32.453,0.0,neet,Male
+South Africa,ZAF,2024,33.618,0.0,neet,Male
+South Africa,ZAF,2025,31.26,0.0,neet,Male
+South Sudan,SSD,2008,25.725,0.0,neet,Male
+Spain,ESP,1986,26.502,0.0,neet,Male
+Spain,ESP,1987,21.283,0.0,neet,Male
+Spain,ESP,1988,19.22,0.0,neet,Male
+Spain,ESP,1989,15.431,0.0,neet,Male
+Spain,ESP,1990,13.724,0.0,neet,Male
+Spain,ESP,1991,14.543,0.0,neet,Male
+Spain,ESP,1992,15.014,0.0,neet,Male
+Spain,ESP,1993,19.128,0.0,neet,Male
+Spain,ESP,1994,19.031,0.0,neet,Male
+Spain,ESP,1995,16.652,0.0,neet,Male
+Spain,ESP,1996,16.593,0.0,neet,Male
+Spain,ESP,1997,15.045,0.0,neet,Male
+Spain,ESP,1998,22.031,0.0,neet,Male
+Spain,ESP,1999,10.54,0.0,neet,Male
+Spain,ESP,2000,9.164,0.0,neet,Male
+Spain,ESP,2001,8.986,0.0,neet,Male
+Spain,ESP,2002,9.33,0.0,neet,Male
+Spain,ESP,2003,9.961,0.0,neet,Male
+Spain,ESP,2004,10.312,0.0,neet,Male
+Spain,ESP,2005,11.119,0.0,neet,Male
+Spain,ESP,2006,9.847,0.0,neet,Male
+Spain,ESP,2007,9.435,0.0,neet,Male
+Spain,ESP,2008,13.314,0.0,neet,Male
+Spain,ESP,2009,18.559,0.0,neet,Male
+Spain,ESP,2010,18.774,0.0,neet,Male
+Spain,ESP,2011,18.647,0.0,neet,Male
+Spain,ESP,2012,17.542,0.0,neet,Male
+Spain,ESP,2013,18.979,0.0,neet,Male
+Spain,ESP,2014,16.924,0.0,neet,Male
+Spain,ESP,2015,16.062,0.0,neet,Male
+Spain,ESP,2016,14.273,0.0,neet,Male
+Spain,ESP,2017,12.62,0.0,neet,Male
+Spain,ESP,2018,12.46,0.0,neet,Male
+Spain,ESP,2019,11.959,0.0,neet,Male
+Spain,ESP,2020,15.089,0.0,neet,Male
+Spain,ESP,2021,13.104,0.0,neet,Male
+Spain,ESP,2022,9.261,0.0,neet,Male
+Spain,ESP,2023,9.635,0.0,neet,Male
+Spain,ESP,2024,9.936,0.0,neet,Male
+Spain,ESP,2025,9.931,0.0,neet,Male
+Sri Lanka,LKA,2010,17.523,1.0,neet,Male
+Sri Lanka,LKA,2011,15.988,1.0,neet,Male
+Sri Lanka,LKA,2013,18.852,0.0,neet,Male
+Sri Lanka,LKA,2014,20.167,0.0,neet,Male
+Sri Lanka,LKA,2015,17.411,0.0,neet,Male
+Sri Lanka,LKA,2016,18.069,0.0,neet,Male
+Sri Lanka,LKA,2017,16.775,0.0,neet,Male
+Sri Lanka,LKA,2018,17.052,0.0,neet,Male
+Sri Lanka,LKA,2019,13.335,0.0,neet,Male
+Sri Lanka,LKA,2020,15.331,0.0,neet,Male
+Sri Lanka,LKA,2021,14.363,0.0,neet,Male
+Sri Lanka,LKA,2022,13.535,0.0,neet,Male
+Sri Lanka,LKA,2023,13.736,0.0,neet,Male
+Sri Lanka,LKA,2024,11.908,0.0,neet,Male
+Sudan,SDN,2008,23.155,0.0,neet,Male
+Sudan,SDN,2011,20.264,0.0,neet,Male
+Sudan,SDN,2022,29.563,1.0,neet,Male
+Suriname,SUR,2016,14.727,0.0,neet,Male
+Suriname,SUR,2022,10.611,0.0,neet,Male
+Sweden,SWE,1995,55.672,0.0,neet,Male
+Sweden,SWE,1996,11.297,0.0,neet,Male
+Sweden,SWE,1997,11.551,0.0,neet,Male
+Sweden,SWE,1999,9.544,0.0,neet,Male
+Sweden,SWE,2000,19.086,0.0,neet,Male
+Sweden,SWE,2001,10.17,0.0,neet,Male
+Sweden,SWE,2002,10.057,0.0,neet,Male
+Sweden,SWE,2003,9.393,0.0,neet,Male
+Sweden,SWE,2004,10.388,0.0,neet,Male
+Sweden,SWE,2005,15.062,0.0,neet,Male
+Sweden,SWE,2006,9.634,0.0,neet,Male
+Sweden,SWE,2007,7.593,0.0,neet,Male
+Sweden,SWE,2008,7.528,0.0,neet,Male
+Sweden,SWE,2009,9.791,0.0,neet,Male
+Sweden,SWE,2010,7.898,0.0,neet,Male
+Sweden,SWE,2011,7.71,0.0,neet,Male
+Sweden,SWE,2012,7.958,0.0,neet,Male
+Sweden,SWE,2013,7.822,0.0,neet,Male
+Sweden,SWE,2014,7.612,0.0,neet,Male
+Sweden,SWE,2015,7.006,0.0,neet,Male
+Sweden,SWE,2016,6.973,0.0,neet,Male
+Sweden,SWE,2017,6.274,0.0,neet,Male
+Sweden,SWE,2018,6.346,0.0,neet,Male
+Sweden,SWE,2019,5.633,0.0,neet,Male
+Sweden,SWE,2020,6.61,0.0,neet,Male
+Sweden,SWE,2021,5.426,0.0,neet,Male
+Sweden,SWE,2022,5.065,0.0,neet,Male
+Sweden,SWE,2023,5.082,0.0,neet,Male
+Sweden,SWE,2024,5.992,0.0,neet,Male
+Sweden,SWE,2025,4.749,0.0,neet,Male
+Switzerland,CHE,1991,8.832,1.0,neet,Male
+Switzerland,CHE,1992,7.476,0.0,neet,Male
+Switzerland,CHE,1993,9.082,0.0,neet,Male
+Switzerland,CHE,1994,9.719,0.0,neet,Male
+Switzerland,CHE,1995,9.046,0.0,neet,Male
+Switzerland,CHE,1996,6.263,0.0,neet,Male
+Switzerland,CHE,1997,6.672,0.0,neet,Male
+Switzerland,CHE,1998,4.846,0.0,neet,Male
+Switzerland,CHE,1999,5.951,0.0,neet,Male
+Switzerland,CHE,2000,4.831,0.0,neet,Male
+Switzerland,CHE,2001,6.623,0.0,neet,Male
+Switzerland,CHE,2002,7.143,0.0,neet,Male
+Switzerland,CHE,2003,8.132,0.0,neet,Male
+Switzerland,CHE,2004,8.021,0.0,neet,Male
+Switzerland,CHE,2005,8.721,0.0,neet,Male
+Switzerland,CHE,2006,8.464,0.0,neet,Male
+Switzerland,CHE,2007,7.859,0.0,neet,Male
+Switzerland,CHE,2008,8.132,0.0,neet,Male
+Switzerland,CHE,2009,8.731,0.0,neet,Male
+Switzerland,CHE,2010,8.15,0.0,neet,Male
+Switzerland,CHE,2011,8.405,0.0,neet,Male
+Switzerland,CHE,2012,9.6,0.0,neet,Male
+Switzerland,CHE,2013,10.26,0.0,neet,Male
+Switzerland,CHE,2014,10.05,0.0,neet,Male
+Switzerland,CHE,2015,9.944,0.0,neet,Male
+Switzerland,CHE,2016,9.287,0.0,neet,Male
+Switzerland,CHE,2017,9.302,0.0,neet,Male
+Switzerland,CHE,2018,8.845,0.0,neet,Male
+Switzerland,CHE,2019,9.454,0.0,neet,Male
+Switzerland,CHE,2020,10.031,0.0,neet,Male
+Switzerland,CHE,2021,10.287,0.0,neet,Male
+Switzerland,CHE,2022,9.563,0.0,neet,Male
+Switzerland,CHE,2023,6.831,0.0,neet,Male
+Switzerland,CHE,2024,7.878,0.0,neet,Male
+Switzerland,CHE,2025,7.577,0.0,neet,Male
+Tajikistan,TJK,2003,23.091,0.0,neet,Male
+Tajikistan,TJK,2007,24.855,0.0,neet,Male
+Tajikistan,TJK,2009,30.419,0.0,neet,Male
+Tajikistan,TJK,2016,26.314,0.0,neet,Male
+"Tanzania, United Republic of",TZA,2001,10.39,1.0,neet,Male
+"Tanzania, United Republic of",TZA,2005,6.68,0.0,neet,Male
+"Tanzania, United Republic of",TZA,2006,6.675,1.0,neet,Male
+"Tanzania, United Republic of",TZA,2008,6.722,0.0,neet,Male
+"Tanzania, United Republic of",TZA,2010,8.737,0.0,neet,Male
+"Tanzania, United Republic of",TZA,2012,13.655,0.0,neet,Male
+"Tanzania, United Republic of",TZA,2014,10.622,1.0,neet,Male
+"Tanzania, United Republic of",TZA,2020,7.254,1.0,neet,Male
+"Tanzania, United Republic of",TZA,2024,7.771,1.0,neet,Male
+"Tanzania, United Republic of",TZA,2025,10.073,0.0,neet,Male
+Thailand,THA,2000,7.643,0.0,neet,Male
+Thailand,THA,2007,7.236,0.0,neet,Male
+Thailand,THA,2009,7.69,0.0,neet,Male
+Thailand,THA,2010,7.57,0.0,neet,Male
+Thailand,THA,2011,7.52,0.0,neet,Male
+Thailand,THA,2012,7.18,0.0,neet,Male
+Thailand,THA,2013,8.942,0.0,neet,Male
+Thailand,THA,2014,8.834,0.0,neet,Male
+Thailand,THA,2015,9.253,0.0,neet,Male
+Thailand,THA,2016,10.621,0.0,neet,Male
+Thailand,THA,2017,11.573,0.0,neet,Male
+Thailand,THA,2018,10.743,0.0,neet,Male
+Thailand,THA,2019,11.245,0.0,neet,Male
+Thailand,THA,2020,11.83,0.0,neet,Male
+Thailand,THA,2021,11.36,0.0,neet,Male
+Thailand,THA,2022,10.336,0.0,neet,Male
+Thailand,THA,2023,9.396,0.0,neet,Male
+Thailand,THA,2024,9.859,0.0,neet,Male
+Thailand,THA,2025,10.5,0.0,neet,Male
+Timor-Leste,TLS,2007,18.389,0.0,neet,Male
+Timor-Leste,TLS,2010,15.673,1.0,neet,Male
+Timor-Leste,TLS,2013,14.01,1.0,neet,Male
+Timor-Leste,TLS,2015,17.545,0.0,neet,Male
+Timor-Leste,TLS,2016,16.233,0.0,neet,Male
+Timor-Leste,TLS,2021,29.828,0.0,neet,Male
+Timor-Leste,TLS,2022,29.053,0.0,neet,Male
+Togo,TGO,2006,6.322,1.0,neet,Male
+Togo,TGO,2010,20.034,0.0,neet,Male
+Togo,TGO,2011,7.173,1.0,neet,Male
+Togo,TGO,2015,15.053,0.0,neet,Male
+Togo,TGO,2017,18.28,1.0,neet,Male
+Togo,TGO,2019,5.681,0.0,neet,Male
+Togo,TGO,2022,10.347,0.0,neet,Male
+Tokelau,TKL,2022,33.871,0.0,neet,Male
+Tonga,TON,2016,17.617,0.0,neet,Male
+Tonga,TON,2018,25.363,1.0,neet,Male
+Tonga,TON,2021,13.816,0.0,neet,Male
+Tonga,TON,2023,23.255,0.0,neet,Male
+Trinidad and Tobago,TTO,2013,45.87,0.0,neet,Male
+Trinidad and Tobago,TTO,2019,11.303,0.0,neet,Male
+Trinidad and Tobago,TTO,2020,12.975,0.0,neet,Male
+Trinidad and Tobago,TTO,2021,13.54,0.0,neet,Male
+Trinidad and Tobago,TTO,2022,15.696,0.0,neet,Male
+Trinidad and Tobago,TTO,2023,11.768,0.0,neet,Male
+Trinidad and Tobago,TTO,2024,13.631,0.0,neet,Male
+Tunisia,TUN,2010,19.418,0.0,neet,Male
+Tunisia,TUN,2014,26.737,1.0,neet,Male
+Tunisia,TUN,2019,26.986,0.0,neet,Male
+Tunisia,TUN,2021,20.638,0.0,neet,Male
+Tunisia,TUN,2022,25.378,0.0,neet,Male
+Tunisia,TUN,2023,24.43,0.0,neet,Male
+Tuvalu,TUV,2010,40.754,0.0,neet,Male
+Tuvalu,TUV,2016,24.368,0.0,neet,Male
+Tuvalu,TUV,2017,46.177,0.0,neet,Male
+Tuvalu,TUV,2022,33.298,0.0,neet,Male
+Türkiye,TUR,2000,21.765,0.0,neet,Male
+Türkiye,TUR,2001,23.588,0.0,neet,Male
+Türkiye,TUR,2002,25.844,0.0,neet,Male
+Türkiye,TUR,2003,26.333,0.0,neet,Male
+Türkiye,TUR,2004,26.648,0.0,neet,Male
+Türkiye,TUR,2005,26.778,0.0,neet,Male
+Türkiye,TUR,2006,25.559,0.0,neet,Male
+Türkiye,TUR,2007,26.461,0.0,neet,Male
+Türkiye,TUR,2008,25.511,0.0,neet,Male
+Türkiye,TUR,2009,23.987,0.0,neet,Male
+Türkiye,TUR,2010,21.922,0.0,neet,Male
+Türkiye,TUR,2011,19.37,0.0,neet,Male
+Türkiye,TUR,2012,19.895,0.0,neet,Male
+Türkiye,TUR,2013,17.49,0.0,neet,Male
+Türkiye,TUR,2014,14.694,0.0,neet,Male
+Türkiye,TUR,2015,14.287,0.0,neet,Male
+Türkiye,TUR,2016,14.563,0.0,neet,Male
+Türkiye,TUR,2017,14.602,0.0,neet,Male
+Türkiye,TUR,2018,15.643,0.0,neet,Male
+Türkiye,TUR,2019,18.337,0.0,neet,Male
+Türkiye,TUR,2020,21.218,0.0,neet,Male
+Türkiye,TUR,2021,17.464,0.0,neet,Male
+Türkiye,TUR,2022,16.359,0.0,neet,Male
+Türkiye,TUR,2023,15.615,0.0,neet,Male
+Türkiye,TUR,2024,16.22,0.0,neet,Male
+Türkiye,TUR,2025,16.297,0.0,neet,Male
+Uganda,UGA,2009,3.81,0.0,neet,Male
+Uganda,UGA,2010,15.841,0.0,neet,Male
+Uganda,UGA,2011,7.926,0.0,neet,Male
+Uganda,UGA,2012,9.885,1.0,neet,Male
+Uganda,UGA,2013,3.31,0.0,neet,Male
+Uganda,UGA,2014,7.495,0.0,neet,Male
+Uganda,UGA,2017,13.761,1.0,neet,Male
+Uganda,UGA,2019,7.131,0.0,neet,Male
+Uganda,UGA,2021,9.343,0.0,neet,Male
+Ukraine,UKR,2001,27.265,0.0,neet,Male
+Ukraine,UKR,2014,16.24,0.0,neet,Male
+Ukraine,UKR,2015,14.93,0.0,neet,Male
+Ukraine,UKR,2016,15.36,0.0,neet,Male
+Ukraine,UKR,2017,13.46,0.0,neet,Male
+United Arab Emirates,ARE,2021,6.403,0.0,neet,Male
+United Arab Emirates,ARE,2022,5.579,0.0,neet,Male
+United Arab Emirates,ARE,2023,5.95,0.0,neet,Male
+United Arab Emirates,ARE,2025,4.894,0.0,neet,Male
+United Kingdom of Great Britain and Northern Ireland,GBR,1983,18.478,0.0,neet,Male
+United Kingdom of Great Britain and Northern Ireland,GBR,1984,16.0,0.0,neet,Male
+United Kingdom of Great Britain and Northern Ireland,GBR,1985,14.986,0.0,neet,Male
+United Kingdom of Great Britain and Northern Ireland,GBR,1986,14.948,0.0,neet,Male
+United Kingdom of Great Britain and Northern Ireland,GBR,1987,12.931,0.0,neet,Male
+United Kingdom of Great Britain and Northern Ireland,GBR,1988,11.171,0.0,neet,Male
+United Kingdom of Great Britain and Northern Ireland,GBR,1989,8.928,0.0,neet,Male
+United Kingdom of Great Britain and Northern Ireland,GBR,1990,9.049,0.0,neet,Male
+United Kingdom of Great Britain and Northern Ireland,GBR,1991,12.386,0.0,neet,Male
+United Kingdom of Great Britain and Northern Ireland,GBR,1992,14.362,0.0,neet,Male
+United Kingdom of Great Britain and Northern Ireland,GBR,1993,16.912,0.0,neet,Male
+United Kingdom of Great Britain and Northern Ireland,GBR,1994,14.639,0.0,neet,Male
+United Kingdom of Great Britain and Northern Ireland,GBR,1995,13.265,0.0,neet,Male
+United Kingdom of Great Britain and Northern Ireland,GBR,1996,13.392,0.0,neet,Male
+United Kingdom of Great Britain and Northern Ireland,GBR,1997,10.731,0.0,neet,Male
+United Kingdom of Great Britain and Northern Ireland,GBR,1998,10.613,0.0,neet,Male
+United Kingdom of Great Britain and Northern Ireland,GBR,1999,13.027,1.0,neet,Male
+United Kingdom of Great Britain and Northern Ireland,GBR,2000,12.234,0.0,neet,Male
+United Kingdom of Great Britain and Northern Ireland,GBR,2001,12.45,0.0,neet,Male
+United Kingdom of Great Britain and Northern Ireland,GBR,2002,13.23,0.0,neet,Male
+United Kingdom of Great Britain and Northern Ireland,GBR,2003,13.182,0.0,neet,Male
+United Kingdom of Great Britain and Northern Ireland,GBR,2004,8.073,0.0,neet,Male
+United Kingdom of Great Britain and Northern Ireland,GBR,2005,12.2,1.0,neet,Male
+United Kingdom of Great Britain and Northern Ireland,GBR,2006,12.729,0.0,neet,Male
+United Kingdom of Great Britain and Northern Ireland,GBR,2007,12.653,0.0,neet,Male
+United Kingdom of Great Britain and Northern Ireland,GBR,2008,12.878,0.0,neet,Male
+United Kingdom of Great Britain and Northern Ireland,GBR,2009,14.772,0.0,neet,Male
+United Kingdom of Great Britain and Northern Ireland,GBR,2010,15.04,0.0,neet,Male
+United Kingdom of Great Britain and Northern Ireland,GBR,2011,15.761,0.0,neet,Male
+United Kingdom of Great Britain and Northern Ireland,GBR,2012,15.485,0.0,neet,Male
+United Kingdom of Great Britain and Northern Ireland,GBR,2013,14.844,0.0,neet,Male
+United Kingdom of Great Britain and Northern Ireland,GBR,2014,12.897,0.0,neet,Male
+United Kingdom of Great Britain and Northern Ireland,GBR,2015,11.722,0.0,neet,Male
+United Kingdom of Great Britain and Northern Ireland,GBR,2016,12.252,0.0,neet,Male
+United Kingdom of Great Britain and Northern Ireland,GBR,2017,12.255,0.0,neet,Male
+United Kingdom of Great Britain and Northern Ireland,GBR,2018,11.659,0.0,neet,Male
+United Kingdom of Great Britain and Northern Ireland,GBR,2019,12.508,0.0,neet,Male
+United Kingdom of Great Britain and Northern Ireland,GBR,2020,13.264,0.0,neet,Male
+United Kingdom of Great Britain and Northern Ireland,GBR,2021,12.287,0.0,neet,Male
+United Kingdom of Great Britain and Northern Ireland,GBR,2022,12.521,0.0,neet,Male
+United Kingdom of Great Britain and Northern Ireland,GBR,2023,13.459,0.0,neet,Male
+United Kingdom of Great Britain and Northern Ireland,GBR,2024,15.468,0.0,neet,Male
+United Kingdom of Great Britain and Northern Ireland,GBR,2025,15.162,0.0,neet,Male
+United States of America,USA,1994,11.863,1.0,neet,Male
+United States of America,USA,1995,11.433,0.0,neet,Male
+United States of America,USA,1996,11.245,0.0,neet,Male
+United States of America,USA,1997,10.733,0.0,neet,Male
+United States of America,USA,1998,10.127,0.0,neet,Male
+United States of America,USA,1999,9.889,0.0,neet,Male
+United States of America,USA,2000,9.712,0.0,neet,Male
+United States of America,USA,2001,10.581,0.0,neet,Male
+United States of America,USA,2002,11.242,0.0,neet,Male
+United States of America,USA,2003,11.779,0.0,neet,Male
+United States of America,USA,2004,10.982,0.0,neet,Male
+United States of America,USA,2005,11.076,0.0,neet,Male
+United States of America,USA,2006,10.146,0.0,neet,Male
+United States of America,USA,2007,10.291,0.0,neet,Male
+United States of America,USA,2008,11.646,0.0,neet,Male
+United States of America,USA,2009,14.479,0.0,neet,Male
+United States of America,USA,2010,14.894,0.0,neet,Male
+United States of America,USA,2011,13.515,0.0,neet,Male
+United States of America,USA,2012,13.008,0.0,neet,Male
+United States of America,USA,2013,13.562,0.0,neet,Male
+United States of America,USA,2014,12.314,0.0,neet,Male
+United States of America,USA,2015,11.561,0.0,neet,Male
+United States of America,USA,2016,11.233,0.0,neet,Male
+United States of America,USA,2017,10.195,0.0,neet,Male
+United States of America,USA,2018,10.309,0.0,neet,Male
+United States of America,USA,2019,9.89,0.0,neet,Male
+United States of America,USA,2020,13.593,1.0,neet,Male
+United States of America,USA,2021,11.791,0.0,neet,Male
+United States of America,USA,2022,10.768,0.0,neet,Male
+United States of America,USA,2023,10.995,0.0,neet,Male
+United States of America,USA,2024,11.206,0.0,neet,Male
+United States of America,USA,2025,11.345,1.0,neet,Male
+Uruguay,URY,1998,15.753,1.0,neet,Male
+Uruguay,URY,1999,16.381,0.0,neet,Male
+Uruguay,URY,2000,17.916,0.0,neet,Male
+Uruguay,URY,2001,16.122,0.0,neet,Male
+Uruguay,URY,2002,17.94,0.0,neet,Male
+Uruguay,URY,2003,18.274,0.0,neet,Male
+Uruguay,URY,2004,15.284,0.0,neet,Male
+Uruguay,URY,2005,15.034,0.0,neet,Male
+Uruguay,URY,2006,15.806,0.0,neet,Male
+Uruguay,URY,2007,14.462,0.0,neet,Male
+Uruguay,URY,2008,14.264,0.0,neet,Male
+Uruguay,URY,2009,13.17,0.0,neet,Male
+Uruguay,URY,2010,14.236,0.0,neet,Male
+Uruguay,URY,2011,13.159,0.0,neet,Male
+Uruguay,URY,2012,13.676,0.0,neet,Male
+Uruguay,URY,2013,14.196,0.0,neet,Male
+Uruguay,URY,2014,14.269,0.0,neet,Male
+Uruguay,URY,2015,15.39,0.0,neet,Male
+Uruguay,URY,2016,15.409,0.0,neet,Male
+Uruguay,URY,2017,14.728,0.0,neet,Male
+Uruguay,URY,2018,15.387,0.0,neet,Male
+Uruguay,URY,2019,15.369,1.0,neet,Male
+Uruguay,URY,2020,15.434,1.0,neet,Male
+Uruguay,URY,2021,13.534,1.0,neet,Male
+Uruguay,URY,2022,13.476,1.0,neet,Male
+Uruguay,URY,2023,13.88,0.0,neet,Male
+Uruguay,URY,2024,12.959,0.0,neet,Male
+Uruguay,URY,2025,11.182,0.0,neet,Male
+Vanuatu,VUT,2006,22.133,0.0,neet,Male
+Vanuatu,VUT,2009,20.101,0.0,neet,Male
+Vanuatu,VUT,2010,27.241,0.0,neet,Male
+Vanuatu,VUT,2019,30.128,0.0,neet,Male
+Vanuatu,VUT,2020,44.926,0.0,neet,Male
+Vanuatu,VUT,2025,28.02,0.0,neet,Male
+"Venezuela, Bolivarian Republic of",VEN,2005,17.81,1.0,neet,Male
+"Venezuela, Bolivarian Republic of",VEN,2006,16.277,0.0,neet,Male
+"Venezuela, Bolivarian Republic of",VEN,2007,15.549,0.0,neet,Male
+"Venezuela, Bolivarian Republic of",VEN,2008,15.55,0.0,neet,Male
+"Venezuela, Bolivarian Republic of",VEN,2009,14.132,0.0,neet,Male
+"Venezuela, Bolivarian Republic of",VEN,2010,12.774,0.0,neet,Male
+"Venezuela, Bolivarian Republic of",VEN,2011,12.436,0.0,neet,Male
+"Venezuela, Bolivarian Republic of",VEN,2012,12.54,0.0,neet,Male
+"Venezuela, Bolivarian Republic of",VEN,2016,13.553,0.0,neet,Male
+"Venezuela, Bolivarian Republic of",VEN,2017,15.108,0.0,neet,Male
+"Venezuela, Bolivarian Republic of",VEN,2020,44.04,0.0,neet,Male
+Viet Nam,VNM,2007,8.917,1.0,neet,Male
+Viet Nam,VNM,2009,7.711,0.0,neet,Male
+Viet Nam,VNM,2010,5.856,0.0,neet,Male
+Viet Nam,VNM,2011,5.925,0.0,neet,Male
+Viet Nam,VNM,2012,7.399,0.0,neet,Male
+Viet Nam,VNM,2013,7.845,0.0,neet,Male
+Viet Nam,VNM,2014,7.452,0.0,neet,Male
+Viet Nam,VNM,2015,7.295,0.0,neet,Male
+Viet Nam,VNM,2016,7.206,0.0,neet,Male
+Viet Nam,VNM,2017,7.512,0.0,neet,Male
+Viet Nam,VNM,2018,6.001,0.0,neet,Male
+Viet Nam,VNM,2019,11.521,0.0,neet,Male
+Viet Nam,VNM,2020,12.463,0.0,neet,Male
+Viet Nam,VNM,2021,13.651,0.0,neet,Male
+Viet Nam,VNM,2022,9.832,0.0,neet,Male
+Viet Nam,VNM,2023,9.947,0.0,neet,Male
+Viet Nam,VNM,2024,9.189,0.0,neet,Male
+Wallis and Futuna,WLF,2018,28.662,0.0,neet,Male
+Wallis and Futuna,WLF,2019,20.919,0.0,neet,Male
+Wallis and Futuna,WLF,2023,21.113,0.0,neet,Male
+Yemen,YEM,2014,22.057,1.0,neet,Male
+Zambia,ZMB,2008,9.19,0.0,neet,Male
+Zambia,ZMB,2015,35.642,0.0,neet,Male
+Zambia,ZMB,2017,23.247,1.0,neet,Male
+Zambia,ZMB,2018,28.329,1.0,neet,Male
+Zambia,ZMB,2019,26.828,0.0,neet,Male
+Zambia,ZMB,2020,25.771,0.0,neet,Male
+Zambia,ZMB,2021,26.533,0.0,neet,Male
+Zambia,ZMB,2022,25.247,0.0,neet,Male
+Zambia,ZMB,2023,25.422,0.0,neet,Male
+Zambia,ZMB,2024,22.013,0.0,neet,Male
+Zimbabwe,ZWE,2011,11.025,1.0,neet,Male
+Zimbabwe,ZWE,2014,11.155,0.0,neet,Male
+Zimbabwe,ZWE,2019,22.633,1.0,neet,Male
+Zimbabwe,ZWE,2021,25.3,0.0,neet,Male
+Zimbabwe,ZWE,2022,26.635,0.0,neet,Male
+Zimbabwe,ZWE,2023,23.764,0.0,neet,Male
+Zimbabwe,ZWE,2024,28.689,0.0,neet,Male
+Zimbabwe,ZWE,2025,22.78,0.0,neet,Male
+Afghanistan,AFG,2020,27.153,,formal,Total
+Afghanistan,AFG,2021,27.682,,formal,Total
+Albania,ALB,2007,44.656,,formal,Total
+Albania,ALB,2008,48.925,,formal,Total
+Albania,ALB,2009,46.337,,formal,Total
+Albania,ALB,2010,48.731,,formal,Total
+Albania,ALB,2011,44.337,,formal,Total
+Albania,ALB,2012,52.842,,formal,Total
+Albania,ALB,2013,53.094,,formal,Total
+Albania,ALB,2014,53.042,,formal,Total
+Albania,ALB,2015,53.609,,formal,Total
+Albania,ALB,2016,55.619,,formal,Total
+Albania,ALB,2017,54.835,,formal,Total
+Albania,ALB,2018,50.596,,formal,Total
+Albania,ALB,2019,51.129,,formal,Total
+Albania,ALB,2020,50.432,,formal,Total
+Albania,ALB,2021,54.801,,formal,Total
+Albania,ALB,2022,54.32,,formal,Total
+Albania,ALB,2023,53.782,,formal,Total
+Albania,ALB,2024,56.115,,formal,Total
+Angola,AGO,2019,52.075,,formal,Total
+Angola,AGO,2020,43.848,,formal,Total
+Angola,AGO,2021,42.777,,formal,Total
+Angola,AGO,2022,45.53,,formal,Total
+Angola,AGO,2024,46.539,,formal,Total
+Angola,AGO,2025,41.21,,formal,Total
+Antigua and Barbuda,ATG,2018,44.671,,formal,Total
+Armenia,ARM,2007,43.815,,formal,Total
+Armenia,ARM,2008,43.141,,formal,Total
+Armenia,ARM,2009,43.859,,formal,Total
+Armenia,ARM,2010,41.936,,formal,Total
+Armenia,ARM,2011,42.575,,formal,Total
+Armenia,ARM,2012,44.343,,formal,Total
+Armenia,ARM,2013,43.387,,formal,Total
+Armenia,ARM,2014,44.396,,formal,Total
+Armenia,ARM,2015,46.577,,formal,Total
+Armenia,ARM,2016,46.562,,formal,Total
+Armenia,ARM,2017,48.049,,formal,Total
+Armenia,ARM,2018,51.276,,formal,Total
+Armenia,ARM,2019,51.602,,formal,Total
+Armenia,ARM,2020,51.826,,formal,Total
+Armenia,ARM,2021,59.07,,formal,Total
+Armenia,ARM,2022,59.725,,formal,Total
+Armenia,ARM,2023,57.092,,formal,Total
+Armenia,ARM,2024,60.453,,formal,Total
+Austria,AUT,2004,54.436,,formal,Total
+Austria,AUT,2005,56.591,,formal,Total
+Austria,AUT,2006,56.894,,formal,Total
+Austria,AUT,2007,57.178,,formal,Total
+Austria,AUT,2008,57.196,,formal,Total
+Austria,AUT,2009,57.219,,formal,Total
+Austria,AUT,2010,58.843,,formal,Total
+Austria,AUT,2011,59.416,,formal,Total
+Austria,AUT,2012,59.811,,formal,Total
+Austria,AUT,2013,59.841,,formal,Total
+Austria,AUT,2014,60.476,,formal,Total
+Austria,AUT,2015,60.456,,formal,Total
+Austria,AUT,2016,60.152,,formal,Total
+Austria,AUT,2017,61.907,,formal,Total
+Austria,AUT,2018,59.874,,formal,Total
+Austria,AUT,2019,59.412,,formal,Total
+Austria,AUT,2020,60.296,,formal,Total
+Austria,AUT,2021,60.156,,formal,Total
+Austria,AUT,2022,59.234,,formal,Total
+Austria,AUT,2023,58.809,,formal,Total
+Austria,AUT,2024,59.63,,formal,Total
+Austria,AUT,2025,59.336,,formal,Total
+Bangladesh,BGD,2017,41.851,,formal,Total
+Bangladesh,BGD,2022,45.93,,formal,Total
+Bangladesh,BGD,2023,46.225,,formal,Total
+Bangladesh,BGD,2024,46.971,,formal,Total
+Barbados,BRB,2016,46.64,,formal,Total
+Belgium,BEL,2004,67.826,,formal,Total
+Belgium,BEL,2005,63.682,,formal,Total
+Belgium,BEL,2006,65.006,,formal,Total
+Belgium,BEL,2007,65.692,,formal,Total
+Belgium,BEL,2008,66.606,,formal,Total
+Belgium,BEL,2009,67.971,,formal,Total
+Belgium,BEL,2010,67.972,,formal,Total
+Belgium,BEL,2011,66.943,,formal,Total
+Belgium,BEL,2012,66.314,,formal,Total
+Belgium,BEL,2013,67.271,,formal,Total
+Belgium,BEL,2014,68.254,,formal,Total
+Belgium,BEL,2015,67.881,,formal,Total
+Belgium,BEL,2016,71.286,,formal,Total
+Belgium,BEL,2017,71.792,,formal,Total
+Belgium,BEL,2018,69.826,,formal,Total
+Belgium,BEL,2019,70.061,,formal,Total
+Belgium,BEL,2020,72.283,,formal,Total
+Belgium,BEL,2021,74.665,,formal,Total
+Belgium,BEL,2022,73.375,,formal,Total
+Belgium,BEL,2023,75.217,,formal,Total
+Belgium,BEL,2024,73.953,,formal,Total
+Belgium,BEL,2025,73.512,,formal,Total
+Benin,BEN,2011,44.542,,formal,Total
+Benin,BEN,2019,41.311,,formal,Total
+Benin,BEN,2022,39.714,,formal,Total
+Bhutan,BTN,2020,63.436,,formal,Total
+Bhutan,BTN,2022,60.454,,formal,Total
+Bhutan,BTN,2023,53.84,,formal,Total
+Bhutan,BTN,2024,55.506,,formal,Total
+Bhutan,BTN,2025,64.379,,formal,Total
+"Bolivia, Plurinational State of",BOL,2000,54.4,,formal,Total
+"Bolivia, Plurinational State of",BOL,2001,52.7,,formal,Total
+"Bolivia, Plurinational State of",BOL,2002,54.1,,formal,Total
+"Bolivia, Plurinational State of",BOL,2004,53.0,,formal,Total
+"Bolivia, Plurinational State of",BOL,2005,58.8,,formal,Total
+"Bolivia, Plurinational State of",BOL,2006,42.8,,formal,Total
+"Bolivia, Plurinational State of",BOL,2007,32.9,,formal,Total
+"Bolivia, Plurinational State of",BOL,2008,60.8,,formal,Total
+"Bolivia, Plurinational State of",BOL,2009,60.1,,formal,Total
+"Bolivia, Plurinational State of",BOL,2011,59.3,,formal,Total
+"Bolivia, Plurinational State of",BOL,2012,61.3,,formal,Total
+"Bolivia, Plurinational State of",BOL,2013,63.9,,formal,Total
+"Bolivia, Plurinational State of",BOL,2014,59.5,,formal,Total
+"Bolivia, Plurinational State of",BOL,2015,60.4,,formal,Total
+"Bolivia, Plurinational State of",BOL,2016,62.0,,formal,Total
+"Bolivia, Plurinational State of",BOL,2017,66.9,,formal,Total
+"Bolivia, Plurinational State of",BOL,2018,65.3,,formal,Total
+"Bolivia, Plurinational State of",BOL,2019,65.4,,formal,Total
+"Bolivia, Plurinational State of",BOL,2020,62.9,,formal,Total
+"Bolivia, Plurinational State of",BOL,2021,63.5,,formal,Total
+"Bolivia, Plurinational State of",BOL,2022,65.4,,formal,Total
+"Bolivia, Plurinational State of",BOL,2023,69.1,,formal,Total
+"Bolivia, Plurinational State of",BOL,2024,68.0,,formal,Total
+"Bolivia, Plurinational State of",BOL,2025,69.9,,formal,Total
+Bosnia and Herzegovina,BIH,2020,59.339,,formal,Total
+Bosnia and Herzegovina,BIH,2021,60.728,,formal,Total
+Bosnia and Herzegovina,BIH,2022,63.735,,formal,Total
+Bosnia and Herzegovina,BIH,2023,66.492,,formal,Total
+Bosnia and Herzegovina,BIH,2024,69.415,,formal,Total
+Bosnia and Herzegovina,BIH,2025,69.528,,formal,Total
+Botswana,BWA,2006,32.452,,formal,Total
+Botswana,BWA,2019,46.219,,formal,Total
+Brazil,BRA,2001,47.1,,formal,Total
+Brazil,BRA,2002,47.1,,formal,Total
+Brazil,BRA,2003,47.4,,formal,Total
+Brazil,BRA,2004,46.2,,formal,Total
+Brazil,BRA,2005,45.4,,formal,Total
+Brazil,BRA,2006,45.6,,formal,Total
+Brazil,BRA,2007,45.3,,formal,Total
+Brazil,BRA,2008,46.1,,formal,Total
+Brazil,BRA,2009,46.6,,formal,Total
+Brazil,BRA,2011,45.9,,formal,Total
+Brazil,BRA,2012,46.3,,formal,Total
+Brazil,BRA,2013,46.9,,formal,Total
+Brazil,BRA,2014,46.8,,formal,Total
+Brazil,BRA,2015,38.1,,formal,Total
+Brazil,BRA,2016,47.8,,formal,Total
+Brazil,BRA,2017,47.6,,formal,Total
+Brazil,BRA,2018,47.7,,formal,Total
+Brazil,BRA,2019,47.5,,formal,Total
+Brazil,BRA,2020,49.5,,formal,Total
+Brazil,BRA,2021,50.9,,formal,Total
+Brazil,BRA,2022,49.2,,formal,Total
+Brazil,BRA,2023,47.7,,formal,Total
+Brazil,BRA,2024,48.4,,formal,Total
+Brazil,BRA,2025,49.0,,formal,Total
+Brunei Darussalam,BRN,2022,50.639,,formal,Total
+Brunei Darussalam,BRN,2024,51.627,,formal,Total
+Brunei Darussalam,BRN,2025,52.384,,formal,Total
+Bulgaria,BGR,2016,55.1,,formal,Total
+Bulgaria,BGR,2017,58.578,,formal,Total
+Bulgaria,BGR,2018,62.202,,formal,Total
+Bulgaria,BGR,2019,60.806,,formal,Total
+Bulgaria,BGR,2020,62.662,,formal,Total
+Bulgaria,BGR,2021,62.082,,formal,Total
+Bulgaria,BGR,2022,66.45,,formal,Total
+Bulgaria,BGR,2023,70.277,,formal,Total
+Bulgaria,BGR,2024,68.952,,formal,Total
+Bulgaria,BGR,2025,70.89,,formal,Total
+Burkina Faso,BFA,2018,37.008,,formal,Total
+Burkina Faso,BFA,2019,36.262,,formal,Total
+Burkina Faso,BFA,2022,35.89,,formal,Total
+Burkina Faso,BFA,2024,37.587,,formal,Total
+Burkina Faso,BFA,2025,38.718,,formal,Total
+Cambodia,KHM,2019,35.349,,formal,Total
+Cambodia,KHM,2021,36.122,,formal,Total
+Cambodia,KHM,2023,33.96,,formal,Total
+Cameroon,CMR,2014,49.813,,formal,Total
+Canada,CAN,2012,80.195,,formal,Total
+Canada,CAN,2023,78.971,,formal,Total
+Cape Verde,CPV,2009,41.279,,formal,Total
+Chad,TCD,2018,33.44,,formal,Total
+Chad,TCD,2022,39.829,,formal,Total
+Chile,CHL,2000,52.9,,formal,Total
+Chile,CHL,2003,55.8,,formal,Total
+Chile,CHL,2006,55.9,,formal,Total
+Chile,CHL,2009,55.3,,formal,Total
+Chile,CHL,2011,57.0,,formal,Total
+Chile,CHL,2013,60.5,,formal,Total
+Chile,CHL,2015,61.8,,formal,Total
+Chile,CHL,2017,61.0,,formal,Total
+Chile,CHL,2020,64.3,,formal,Total
+Chile,CHL,2022,66.9,,formal,Total
+Chile,CHL,2024,68.9,,formal,Total
+Colombia,COL,2012,44.5,,formal,Total
+Colombia,COL,2022,46.8,,formal,Total
+Colombia,COL,2023,47.5,,formal,Total
+Colombia,COL,2024,47.9,,formal,Total
+Colombia,COL,2025,48.4,,formal,Total
+"Congo, Democratic Republic of the",COD,2020,37.486,,formal,Total
+Costa Rica,CRI,2002,46.9,,formal,Total
+Costa Rica,CRI,2003,46.0,,formal,Total
+Costa Rica,CRI,2004,49.2,,formal,Total
+Costa Rica,CRI,2005,49.9,,formal,Total
+Costa Rica,CRI,2006,49.4,,formal,Total
+Costa Rica,CRI,2007,48.8,,formal,Total
+Costa Rica,CRI,2008,50.7,,formal,Total
+Costa Rica,CRI,2009,52.9,,formal,Total
+Costa Rica,CRI,2010,52.0,,formal,Total
+Costa Rica,CRI,2011,54.3,,formal,Total
+Costa Rica,CRI,2012,54.9,,formal,Total
+Costa Rica,CRI,2013,56.6,,formal,Total
+Costa Rica,CRI,2014,57.5,,formal,Total
+Costa Rica,CRI,2015,56.0,,formal,Total
+Costa Rica,CRI,2016,56.8,,formal,Total
+Costa Rica,CRI,2017,56.5,,formal,Total
+Costa Rica,CRI,2018,57.3,,formal,Total
+Costa Rica,CRI,2019,59.1,,formal,Total
+Costa Rica,CRI,2020,61.8,,formal,Total
+Costa Rica,CRI,2021,61.6,,formal,Total
+Costa Rica,CRI,2022,60.6,,formal,Total
+Costa Rica,CRI,2023,59.9,,formal,Total
+Costa Rica,CRI,2024,59.1,,formal,Total
+Costa Rica,CRI,2025,59.4,,formal,Total
+Croatia,HRV,2010,57.233,,formal,Total
+Croatia,HRV,2011,55.694,,formal,Total
+Croatia,HRV,2012,57.722,,formal,Total
+Croatia,HRV,2013,58.415,,formal,Total
+Croatia,HRV,2014,57.621,,formal,Total
+Croatia,HRV,2015,57.275,,formal,Total
+Croatia,HRV,2016,59.317,,formal,Total
+Croatia,HRV,2017,61.382,,formal,Total
+Croatia,HRV,2018,63.351,,formal,Total
+Croatia,HRV,2019,62.74,,formal,Total
+Croatia,HRV,2020,60.28,,formal,Total
+Croatia,HRV,2021,61.991,,formal,Total
+Croatia,HRV,2022,63.538,,formal,Total
+Croatia,HRV,2023,62.723,,formal,Total
+Croatia,HRV,2024,63.785,,formal,Total
+Croatia,HRV,2025,65.297,,formal,Total
+Cyprus,CYP,2000,55.968,,formal,Total
+Cyprus,CYP,2001,57.968,,formal,Total
+Cyprus,CYP,2002,57.904,,formal,Total
+Cyprus,CYP,2003,54.491,,formal,Total
+Cyprus,CYP,2004,41.845,,formal,Total
+Cyprus,CYP,2005,44.92,,formal,Total
+Cyprus,CYP,2006,55.353,,formal,Total
+Cyprus,CYP,2007,58.634,,formal,Total
+Cyprus,CYP,2008,57.402,,formal,Total
+Cyprus,CYP,2009,60.673,,formal,Total
+Cyprus,CYP,2010,58.763,,formal,Total
+Cyprus,CYP,2011,57.053,,formal,Total
+Cyprus,CYP,2012,57.641,,formal,Total
+Cyprus,CYP,2013,59.047,,formal,Total
+Cyprus,CYP,2014,58.076,,formal,Total
+Cyprus,CYP,2015,60.985,,formal,Total
+Cyprus,CYP,2016,59.611,,formal,Total
+Cyprus,CYP,2017,59.255,,formal,Total
+Cyprus,CYP,2018,59.328,,formal,Total
+Cyprus,CYP,2019,57.527,,formal,Total
+Cyprus,CYP,2020,58.177,,formal,Total
+Cyprus,CYP,2021,58.427,,formal,Total
+Cyprus,CYP,2022,58.596,,formal,Total
+Cyprus,CYP,2023,58.018,,formal,Total
+Cyprus,CYP,2024,59.335,,formal,Total
+Cyprus,CYP,2025,58.839,,formal,Total
+Czechia,CZE,2003,57.183,,formal,Total
+Czechia,CZE,2004,59.733,,formal,Total
+Czechia,CZE,2005,60.865,,formal,Total
+Czechia,CZE,2006,64.721,,formal,Total
+Czechia,CZE,2007,66.54,,formal,Total
+Czechia,CZE,2008,67.669,,formal,Total
+Czechia,CZE,2009,68.032,,formal,Total
+Czechia,CZE,2010,69.093,,formal,Total
+Czechia,CZE,2011,69.589,,formal,Total
+Czechia,CZE,2012,69.208,,formal,Total
+Czechia,CZE,2013,68.828,,formal,Total
+Czechia,CZE,2014,67.857,,formal,Total
+Czechia,CZE,2015,67.473,,formal,Total
+Czechia,CZE,2016,68.594,,formal,Total
+Czechia,CZE,2017,69.381,,formal,Total
+Czechia,CZE,2018,70.635,,formal,Total
+Czechia,CZE,2019,70.463,,formal,Total
+Czechia,CZE,2020,71.687,,formal,Total
+Czechia,CZE,2021,72.831,,formal,Total
+Czechia,CZE,2022,71.133,,formal,Total
+Czechia,CZE,2023,72.945,,formal,Total
+Czechia,CZE,2024,73.065,,formal,Total
+Czechia,CZE,2025,74.1,,formal,Total
+Côte d'Ivoire,CIV,2017,38.937,,formal,Total
+Côte d'Ivoire,CIV,2019,37.942,,formal,Total
+Denmark,DNK,2004,64.643,,formal,Total
+Denmark,DNK,2005,66.514,,formal,Total
+Denmark,DNK,2006,68.204,,formal,Total
+Denmark,DNK,2007,69.804,,formal,Total
+Denmark,DNK,2008,66.129,,formal,Total
+Denmark,DNK,2011,65.561,,formal,Total
+Denmark,DNK,2012,74.848,,formal,Total
+Denmark,DNK,2013,74.563,,formal,Total
+Denmark,DNK,2014,78.409,,formal,Total
+Denmark,DNK,2015,75.04,,formal,Total
+Denmark,DNK,2016,76.404,,formal,Total
+Denmark,DNK,2017,76.282,,formal,Total
+Denmark,DNK,2018,72.422,,formal,Total
+Denmark,DNK,2019,72.597,,formal,Total
+Denmark,DNK,2020,70.25,,formal,Total
+Denmark,DNK,2021,71.024,,formal,Total
+Denmark,DNK,2022,70.98,,formal,Total
+Denmark,DNK,2023,64.521,,formal,Total
+Denmark,DNK,2024,64.697,,formal,Total
+Denmark,DNK,2025,71.08,,formal,Total
+Djibouti,DJI,2017,45.043,,formal,Total
+Dominican Republic,DOM,2000,55.7,,formal,Total
+Dominican Republic,DOM,2001,54.2,,formal,Total
+Dominican Republic,DOM,2002,57.3,,formal,Total
+Dominican Republic,DOM,2003,55.7,,formal,Total
+Dominican Republic,DOM,2004,57.4,,formal,Total
+Dominican Republic,DOM,2005,58.1,,formal,Total
+Dominican Republic,DOM,2006,58.6,,formal,Total
+Dominican Republic,DOM,2007,59.4,,formal,Total
+Dominican Republic,DOM,2008,57.8,,formal,Total
+Dominican Republic,DOM,2009,56.6,,formal,Total
+Dominican Republic,DOM,2010,59.3,,formal,Total
+Dominican Republic,DOM,2011,58.7,,formal,Total
+Dominican Republic,DOM,2012,55.2,,formal,Total
+Dominican Republic,DOM,2013,57.0,,formal,Total
+Dominican Republic,DOM,2014,58.1,,formal,Total
+Dominican Republic,DOM,2015,56.1,,formal,Total
+Dominican Republic,DOM,2016,48.6,,formal,Total
+Dominican Republic,DOM,2017,50.0,,formal,Total
+Dominican Republic,DOM,2018,47.6,,formal,Total
+Dominican Republic,DOM,2019,46.9,,formal,Total
+Dominican Republic,DOM,2020,34.8,,formal,Total
+Dominican Republic,DOM,2021,43.7,,formal,Total
+Dominican Republic,DOM,2022,43.7,,formal,Total
+Dominican Republic,DOM,2023,42.2,,formal,Total
+Dominican Republic,DOM,2024,40.5,,formal,Total
+Dominican Republic,DOM,2025,42.9,,formal,Total
+Ecuador,ECU,2007,49.102,,formal,Total
+Ecuador,ECU,2008,50.775,,formal,Total
+Ecuador,ECU,2009,51.984,,formal,Total
+Ecuador,ECU,2010,54.843,,formal,Total
+Ecuador,ECU,2011,55.538,,formal,Total
+Ecuador,ECU,2012,54.3,,formal,Total
+Ecuador,ECU,2013,54.302,,formal,Total
+Ecuador,ECU,2014,49.9,,formal,Total
+Ecuador,ECU,2015,50.143,,formal,Total
+Ecuador,ECU,2016,52.041,,formal,Total
+Ecuador,ECU,2017,52.822,,formal,Total
+Ecuador,ECU,2018,53.281,,formal,Total
+Ecuador,ECU,2019,53.668,,formal,Total
+Ecuador,ECU,2021,52.385,,formal,Total
+Ecuador,ECU,2022,51.628,,formal,Total
+Ecuador,ECU,2023,51.253,,formal,Total
+Ecuador,ECU,2024,50.291,,formal,Total
+Ecuador,ECU,2025,52.768,,formal,Total
+Egypt,EGY,2024,56.646,,formal,Total
+El Salvador,SLV,2000,36.5,,formal,Total
+El Salvador,SLV,2001,37.1,,formal,Total
+El Salvador,SLV,2002,38.2,,formal,Total
+El Salvador,SLV,2003,36.5,,formal,Total
+El Salvador,SLV,2004,38.2,,formal,Total
+El Salvador,SLV,2005,39.6,,formal,Total
+El Salvador,SLV,2006,38.8,,formal,Total
+El Salvador,SLV,2007,41.3,,formal,Total
+El Salvador,SLV,2009,42.2,,formal,Total
+El Salvador,SLV,2010,42.6,,formal,Total
+El Salvador,SLV,2012,43.7,,formal,Total
+El Salvador,SLV,2013,43.9,,formal,Total
+El Salvador,SLV,2014,42.2,,formal,Total
+El Salvador,SLV,2015,41.6,,formal,Total
+El Salvador,SLV,2016,41.7,,formal,Total
+El Salvador,SLV,2017,41.3,,formal,Total
+El Salvador,SLV,2018,41.9,,formal,Total
+El Salvador,SLV,2019,40.6,,formal,Total
+El Salvador,SLV,2020,41.4,,formal,Total
+El Salvador,SLV,2021,38.6,,formal,Total
+El Salvador,SLV,2022,39.5,,formal,Total
+El Salvador,SLV,2023,42.8,,formal,Total
+El Salvador,SLV,2024,44.5,,formal,Total
+El Salvador,SLV,2025,45.9,,formal,Total
+Estonia,EST,2003,68.881,,formal,Total
+Estonia,EST,2004,63.447,,formal,Total
+Estonia,EST,2005,68.717,,formal,Total
+Estonia,EST,2006,68.775,,formal,Total
+Estonia,EST,2007,67.162,,formal,Total
+Estonia,EST,2008,66.298,,formal,Total
+Estonia,EST,2009,67.422,,formal,Total
+Estonia,EST,2010,70.763,,formal,Total
+Estonia,EST,2011,68.142,,formal,Total
+Estonia,EST,2012,68.679,,formal,Total
+Estonia,EST,2013,69.357,,formal,Total
+Estonia,EST,2014,66.171,,formal,Total
+Estonia,EST,2015,65.509,,formal,Total
+Estonia,EST,2016,67.806,,formal,Total
+Estonia,EST,2017,66.126,,formal,Total
+Estonia,EST,2018,67.057,,formal,Total
+Estonia,EST,2019,71.767,,formal,Total
+Estonia,EST,2020,72.848,,formal,Total
+Estonia,EST,2021,70.147,,formal,Total
+Estonia,EST,2022,69.978,,formal,Total
+Estonia,EST,2023,69.185,,formal,Total
+Estonia,EST,2024,67.999,,formal,Total
+Fiji,FJI,2007,44.127,,formal,Total
+Fiji,FJI,2014,52.25,,formal,Total
+Finland,FIN,2004,60.23,,formal,Total
+Finland,FIN,2005,61.843,,formal,Total
+Finland,FIN,2006,57.948,,formal,Total
+Finland,FIN,2007,59.259,,formal,Total
+Finland,FIN,2008,62.059,,formal,Total
+Finland,FIN,2009,61.43,,formal,Total
+Finland,FIN,2010,62.107,,formal,Total
+Finland,FIN,2011,63.335,,formal,Total
+Finland,FIN,2012,63.073,,formal,Total
+Finland,FIN,2013,61.351,,formal,Total
+Finland,FIN,2014,61.983,,formal,Total
+Finland,FIN,2015,62.316,,formal,Total
+Finland,FIN,2016,64.543,,formal,Total
+Finland,FIN,2017,66.797,,formal,Total
+Finland,FIN,2018,64.853,,formal,Total
+Finland,FIN,2019,61.896,,formal,Total
+Finland,FIN,2020,59.095,,formal,Total
+Finland,FIN,2021,65.606,,formal,Total
+Finland,FIN,2022,66.474,,formal,Total
+Finland,FIN,2023,69.609,,formal,Total
+Finland,FIN,2024,73.455,,formal,Total
+Finland,FIN,2025,70.229,,formal,Total
+France,FRA,2004,67.523,,formal,Total
+France,FRA,2005,61.323,,formal,Total
+France,FRA,2006,58.443,,formal,Total
+France,FRA,2008,58.382,,formal,Total
+France,FRA,2009,58.737,,formal,Total
+France,FRA,2010,59.712,,formal,Total
+France,FRA,2011,53.236,,formal,Total
+France,FRA,2012,55.008,,formal,Total
+France,FRA,2013,58.806,,formal,Total
+France,FRA,2014,59.008,,formal,Total
+France,FRA,2015,56.565,,formal,Total
+France,FRA,2016,58.671,,formal,Total
+France,FRA,2017,60.637,,formal,Total
+France,FRA,2018,59.76,,formal,Total
+France,FRA,2019,59.638,,formal,Total
+France,FRA,2020,63.738,,formal,Total
+France,FRA,2021,68.701,,formal,Total
+France,FRA,2022,67.938,,formal,Total
+Gambia,GMB,2018,38.364,,formal,Total
+Gambia,GMB,2023,38.745,,formal,Total
+Germany,DEU,2005,77.556,,formal,Total
+Germany,DEU,2006,74.656,,formal,Total
+Germany,DEU,2007,72.854,,formal,Total
+Germany,DEU,2008,72.78,,formal,Total
+Germany,DEU,2009,71.025,,formal,Total
+Germany,DEU,2010,70.194,,formal,Total
+Germany,DEU,2011,70.644,,formal,Total
+Germany,DEU,2012,70.274,,formal,Total
+Germany,DEU,2013,71.393,,formal,Total
+Germany,DEU,2014,71.238,,formal,Total
+Germany,DEU,2015,64.761,,formal,Total
+Germany,DEU,2016,71.618,,formal,Total
+Germany,DEU,2017,72.376,,formal,Total
+Germany,DEU,2018,68.701,,formal,Total
+Germany,DEU,2019,68.943,,formal,Total
+Ghana,GHA,2025,51.492,,formal,Total
+Greece,GRC,2004,54.099,,formal,Total
+Greece,GRC,2005,54.081,,formal,Total
+Greece,GRC,2006,57.453,,formal,Total
+Greece,GRC,2007,57.266,,formal,Total
+Greece,GRC,2008,55.886,,formal,Total
+Greece,GRC,2009,59.061,,formal,Total
+Greece,GRC,2010,61.861,,formal,Total
+Greece,GRC,2011,62.109,,formal,Total
+Greece,GRC,2012,64.354,,formal,Total
+Greece,GRC,2013,62.439,,formal,Total
+Greece,GRC,2014,63.715,,formal,Total
+Greece,GRC,2015,62.773,,formal,Total
+Greece,GRC,2016,60.415,,formal,Total
+Greece,GRC,2017,64.189,,formal,Total
+Greece,GRC,2018,65.801,,formal,Total
+Greece,GRC,2019,70.574,,formal,Total
+Greece,GRC,2020,65.064,,formal,Total
+Greece,GRC,2021,65.519,,formal,Total
+Greece,GRC,2022,63.757,,formal,Total
+Greece,GRC,2023,62.594,,formal,Total
+Greece,GRC,2024,63.913,,formal,Total
+Greece,GRC,2025,67.026,,formal,Total
+Grenada,GRD,2018,35.988,,formal,Total
+Grenada,GRD,2019,39.805,,formal,Total
+Grenada,GRD,2020,46.339,,formal,Total
+Grenada,GRD,2021,46.517,,formal,Total
+Grenada,GRD,2023,45.611,,formal,Total
+Guatemala,GTM,2000,25.6,,formal,Total
+Guatemala,GTM,2006,31.7,,formal,Total
+Guatemala,GTM,2014,30.5,,formal,Total
+Guatemala,GTM,2022,33.16,,formal,Total
+Guatemala,GTM,2023,31.1,,formal,Total
+Guinea,GIN,2019,43.331,,formal,Total
+Guinea-Bissau,GNB,2018,58.717,,formal,Total
+Guinea-Bissau,GNB,2019,39.193,,formal,Total
+Guinea-Bissau,GNB,2022,66.056,,formal,Total
+Honduras,HND,2001,29.1,,formal,Total
+Honduras,HND,2004,33.1,,formal,Total
+Honduras,HND,2005,33.6,,formal,Total
+Honduras,HND,2009,34.2,,formal,Total
+Honduras,HND,2010,35.2,,formal,Total
+Honduras,HND,2011,34.6,,formal,Total
+Honduras,HND,2012,34.2,,formal,Total
+Honduras,HND,2013,33.4,,formal,Total
+Honduras,HND,2014,31.2,,formal,Total
+Honduras,HND,2015,34.4,,formal,Total
+Honduras,HND,2016,33.8,,formal,Total
+Honduras,HND,2018,31.5,,formal,Total
+Honduras,HND,2019,33.0,,formal,Total
+Honduras,HND,2022,29.1,,formal,Total
+Honduras,HND,2023,30.6,,formal,Total
+Honduras,HND,2024,33.6,,formal,Total
+Honduras,HND,2025,33.2,,formal,Total
+Hungary,HUN,2005,61.342,,formal,Total
+Hungary,HUN,2006,67.938,,formal,Total
+Hungary,HUN,2007,69.186,,formal,Total
+Hungary,HUN,2008,69.703,,formal,Total
+Hungary,HUN,2009,69.605,,formal,Total
+Hungary,HUN,2010,70.554,,formal,Total
+Hungary,HUN,2011,70.062,,formal,Total
+Hungary,HUN,2012,68.264,,formal,Total
+Hungary,HUN,2013,65.8,,formal,Total
+Hungary,HUN,2014,64.27,,formal,Total
+Hungary,HUN,2015,65.242,,formal,Total
+Hungary,HUN,2016,64.301,,formal,Total
+Hungary,HUN,2017,62.969,,formal,Total
+Hungary,HUN,2018,63.339,,formal,Total
+Hungary,HUN,2019,63.847,,formal,Total
+Hungary,HUN,2020,64.293,,formal,Total
+Hungary,HUN,2021,64.261,,formal,Total
+Hungary,HUN,2022,64.983,,formal,Total
+Hungary,HUN,2023,64.172,,formal,Total
+Hungary,HUN,2024,64.439,,formal,Total
+Hungary,HUN,2025,55.758,,formal,Total
+Iceland,ISL,2004,64.906,,formal,Total
+Iceland,ISL,2005,66.505,,formal,Total
+Iceland,ISL,2006,66.305,,formal,Total
+Iceland,ISL,2007,62.05,,formal,Total
+Iceland,ISL,2008,61.525,,formal,Total
+Iceland,ISL,2009,69.39,,formal,Total
+Iceland,ISL,2010,68.074,,formal,Total
+Iceland,ISL,2011,66.581,,formal,Total
+Iceland,ISL,2012,68.249,,formal,Total
+Iceland,ISL,2013,65.686,,formal,Total
+Iceland,ISL,2014,66.148,,formal,Total
+Iceland,ISL,2015,67.207,,formal,Total
+Iceland,ISL,2016,67.704,,formal,Total
+Iceland,ISL,2017,61.296,,formal,Total
+Iceland,ISL,2018,62.66,,formal,Total
+India,IND,2010,39.751,,formal,Total
+India,IND,2012,43.72,,formal,Total
+India,IND,2018,50.085,,formal,Total
+India,IND,2019,48.66,,formal,Total
+India,IND,2020,49.864,,formal,Total
+India,IND,2021,50.854,,formal,Total
+India,IND,2022,51.909,,formal,Total
+India,IND,2023,51.971,,formal,Total
+India,IND,2024,50.391,,formal,Total
+India,IND,2025,54.099,,formal,Total
+"Iran, Islamic Republic of",IRN,2008,45.307,,formal,Total
+"Iran, Islamic Republic of",IRN,2009,45.085,,formal,Total
+"Iran, Islamic Republic of",IRN,2010,46.861,,formal,Total
+"Iran, Islamic Republic of",IRN,2011,48.998,,formal,Total
+"Iran, Islamic Republic of",IRN,2012,49.484,,formal,Total
+"Iran, Islamic Republic of",IRN,2013,48.688,,formal,Total
+"Iran, Islamic Republic of",IRN,2014,49.917,,formal,Total
+"Iran, Islamic Republic of",IRN,2015,50.574,,formal,Total
+"Iran, Islamic Republic of",IRN,2016,50.899,,formal,Total
+"Iran, Islamic Republic of",IRN,2018,50.611,,formal,Total
+"Iran, Islamic Republic of",IRN,2019,52.412,,formal,Total
+"Iran, Islamic Republic of",IRN,2020,55.42,,formal,Total
+"Iran, Islamic Republic of",IRN,2021,57.705,,formal,Total
+"Iran, Islamic Republic of",IRN,2022,57.337,,formal,Total
+"Iran, Islamic Republic of",IRN,2023,57.934,,formal,Total
+"Iran, Islamic Republic of",IRN,2024,58.991,,formal,Total
+Iraq,IRQ,2012,37.044,,formal,Total
+Iraq,IRQ,2021,48.182,,formal,Total
+Ireland,IRL,2004,41.572,,formal,Total
+Ireland,IRL,2005,42.583,,formal,Total
+Ireland,IRL,2006,41.208,,formal,Total
+Ireland,IRL,2007,44.906,,formal,Total
+Ireland,IRL,2008,45.962,,formal,Total
+Ireland,IRL,2009,49.962,,formal,Total
+Ireland,IRL,2010,53.436,,formal,Total
+Ireland,IRL,2011,55.862,,formal,Total
+Ireland,IRL,2012,57.552,,formal,Total
+Ireland,IRL,2013,59.071,,formal,Total
+Ireland,IRL,2014,60.006,,formal,Total
+Ireland,IRL,2015,59.369,,formal,Total
+Ireland,IRL,2016,59.188,,formal,Total
+Ireland,IRL,2017,63.388,,formal,Total
+Ireland,IRL,2018,65.393,,formal,Total
+Ireland,IRL,2019,66.132,,formal,Total
+Ireland,IRL,2020,66.667,,formal,Total
+Ireland,IRL,2021,71.185,,formal,Total
+Ireland,IRL,2022,69.771,,formal,Total
+Ireland,IRL,2023,70.307,,formal,Total
+Israel,ISR,2015,60.807,,formal,Total
+Israel,ISR,2023,51.274,,formal,Total
+Italy,ITA,2004,49.447,,formal,Total
+Italy,ITA,2005,50.566,,formal,Total
+Italy,ITA,2006,50.044,,formal,Total
+Italy,ITA,2007,52.491,,formal,Total
+Italy,ITA,2008,51.743,,formal,Total
+Italy,ITA,2009,52.439,,formal,Total
+Italy,ITA,2010,55.462,,formal,Total
+Italy,ITA,2011,52.671,,formal,Total
+Italy,ITA,2012,55.848,,formal,Total
+Italy,ITA,2013,56.2,,formal,Total
+Italy,ITA,2014,61.351,,formal,Total
+Italy,ITA,2015,62.208,,formal,Total
+Italy,ITA,2016,63.567,,formal,Total
+Italy,ITA,2017,62.13,,formal,Total
+Italy,ITA,2018,63.286,,formal,Total
+Italy,ITA,2019,63.667,,formal,Total
+Italy,ITA,2020,64.925,,formal,Total
+Italy,ITA,2021,64.06,,formal,Total
+Italy,ITA,2022,66.225,,formal,Total
+Italy,ITA,2023,69.236,,formal,Total
+Italy,ITA,2024,70.675,,formal,Total
+Italy,ITA,2025,73.609,,formal,Total
+Jamaica,JAM,2024,45.234,,formal,Total
+Japan,JPN,2012,61.502,,formal,Total
+Japan,JPN,2023,68.428,,formal,Total
+Kazakhstan,KAZ,2017,62.619,,formal,Total
+Kenya,KEN,2019,57.921,,formal,Total
+Kenya,KEN,2021,58.269,,formal,Total
+Kiribati,KIR,2019,32.371,,formal,Total
+Lao People's Democratic Republic,LAO,2010,33.997,,formal,Total
+Lao People's Democratic Republic,LAO,2017,38.392,,formal,Total
+Lao People's Democratic Republic,LAO,2022,32.859,,formal,Total
+Latvia,LVA,2005,57.735,,formal,Total
+Latvia,LVA,2006,57.752,,formal,Total
+Latvia,LVA,2007,56.345,,formal,Total
+Latvia,LVA,2008,56.739,,formal,Total
+Latvia,LVA,2009,58.661,,formal,Total
+Latvia,LVA,2010,57.723,,formal,Total
+Latvia,LVA,2011,56.771,,formal,Total
+Latvia,LVA,2012,61.267,,formal,Total
+Latvia,LVA,2013,56.941,,formal,Total
+Latvia,LVA,2014,59.155,,formal,Total
+Latvia,LVA,2015,58.594,,formal,Total
+Latvia,LVA,2016,59.845,,formal,Total
+Latvia,LVA,2017,60.742,,formal,Total
+Latvia,LVA,2018,64.123,,formal,Total
+Latvia,LVA,2019,64.507,,formal,Total
+Latvia,LVA,2020,66.769,,formal,Total
+Latvia,LVA,2021,70.935,,formal,Total
+Lebanon,LBN,2019,50.97,,formal,Total
+Liberia,LBR,2010,58.346,,formal,Total
+Liberia,LBR,2017,45.684,,formal,Total
+Lithuania,LTU,2005,66.139,,formal,Total
+Lithuania,LTU,2006,68.439,,formal,Total
+Lithuania,LTU,2007,68.016,,formal,Total
+Lithuania,LTU,2008,71.126,,formal,Total
+Lithuania,LTU,2009,67.488,,formal,Total
+Lithuania,LTU,2010,67.059,,formal,Total
+Lithuania,LTU,2015,68.205,,formal,Total
+Lithuania,LTU,2023,76.23,,formal,Total
+Luxembourg,LUX,2004,64.56,,formal,Total
+Luxembourg,LUX,2005,63.056,,formal,Total
+Luxembourg,LUX,2006,61.906,,formal,Total
+Luxembourg,LUX,2007,69.135,,formal,Total
+Luxembourg,LUX,2008,68.98,,formal,Total
+Luxembourg,LUX,2009,66.441,,formal,Total
+Luxembourg,LUX,2010,66.296,,formal,Total
+Luxembourg,LUX,2011,65.553,,formal,Total
+Luxembourg,LUX,2012,66.82,,formal,Total
+Luxembourg,LUX,2013,70.14,,formal,Total
+Luxembourg,LUX,2014,66.814,,formal,Total
+Luxembourg,LUX,2015,63.051,,formal,Total
+Luxembourg,LUX,2016,68.396,,formal,Total
+Luxembourg,LUX,2017,69.451,,formal,Total
+Luxembourg,LUX,2018,70.439,,formal,Total
+Luxembourg,LUX,2019,70.02,,formal,Total
+Luxembourg,LUX,2020,67.153,,formal,Total
+Luxembourg,LUX,2021,67.14,,formal,Total
+Luxembourg,LUX,2022,63.481,,formal,Total
+Luxembourg,LUX,2023,72.055,,formal,Total
+Luxembourg,LUX,2024,76.077,,formal,Total
+Luxembourg,LUX,2025,75.0,,formal,Total
+Malawi,MWI,2017,44.389,,formal,Total
+Malawi,MWI,2020,44.115,,formal,Total
+Maldives,MDV,2016,43.397,,formal,Total
+Maldives,MDV,2019,36.105,,formal,Total
+Mali,MLI,2019,29.812,,formal,Total
+Mali,MLI,2022,31.99,,formal,Total
+Malta,MLT,2009,52.832,,formal,Total
+Malta,MLT,2010,53.797,,formal,Total
+Malta,MLT,2011,53.017,,formal,Total
+Malta,MLT,2012,54.631,,formal,Total
+Malta,MLT,2013,54.092,,formal,Total
+Malta,MLT,2014,53.775,,formal,Total
+Malta,MLT,2015,52.773,,formal,Total
+Malta,MLT,2016,54.834,,formal,Total
+Malta,MLT,2017,55.118,,formal,Total
+Malta,MLT,2018,56.326,,formal,Total
+Malta,MLT,2019,55.03,,formal,Total
+Malta,MLT,2020,57.923,,formal,Total
+Malta,MLT,2021,53.358,,formal,Total
+Malta,MLT,2022,54.522,,formal,Total
+Malta,MLT,2023,53.733,,formal,Total
+Malta,MLT,2024,54.9,,formal,Total
+Marshall Islands,MHL,2019,45.485,,formal,Total
+Marshall Islands,MHL,2021,49.936,,formal,Total
+Mauritania,MRT,2019,32.985,,formal,Total
+Mauritius,MUS,2004,36.344,,formal,Total
+Mauritius,MUS,2005,38.428,,formal,Total
+Mauritius,MUS,2008,47.591,,formal,Total
+Mauritius,MUS,2009,48.875,,formal,Total
+Mauritius,MUS,2010,49.027,,formal,Total
+Mauritius,MUS,2012,49.034,,formal,Total
+Mauritius,MUS,2013,49.007,,formal,Total
+Mauritius,MUS,2014,54.855,,formal,Total
+Mauritius,MUS,2015,53.853,,formal,Total
+Mauritius,MUS,2016,52.713,,formal,Total
+Mauritius,MUS,2017,53.637,,formal,Total
+Mauritius,MUS,2018,52.567,,formal,Total
+Mauritius,MUS,2019,50.203,,formal,Total
+Mauritius,MUS,2021,50.408,,formal,Total
+Mauritius,MUS,2022,56.205,,formal,Total
+Mauritius,MUS,2023,55.431,,formal,Total
+Mauritius,MUS,2024,56.845,,formal,Total
+Mexico,MEX,2004,38.6,,formal,Total
+Mexico,MEX,2006,40.4,,formal,Total
+Mexico,MEX,2008,40.7,,formal,Total
+Mexico,MEX,2010,42.0,,formal,Total
+Mexico,MEX,2012,44.3,,formal,Total
+Mexico,MEX,2014,45.3,,formal,Total
+Mexico,MEX,2016,46.2,,formal,Total
+Mexico,MEX,2018,47.1,,formal,Total
+Mexico,MEX,2020,47.1,,formal,Total
+Mexico,MEX,2022,47.1,,formal,Total
+Mexico,MEX,2024,48.7,,formal,Total
+"Micronesia, Federated States of",FSM,2014,52.897,,formal,Total
+Montenegro,MNE,2011,71.496,,formal,Total
+Montenegro,MNE,2012,71.045,,formal,Total
+Montenegro,MNE,2013,71.148,,formal,Total
+Montenegro,MNE,2014,67.565,,formal,Total
+Montenegro,MNE,2015,67.025,,formal,Total
+Montenegro,MNE,2016,65.814,,formal,Total
+Montenegro,MNE,2017,66.231,,formal,Total
+Montenegro,MNE,2018,65.53,,formal,Total
+Montenegro,MNE,2019,60.68,,formal,Total
+Montenegro,MNE,2020,61.44,,formal,Total
+Montenegro,MNE,2021,63.861,,formal,Total
+Montenegro,MNE,2022,58.001,,formal,Total
+Montenegro,MNE,2023,55.106,,formal,Total
+Montenegro,MNE,2024,61.75,,formal,Total
+Mozambique,MOZ,2022,32.852,,formal,Total
+Netherlands,NLD,2005,59.498,,formal,Total
+Netherlands,NLD,2006,57.271,,formal,Total
+Netherlands,NLD,2007,56.225,,formal,Total
+Netherlands,NLD,2008,59.405,,formal,Total
+Netherlands,NLD,2009,57.407,,formal,Total
+Netherlands,NLD,2010,57.051,,formal,Total
+Netherlands,NLD,2011,57.371,,formal,Total
+Netherlands,NLD,2012,57.695,,formal,Total
+Netherlands,NLD,2013,60.397,,formal,Total
+Netherlands,NLD,2014,59.143,,formal,Total
+Netherlands,NLD,2015,56.402,,formal,Total
+Netherlands,NLD,2016,61.909,,formal,Total
+Netherlands,NLD,2017,64.76,,formal,Total
+Netherlands,NLD,2018,67.109,,formal,Total
+Netherlands,NLD,2019,66.009,,formal,Total
+Netherlands,NLD,2020,65.281,,formal,Total
+Netherlands,NLD,2021,64.255,,formal,Total
+Netherlands,NLD,2022,65.442,,formal,Total
+Netherlands,NLD,2023,64.373,,formal,Total
+Netherlands,NLD,2024,62.744,,formal,Total
+Netherlands,NLD,2025,63.481,,formal,Total
+New Zealand,NZL,2015,68.997,,formal,Total
+New Zealand,NZL,2023,65.622,,formal,Total
+Nicaragua,NIC,2014,41.1,,formal,Total
+Niger,NER,2014,21.657,,formal,Total
+Niger,NER,2017,20.608,,formal,Total
+Niger,NER,2019,23.637,,formal,Total
+Niger,NER,2022,26.382,,formal,Total
+Nigeria,NGA,2019,47.558,,formal,Total
+Nigeria,NGA,2022,37.399,,formal,Total
+Nigeria,NGA,2023,39.865,,formal,Total
+Nigeria,NGA,2024,46.999,,formal,Total
+Nigeria,NGA,2025,46.91,,formal,Total
+Niue,NIU,2022,55.435,,formal,Total
+North Macedonia,MKD,2007,52.653,,formal,Total
+North Macedonia,MKD,2008,54.746,,formal,Total
+North Macedonia,MKD,2009,58.184,,formal,Total
+North Macedonia,MKD,2010,60.563,,formal,Total
+North Macedonia,MKD,2011,62.324,,formal,Total
+North Macedonia,MKD,2012,62.234,,formal,Total
+North Macedonia,MKD,2013,61.993,,formal,Total
+North Macedonia,MKD,2014,61.415,,formal,Total
+North Macedonia,MKD,2015,60.32,,formal,Total
+North Macedonia,MKD,2016,61.053,,formal,Total
+North Macedonia,MKD,2017,59.023,,formal,Total
+North Macedonia,MKD,2018,60.098,,formal,Total
+North Macedonia,MKD,2019,62.864,,formal,Total
+North Macedonia,MKD,2020,62.728,,formal,Total
+North Macedonia,MKD,2021,66.837,,formal,Total
+North Macedonia,MKD,2022,66.14,,formal,Total
+North Macedonia,MKD,2023,64.55,,formal,Total
+North Macedonia,MKD,2024,62.845,,formal,Total
+North Macedonia,MKD,2025,61.362,,formal,Total
+Norway,NOR,2004,66.99,,formal,Total
+Norway,NOR,2005,67.068,,formal,Total
+Norway,NOR,2006,58.991,,formal,Total
+Norway,NOR,2007,57.478,,formal,Total
+Norway,NOR,2009,58.362,,formal,Total
+Norway,NOR,2010,62.232,,formal,Total
+Norway,NOR,2011,58.711,,formal,Total
+Norway,NOR,2012,58.56,,formal,Total
+Norway,NOR,2013,62.036,,formal,Total
+Norway,NOR,2015,73.218,,formal,Total
+Norway,NOR,2017,69.085,,formal,Total
+Norway,NOR,2018,71.549,,formal,Total
+Norway,NOR,2019,62.365,,formal,Total
+Norway,NOR,2020,60.942,,formal,Total
+Norway,NOR,2021,72.414,,formal,Total
+Norway,NOR,2022,70.382,,formal,Total
+Norway,NOR,2023,68.613,,formal,Total
+Norway,NOR,2024,69.036,,formal,Total
+Norway,NOR,2025,70.266,,formal,Total
+Pakistan,PAK,2019,35.275,,formal,Total
+Pakistan,PAK,2020,28.569,,formal,Total
+Pakistan,PAK,2021,28.285,,formal,Total
+Pakistan,PAK,2025,36.913,,formal,Total
+Palau,PLW,2014,62.133,,formal,Total
+Palau,PLW,2020,55.928,,formal,Total
+Papua New Guinea,PNG,2022,50.795,,formal,Total
+Paraguay,PRY,2001,40.8,,formal,Total
+Paraguay,PRY,2002,37.7,,formal,Total
+Paraguay,PRY,2003,43.6,,formal,Total
+Paraguay,PRY,2004,41.7,,formal,Total
+Paraguay,PRY,2005,44.6,,formal,Total
+Paraguay,PRY,2006,45.2,,formal,Total
+Paraguay,PRY,2007,44.5,,formal,Total
+Paraguay,PRY,2008,46.3,,formal,Total
+Paraguay,PRY,2009,46.2,,formal,Total
+Paraguay,PRY,2010,45.3,,formal,Total
+Paraguay,PRY,2011,49.9,,formal,Total
+Paraguay,PRY,2012,51.6,,formal,Total
+Paraguay,PRY,2013,52.3,,formal,Total
+Paraguay,PRY,2014,50.7,,formal,Total
+Paraguay,PRY,2015,51.5,,formal,Total
+Paraguay,PRY,2016,48.7,,formal,Total
+Paraguay,PRY,2017,48.4,,formal,Total
+Paraguay,PRY,2018,48.7,,formal,Total
+Paraguay,PRY,2019,49.7,,formal,Total
+Paraguay,PRY,2020,49.5,,formal,Total
+Paraguay,PRY,2021,50.6,,formal,Total
+Paraguay,PRY,2022,51.6,,formal,Total
+Paraguay,PRY,2023,52.3,,formal,Total
+Paraguay,PRY,2024,52.5,,formal,Total
+Paraguay,PRY,2025,52.4,,formal,Total
+Peru,PER,2000,42.2,,formal,Total
+Peru,PER,2001,44.0,,formal,Total
+Peru,PER,2002,44.2,,formal,Total
+Peru,PER,2003,43.0,,formal,Total
+Peru,PER,2004,33.8,,formal,Total
+Peru,PER,2005,32.6,,formal,Total
+Peru,PER,2006,35.8,,formal,Total
+Peru,PER,2007,36.5,,formal,Total
+Peru,PER,2008,37.9,,formal,Total
+Peru,PER,2009,38.9,,formal,Total
+Peru,PER,2010,40.0,,formal,Total
+Peru,PER,2011,39.8,,formal,Total
+Peru,PER,2012,40.4,,formal,Total
+Peru,PER,2013,41.7,,formal,Total
+Peru,PER,2014,42.0,,formal,Total
+Peru,PER,2015,41.9,,formal,Total
+Peru,PER,2016,43.5,,formal,Total
+Peru,PER,2017,60.399,,formal,Total
+Peru,PER,2018,42.5,,formal,Total
+Peru,PER,2019,43.7,,formal,Total
+Peru,PER,2020,35.2,,formal,Total
+Peru,PER,2021,41.6,,formal,Total
+Peru,PER,2022,42.4,,formal,Total
+Peru,PER,2023,44.5,,formal,Total
+Peru,PER,2024,47.8,,formal,Total
+Peru,PER,2025,48.8,,formal,Total
+Poland,POL,2005,64.295,,formal,Total
+Poland,POL,2006,65.824,,formal,Total
+Poland,POL,2007,66.488,,formal,Total
+Poland,POL,2008,67.555,,formal,Total
+Poland,POL,2009,68.15,,formal,Total
+Poland,POL,2010,66.003,,formal,Total
+Poland,POL,2015,69.555,,formal,Total
+Poland,POL,2021,66.646,,formal,Total
+Poland,POL,2022,68.521,,formal,Total
+Poland,POL,2023,69.071,,formal,Total
+Poland,POL,2024,69.233,,formal,Total
+Poland,POL,2025,71.507,,formal,Total
+Portugal,PRT,2004,51.75,,formal,Total
+Portugal,PRT,2005,52.151,,formal,Total
+Portugal,PRT,2006,49.983,,formal,Total
+Portugal,PRT,2007,51.77,,formal,Total
+Portugal,PRT,2008,51.131,,formal,Total
+Portugal,PRT,2009,53.33,,formal,Total
+Portugal,PRT,2010,53.812,,formal,Total
+Portugal,PRT,2011,66.112,,formal,Total
+Portugal,PRT,2012,67.515,,formal,Total
+Portugal,PRT,2013,68.147,,formal,Total
+Portugal,PRT,2014,69.401,,formal,Total
+Portugal,PRT,2015,70.382,,formal,Total
+Portugal,PRT,2016,70.559,,formal,Total
+Portugal,PRT,2017,70.038,,formal,Total
+Portugal,PRT,2018,70.14,,formal,Total
+Portugal,PRT,2019,69.884,,formal,Total
+Portugal,PRT,2020,72.164,,formal,Total
+Portugal,PRT,2021,75.48,,formal,Total
+Portugal,PRT,2022,75.293,,formal,Total
+Portugal,PRT,2023,70.815,,formal,Total
+Portugal,PRT,2024,72.881,,formal,Total
+Portugal,PRT,2025,73.237,,formal,Total
+Republic of Korea,KOR,2012,81.82,,formal,Total
+Republic of Korea,KOR,2023,77.413,,formal,Total
+Republic of Moldova,MDA,2006,55.177,,formal,Total
+Republic of Moldova,MDA,2007,57.322,,formal,Total
+Republic of Moldova,MDA,2008,57.993,,formal,Total
+Republic of Moldova,MDA,2009,56.143,,formal,Total
+Republic of Moldova,MDA,2010,55.82,,formal,Total
+Republic of Moldova,MDA,2011,54.025,,formal,Total
+Republic of Moldova,MDA,2012,55.031,,formal,Total
+Republic of Moldova,MDA,2013,55.717,,formal,Total
+Republic of Moldova,MDA,2014,56.037,,formal,Total
+Republic of Moldova,MDA,2015,55.346,,formal,Total
+Republic of Moldova,MDA,2016,56.959,,formal,Total
+Republic of Moldova,MDA,2017,57.105,,formal,Total
+Republic of Moldova,MDA,2018,57.245,,formal,Total
+Republic of Moldova,MDA,2019,56.834,,formal,Total
+Republic of Moldova,MDA,2020,62.347,,formal,Total
+Republic of Moldova,MDA,2021,63.688,,formal,Total
+Republic of Moldova,MDA,2022,63.099,,formal,Total
+Republic of Moldova,MDA,2023,65.546,,formal,Total
+Republic of Moldova,MDA,2024,68.478,,formal,Total
+Republic of Moldova,MDA,2025,67.538,,formal,Total
+Romania,ROU,2003,54.525,,formal,Total
+Romania,ROU,2004,53.541,,formal,Total
+Romania,ROU,2005,58.724,,formal,Total
+Romania,ROU,2006,61.453,,formal,Total
+Romania,ROU,2007,62.087,,formal,Total
+Romania,ROU,2008,63.404,,formal,Total
+Romania,ROU,2009,61.539,,formal,Total
+Romania,ROU,2010,60.939,,formal,Total
+Romania,ROU,2011,61.304,,formal,Total
+Romania,ROU,2012,61.282,,formal,Total
+Romania,ROU,2013,61.926,,formal,Total
+Romania,ROU,2014,61.952,,formal,Total
+Romania,ROU,2015,58.624,,formal,Total
+Romania,ROU,2016,61.704,,formal,Total
+Romania,ROU,2017,62.045,,formal,Total
+Romania,ROU,2018,62.474,,formal,Total
+Romania,ROU,2019,62.299,,formal,Total
+Romania,ROU,2020,62.282,,formal,Total
+Romania,ROU,2021,61.419,,formal,Total
+Romania,ROU,2022,63.582,,formal,Total
+Romania,ROU,2023,65.561,,formal,Total
+Romania,ROU,2024,64.551,,formal,Total
+Romania,ROU,2025,66.255,,formal,Total
+Russian Federation,RUS,2022,69.649,,formal,Total
+Russian Federation,RUS,2023,70.493,,formal,Total
+Russian Federation,RUS,2024,70.347,,formal,Total
+Russian Federation,RUS,2025,72.667,,formal,Total
+Samoa,WSM,2017,39.876,,formal,Total
+Samoa,WSM,2022,46.621,,formal,Total
+Sao Tome and Principe,STP,2017,41.652,,formal,Total
+Saudi Arabia,SAU,2025,65.896,,formal,Total
+Senegal,SEN,2015,41.908,,formal,Total
+Senegal,SEN,2016,42.496,,formal,Total
+Senegal,SEN,2017,40.87,,formal,Total
+Senegal,SEN,2019,38.716,,formal,Total
+Senegal,SEN,2022,42.58,,formal,Total
+Senegal,SEN,2023,45.413,,formal,Total
+Senegal,SEN,2024,43.54,,formal,Total
+Senegal,SEN,2025,42.846,,formal,Total
+Serbia,SRB,2013,61.12,,formal,Total
+Serbia,SRB,2014,57.18,,formal,Total
+Serbia,SRB,2015,65.902,,formal,Total
+Serbia,SRB,2016,65.884,,formal,Total
+Serbia,SRB,2017,64.994,,formal,Total
+Serbia,SRB,2018,64.994,,formal,Total
+Serbia,SRB,2019,66.279,,formal,Total
+Serbia,SRB,2020,66.524,,formal,Total
+Serbia,SRB,2021,62.624,,formal,Total
+Serbia,SRB,2022,66.123,,formal,Total
+Serbia,SRB,2023,68.52,,formal,Total
+Serbia,SRB,2024,67.908,,formal,Total
+Serbia,SRB,2025,67.858,,formal,Total
+Sierra Leone,SLE,2025,58.225,,formal,Total
+Singapore,SGP,2015,83.173,,formal,Total
+Singapore,SGP,2023,83.834,,formal,Total
+Slovakia,SVK,2005,59.664,,formal,Total
+Slovakia,SVK,2006,60.217,,formal,Total
+Slovakia,SVK,2007,62.116,,formal,Total
+Slovakia,SVK,2008,63.885,,formal,Total
+Slovakia,SVK,2009,66.032,,formal,Total
+Slovakia,SVK,2010,66.125,,formal,Total
+Slovakia,SVK,2011,68.75,,formal,Total
+Slovakia,SVK,2012,68.646,,formal,Total
+Slovakia,SVK,2013,67.182,,formal,Total
+Slovakia,SVK,2014,60.181,,formal,Total
+Slovakia,SVK,2015,57.991,,formal,Total
+Slovakia,SVK,2016,58.7,,formal,Total
+Slovakia,SVK,2017,55.793,,formal,Total
+Slovakia,SVK,2019,56.274,,formal,Total
+Slovakia,SVK,2020,59.962,,formal,Total
+Slovakia,SVK,2021,63.887,,formal,Total
+Slovakia,SVK,2022,62.591,,formal,Total
+Slovakia,SVK,2025,68.053,,formal,Total
+Slovenia,SVN,2003,76.274,,formal,Total
+Slovenia,SVN,2004,76.361,,formal,Total
+Slovenia,SVN,2005,73.69,,formal,Total
+Slovenia,SVN,2006,74.061,,formal,Total
+Slovenia,SVN,2007,74.753,,formal,Total
+Slovenia,SVN,2008,75.245,,formal,Total
+Slovenia,SVN,2009,77.082,,formal,Total
+Slovenia,SVN,2010,79.288,,formal,Total
+Slovenia,SVN,2011,80.934,,formal,Total
+Slovenia,SVN,2012,79.366,,formal,Total
+Slovenia,SVN,2013,80.121,,formal,Total
+Slovenia,SVN,2014,79.442,,formal,Total
+Slovenia,SVN,2015,77.146,,formal,Total
+Slovenia,SVN,2016,78.609,,formal,Total
+Slovenia,SVN,2017,77.651,,formal,Total
+Slovenia,SVN,2018,76.547,,formal,Total
+Slovenia,SVN,2019,74.418,,formal,Total
+Slovenia,SVN,2020,76.325,,formal,Total
+Slovenia,SVN,2021,77.069,,formal,Total
+Slovenia,SVN,2022,73.818,,formal,Total
+Slovenia,SVN,2023,72.82,,formal,Total
+Slovenia,SVN,2024,73.717,,formal,Total
+Slovenia,SVN,2025,68.953,,formal,Total
+Solomon Islands,SLB,2013,47.686,,formal,Total
+Somalia,SOM,2022,34.175,,formal,Total
+Spain,ESP,2004,51.287,,formal,Total
+Spain,ESP,2005,50.608,,formal,Total
+Spain,ESP,2006,51.135,,formal,Total
+Spain,ESP,2007,51.285,,formal,Total
+Spain,ESP,2008,51.769,,formal,Total
+Spain,ESP,2009,54.553,,formal,Total
+Spain,ESP,2010,58.093,,formal,Total
+Spain,ESP,2011,60.201,,formal,Total
+Spain,ESP,2012,63.101,,formal,Total
+Spain,ESP,2013,64.786,,formal,Total
+Spain,ESP,2014,66.808,,formal,Total
+Spain,ESP,2015,67.077,,formal,Total
+Spain,ESP,2016,68.256,,formal,Total
+Spain,ESP,2017,68.257,,formal,Total
+Spain,ESP,2018,68.895,,formal,Total
+Spain,ESP,2019,68.716,,formal,Total
+Spain,ESP,2020,69.513,,formal,Total
+Spain,ESP,2021,72.414,,formal,Total
+Spain,ESP,2022,71.388,,formal,Total
+Spain,ESP,2023,71.918,,formal,Total
+Spain,ESP,2024,71.229,,formal,Total
+Spain,ESP,2025,71.326,,formal,Total
+Suriname,SUR,2016,64.397,,formal,Total
+Suriname,SUR,2022,64.115,,formal,Total
+Sweden,SWE,2004,53.826,,formal,Total
+Sweden,SWE,2006,56.191,,formal,Total
+Sweden,SWE,2007,56.739,,formal,Total
+Sweden,SWE,2008,53.196,,formal,Total
+Sweden,SWE,2009,53.489,,formal,Total
+Sweden,SWE,2010,55.117,,formal,Total
+Sweden,SWE,2011,53.392,,formal,Total
+Sweden,SWE,2012,54.952,,formal,Total
+Sweden,SWE,2013,55.259,,formal,Total
+Sweden,SWE,2014,57.52,,formal,Total
+Sweden,SWE,2015,59.965,,formal,Total
+Sweden,SWE,2016,60.527,,formal,Total
+Sweden,SWE,2017,60.083,,formal,Total
+Sweden,SWE,2018,67.009,,formal,Total
+Sweden,SWE,2019,65.981,,formal,Total
+Sweden,SWE,2020,65.885,,formal,Total
+Sweden,SWE,2021,64.181,,formal,Total
+Sweden,SWE,2022,63.202,,formal,Total
+Sweden,SWE,2023,62.184,,formal,Total
+Sweden,SWE,2024,63.302,,formal,Total
+Sweden,SWE,2025,64.939,,formal,Total
+Switzerland,CHE,2007,61.026,,formal,Total
+Switzerland,CHE,2008,61.255,,formal,Total
+Switzerland,CHE,2009,59.164,,formal,Total
+Switzerland,CHE,2010,60.431,,formal,Total
+Switzerland,CHE,2011,59.502,,formal,Total
+Switzerland,CHE,2012,57.911,,formal,Total
+Switzerland,CHE,2013,60.164,,formal,Total
+Switzerland,CHE,2014,60.691,,formal,Total
+Switzerland,CHE,2015,59.805,,formal,Total
+Switzerland,CHE,2016,64.221,,formal,Total
+Switzerland,CHE,2017,64.327,,formal,Total
+Switzerland,CHE,2018,64.543,,formal,Total
+Switzerland,CHE,2019,65.01,,formal,Total
+Switzerland,CHE,2020,72.476,,formal,Total
+Switzerland,CHE,2021,72.483,,formal,Total
+Switzerland,CHE,2022,70.265,,formal,Total
+Switzerland,CHE,2023,70.932,,formal,Total
+Switzerland,CHE,2024,70.781,,formal,Total
+Tajikistan,TJK,2003,31.411,,formal,Total
+Tajikistan,TJK,2007,38.606,,formal,Total
+Tajikistan,TJK,2009,38.073,,formal,Total
+Tajikistan,TJK,2016,41.499,,formal,Total
+"Tanzania, United Republic of",TZA,2014,24.175,,formal,Total
+"Tanzania, United Republic of",TZA,2024,26.938,,formal,Total
+"Tanzania, United Republic of",TZA,2025,22.891,,formal,Total
+Thailand,THA,2014,41.474,,formal,Total
+Timor-Leste,TLS,2016,49.109,,formal,Total
+Togo,TGO,2017,55.148,,formal,Total
+Togo,TGO,2019,60.668,,formal,Total
+Togo,TGO,2022,61.232,,formal,Total
+Tokelau,TKL,2016,46.761,,formal,Total
+Tonga,TON,2018,48.802,,formal,Total
+Tunisia,TUN,2019,50.383,,formal,Total
+Tunisia,TUN,2021,59.779,,formal,Total
+Tunisia,TUN,2022,60.969,,formal,Total
+Tunisia,TUN,2023,63.015,,formal,Total
+Tuvalu,TUV,2010,21.947,,formal,Total
+Tuvalu,TUV,2017,35.817,,formal,Total
+Tuvalu,TUV,2022,50.257,,formal,Total
+Türkiye,TUR,2012,43.865,,formal,Total
+Türkiye,TUR,2013,47.914,,formal,Total
+Türkiye,TUR,2014,49.124,,formal,Total
+Türkiye,TUR,2015,50.904,,formal,Total
+Türkiye,TUR,2016,51.71,,formal,Total
+Türkiye,TUR,2017,50.781,,formal,Total
+Türkiye,TUR,2018,48.901,,formal,Total
+Türkiye,TUR,2019,47.907,,formal,Total
+Türkiye,TUR,2020,48.845,,formal,Total
+Türkiye,TUR,2021,50.152,,formal,Total
+Türkiye,TUR,2022,46.309,,formal,Total
+Türkiye,TUR,2023,48.003,,formal,Total
+Türkiye,TUR,2024,45.589,,formal,Total
+Türkiye,TUR,2025,44.913,,formal,Total
+Uganda,UGA,2017,41.167,,formal,Total
+United Arab Emirates,ARE,2023,45.166,,formal,Total
+United Arab Emirates,ARE,2025,45.337,,formal,Total
+United Kingdom of Great Britain and Northern Ireland,GBR,2014,48.719,,formal,Total
+United Kingdom of Great Britain and Northern Ireland,GBR,2015,48.421,,formal,Total
+United Kingdom of Great Britain and Northern Ireland,GBR,2016,52.013,,formal,Total
+United States of America,USA,2012,73.048,,formal,Total
+United States of America,USA,2017,74.448,,formal,Total
+United States of America,USA,2023,69.268,,formal,Total
+Uruguay,URY,2011,51.3,,formal,Total
+Uruguay,URY,2012,51.1,,formal,Total
+Uruguay,URY,2013,51.0,,formal,Total
+Uruguay,URY,2014,51.3,,formal,Total
+Uruguay,URY,2015,53.6,,formal,Total
+Uruguay,URY,2016,54.3,,formal,Total
+Uruguay,URY,2017,57.3,,formal,Total
+Uruguay,URY,2018,57.2,,formal,Total
+Uruguay,URY,2019,59.1,,formal,Total
+Uruguay,URY,2020,65.8,,formal,Total
+Uruguay,URY,2021,58.7,,formal,Total
+Uruguay,URY,2022,61.6,,formal,Total
+Uruguay,URY,2023,59.3,,formal,Total
+Uruguay,URY,2024,61.5,,formal,Total
+Uruguay,URY,2025,63.7,,formal,Total
+Vanuatu,VUT,2019,33.437,,formal,Total
+Wallis and Futuna,WLF,2019,60.564,,formal,Total
+Zambia,ZMB,2018,40.386,,formal,Total
+Zambia,ZMB,2019,41.689,,formal,Total
+Zambia,ZMB,2020,41.3,,formal,Total
+Zambia,ZMB,2021,40.167,,formal,Total
+Zambia,ZMB,2022,43.937,,formal,Total
+Zambia,ZMB,2023,43.832,,formal,Total
+Zambia,ZMB,2024,45.271,,formal,Total
+Afghanistan,AFG,2020,24.057,,nonformal,Male
+Afghanistan,AFG,2021,33.569,,nonformal,Male
+Albania,ALB,2011,0.36,,nonformal,Male
+Albania,ALB,2012,0.144,,nonformal,Male
+Albania,ALB,2013,0.244,,nonformal,Male
+Albania,ALB,2014,0.279,,nonformal,Male
+Albania,ALB,2015,0.213,,nonformal,Male
+Albania,ALB,2016,0.268,,nonformal,Male
+Albania,ALB,2017,0.42,,nonformal,Male
+Albania,ALB,2018,0.138,,nonformal,Male
+Albania,ALB,2019,0.529,,nonformal,Male
+Albania,ALB,2020,0.472,,nonformal,Male
+Albania,ALB,2021,0.085,,nonformal,Male
+Albania,ALB,2022,0.295,,nonformal,Male
+Albania,ALB,2023,0.163,,nonformal,Male
+Albania,ALB,2024,0.033,,nonformal,Male
+Angola,AGO,2019,0.015,,nonformal,Male
+Angola,AGO,2020,0.003,,nonformal,Male
+Angola,AGO,2022,0.012,,nonformal,Male
+Angola,AGO,2023,0.015,,nonformal,Male
+Angola,AGO,2024,0.003,,nonformal,Male
+Angola,AGO,2025,0.022,,nonformal,Male
+Antigua and Barbuda,ATG,2018,42.39,,nonformal,Male
+Armenia,ARM,2018,36.88,,nonformal,Male
+Armenia,ARM,2019,39.849,,nonformal,Male
+Armenia,ARM,2021,45.882,,nonformal,Male
+Armenia,ARM,2022,46.142,,nonformal,Male
+Armenia,ARM,2023,42.948,,nonformal,Male
+Armenia,ARM,2024,48.831,,nonformal,Male
+Austria,AUT,2012,53.026,,nonformal,Male
+Austria,AUT,2023,38.622,,nonformal,Male
+Bangladesh,BGD,2017,0.866,,nonformal,Male
+Belgium,BEL,2004,0.087,,nonformal,Male
+Belgium,BEL,2005,0.031,,nonformal,Male
+Belgium,BEL,2006,0.133,,nonformal,Male
+Belgium,BEL,2007,0.053,,nonformal,Male
+Belgium,BEL,2008,0.12,,nonformal,Male
+Belgium,BEL,2009,0.031,,nonformal,Male
+Belgium,BEL,2010,0.019,,nonformal,Male
+Belgium,BEL,2012,0.044,,nonformal,Male
+Belgium,BEL,2013,0.098,,nonformal,Male
+Belgium,BEL,2014,0.199,,nonformal,Male
+Belgium,BEL,2015,0.182,,nonformal,Male
+Belgium,BEL,2016,0.166,,nonformal,Male
+Belgium,BEL,2017,0.061,,nonformal,Male
+Belgium,BEL,2018,0.069,,nonformal,Male
+Belgium,BEL,2019,0.144,,nonformal,Male
+Belgium,BEL,2021,5.099,,nonformal,Male
+Belgium,BEL,2022,4.957,,nonformal,Male
+Belgium,BEL,2023,6.067,,nonformal,Male
+Belgium,BEL,2024,8.62,,nonformal,Male
+Bhutan,BTN,2020,6.947,,nonformal,Male
+Bhutan,BTN,2024,0.039,,nonformal,Male
+"Bolivia, Plurinational State of",BOL,2019,1.73,,nonformal,Male
+"Bolivia, Plurinational State of",BOL,2021,1.485,,nonformal,Male
+"Bolivia, Plurinational State of",BOL,2022,1.765,,nonformal,Male
+"Bolivia, Plurinational State of",BOL,2023,1.497,,nonformal,Male
+"Bolivia, Plurinational State of",BOL,2024,1.003,,nonformal,Male
+Bosnia and Herzegovina,BIH,2021,6.436,,nonformal,Male
+Bosnia and Herzegovina,BIH,2022,4.957,,nonformal,Male
+Bosnia and Herzegovina,BIH,2023,3.083,,nonformal,Male
+Bosnia and Herzegovina,BIH,2024,2.241,,nonformal,Male
+Bosnia and Herzegovina,BIH,2025,2.311,,nonformal,Male
+Botswana,BWA,2020,7.567,,nonformal,Male
+Botswana,BWA,2021,8.555,,nonformal,Male
+Botswana,BWA,2022,8.099,,nonformal,Male
+Botswana,BWA,2023,6.98,,nonformal,Male
+Botswana,BWA,2024,8.689,,nonformal,Male
+Brazil,BRA,2002,1.321,,nonformal,Male
+Brazil,BRA,2003,1.357,,nonformal,Male
+Brazil,BRA,2004,1.176,,nonformal,Male
+Brazil,BRA,2005,1.214,,nonformal,Male
+Brazil,BRA,2006,1.167,,nonformal,Male
+Brazil,BRA,2007,0.885,,nonformal,Male
+Brazil,BRA,2008,0.731,,nonformal,Male
+Brazil,BRA,2009,0.702,,nonformal,Male
+Brazil,BRA,2011,0.491,,nonformal,Male
+Brazil,BRA,2012,0.377,,nonformal,Male
+Brazil,BRA,2013,0.389,,nonformal,Male
+Brazil,BRA,2014,0.359,,nonformal,Male
+Brazil,BRA,2015,0.278,,nonformal,Male
+Brunei Darussalam,BRN,2023,0.213,,nonformal,Male
+Brunei Darussalam,BRN,2024,0.107,,nonformal,Male
+Brunei Darussalam,BRN,2025,0.164,,nonformal,Male
+Burkina Faso,BFA,2018,1.491,,nonformal,Male
+Burkina Faso,BFA,2023,3.491,,nonformal,Male
+Burkina Faso,BFA,2024,0.051,,nonformal,Male
+Burkina Faso,BFA,2025,0.53,,nonformal,Male
+Canada,CAN,2012,52.173,,nonformal,Male
+Canada,CAN,2023,58.491,,nonformal,Male
+Chile,CHL,2015,53.334,,nonformal,Male
+Chile,CHL,2017,1.341,,nonformal,Male
+Chile,CHL,2023,41.867,,nonformal,Male
+Cook Islands,COK,2016,1.277,,nonformal,Male
+Croatia,HRV,2023,14.219,,nonformal,Male
+Cyprus,CYP,2003,33.214,,nonformal,Male
+Cyprus,CYP,2004,23.204,,nonformal,Male
+Cyprus,CYP,2005,23.968,,nonformal,Male
+Cyprus,CYP,2006,26.75,,nonformal,Male
+Cyprus,CYP,2007,26.608,,nonformal,Male
+Cyprus,CYP,2008,27.721,,nonformal,Male
+Cyprus,CYP,2009,27.669,,nonformal,Male
+Cyprus,CYP,2010,26.903,,nonformal,Male
+Cyprus,CYP,2011,26.049,,nonformal,Male
+Cyprus,CYP,2012,25.347,,nonformal,Male
+Cyprus,CYP,2013,28.967,,nonformal,Male
+Cyprus,CYP,2014,28.783,,nonformal,Male
+Cyprus,CYP,2015,27.39,,nonformal,Male
+Cyprus,CYP,2016,25.99,,nonformal,Male
+Cyprus,CYP,2017,23.526,,nonformal,Male
+Cyprus,CYP,2018,26.483,,nonformal,Male
+Cyprus,CYP,2019,22.167,,nonformal,Male
+Cyprus,CYP,2020,20.858,,nonformal,Male
+Cyprus,CYP,2021,26.772,,nonformal,Male
+Cyprus,CYP,2022,29.595,,nonformal,Male
+Cyprus,CYP,2023,31.519,,nonformal,Male
+Cyprus,CYP,2024,34.069,,nonformal,Male
+Czechia,CZE,2003,4.927,,nonformal,Male
+Czechia,CZE,2004,5.126,,nonformal,Male
+Czechia,CZE,2005,4.86,,nonformal,Male
+Czechia,CZE,2006,4.201,,nonformal,Male
+Czechia,CZE,2007,3.89,,nonformal,Male
+Czechia,CZE,2008,6.107,,nonformal,Male
+Czechia,CZE,2009,4.702,,nonformal,Male
+Czechia,CZE,2010,5.278,,nonformal,Male
+Czechia,CZE,2011,9.291,,nonformal,Male
+Czechia,CZE,2012,48.726,,nonformal,Male
+Czechia,CZE,2013,7.53,,nonformal,Male
+Czechia,CZE,2014,7.309,,nonformal,Male
+Czechia,CZE,2015,6.427,,nonformal,Male
+Czechia,CZE,2016,6.776,,nonformal,Male
+Czechia,CZE,2017,7.433,,nonformal,Male
+Czechia,CZE,2018,5.952,,nonformal,Male
+Czechia,CZE,2019,6.073,,nonformal,Male
+Czechia,CZE,2020,3.512,,nonformal,Male
+Czechia,CZE,2021,3.535,,nonformal,Male
+Czechia,CZE,2022,7.815,,nonformal,Male
+Czechia,CZE,2023,48.497,,nonformal,Male
+Côte d'Ivoire,CIV,2019,0.027,,nonformal,Male
+Denmark,DNK,2012,50.42,,nonformal,Male
+Denmark,DNK,2023,54.502,,nonformal,Male
+Djibouti,DJI,2017,0.104,,nonformal,Male
+Dominican Republic,DOM,2015,5.205,,nonformal,Male
+Dominican Republic,DOM,2016,5.729,,nonformal,Male
+Dominican Republic,DOM,2017,5.029,,nonformal,Male
+Dominican Republic,DOM,2018,5.534,,nonformal,Male
+Dominican Republic,DOM,2019,5.632,,nonformal,Male
+Dominican Republic,DOM,2020,6.644,,nonformal,Male
+Dominican Republic,DOM,2021,4.533,,nonformal,Male
+Dominican Republic,DOM,2022,4.54,,nonformal,Male
+Dominican Republic,DOM,2023,5.19,,nonformal,Male
+Dominican Republic,DOM,2024,4.998,,nonformal,Male
+Dominican Republic,DOM,2025,5.024,,nonformal,Male
+Ecuador,ECU,2017,36.512,,nonformal,Male
+Estonia,EST,2008,0.044,,nonformal,Male
+Estonia,EST,2009,0.065,,nonformal,Male
+Estonia,EST,2010,0.047,,nonformal,Male
+Estonia,EST,2012,53.161,,nonformal,Male
+Estonia,EST,2014,0.131,,nonformal,Male
+Estonia,EST,2015,0.165,,nonformal,Male
+Estonia,EST,2017,0.049,,nonformal,Male
+Estonia,EST,2018,0.151,,nonformal,Male
+Estonia,EST,2020,0.117,,nonformal,Male
+Estonia,EST,2021,8.261,,nonformal,Male
+Estonia,EST,2022,10.915,,nonformal,Male
+Estonia,EST,2023,51.5,,nonformal,Male
+Estonia,EST,2024,12.188,,nonformal,Male
+Fiji,FJI,2007,0.048,,nonformal,Male
+Fiji,FJI,2014,0.863,,nonformal,Male
+Finland,FIN,2012,51.173,,nonformal,Male
+Finland,FIN,2023,54.039,,nonformal,Male
+France,FRA,2012,29.336,,nonformal,Male
+France,FRA,2021,12.014,,nonformal,Male
+France,FRA,2022,16.109,,nonformal,Male
+France,FRA,2023,37.116,,nonformal,Male
+France,FRA,2024,19.855,,nonformal,Male
+Gambia,GMB,2018,0.894,,nonformal,Male
+Germany,DEU,2012,42.332,,nonformal,Male
+Germany,DEU,2023,48.447,,nonformal,Male
+Greece,GRC,2015,34.583,,nonformal,Male
+Greece,GRC,2016,16.746,,nonformal,Male
+Greece,GRC,2017,17.679,,nonformal,Male
+Greece,GRC,2018,16.961,,nonformal,Male
+Greece,GRC,2019,21.061,,nonformal,Male
+Greece,GRC,2020,21.921,,nonformal,Male
+Greece,GRC,2021,26.081,,nonformal,Male
+Greece,GRC,2022,27.762,,nonformal,Male
+Greece,GRC,2023,26.937,,nonformal,Male
+Greece,GRC,2024,30.458,,nonformal,Male
+Greece,GRC,2025,28.086,,nonformal,Male
+Grenada,GRD,2018,0.194,,nonformal,Male
+Grenada,GRD,2021,0.177,,nonformal,Male
+Grenada,GRD,2023,0.293,,nonformal,Male
+Guatemala,GTM,2023,12.107,,nonformal,Male
+Honduras,HND,2024,0.084,,nonformal,Male
+Honduras,HND,2025,0.035,,nonformal,Male
+Hungary,HUN,2004,0.098,,nonformal,Male
+Hungary,HUN,2005,0.111,,nonformal,Male
+Hungary,HUN,2006,0.211,,nonformal,Male
+Hungary,HUN,2007,0.158,,nonformal,Male
+Hungary,HUN,2008,0.196,,nonformal,Male
+Hungary,HUN,2009,0.175,,nonformal,Male
+Hungary,HUN,2010,0.161,,nonformal,Male
+Hungary,HUN,2011,0.153,,nonformal,Male
+Hungary,HUN,2012,0.136,,nonformal,Male
+Hungary,HUN,2013,0.206,,nonformal,Male
+Hungary,HUN,2014,0.216,,nonformal,Male
+Hungary,HUN,2015,0.368,,nonformal,Male
+Hungary,HUN,2016,0.313,,nonformal,Male
+Hungary,HUN,2017,42.377,,nonformal,Male
+Hungary,HUN,2018,0.216,,nonformal,Male
+Hungary,HUN,2019,0.196,,nonformal,Male
+Hungary,HUN,2020,0.173,,nonformal,Male
+Hungary,HUN,2021,5.985,,nonformal,Male
+Hungary,HUN,2022,7.763,,nonformal,Male
+Hungary,HUN,2023,38.998,,nonformal,Male
+Hungary,HUN,2024,13.882,,nonformal,Male
+Iraq,IRQ,2012,0.094,,nonformal,Male
+Ireland,IRL,2012,41.721,,nonformal,Male
+Ireland,IRL,2021,9.298,,nonformal,Male
+Ireland,IRL,2022,9.691,,nonformal,Male
+Ireland,IRL,2023,59.858,,nonformal,Male
+Israel,ISR,2015,33.769,,nonformal,Male
+Israel,ISR,2023,29.745,,nonformal,Male
+Italy,ITA,2012,26.497,,nonformal,Male
+Italy,ITA,2023,27.091,,nonformal,Male
+Japan,JPN,2012,38.213,,nonformal,Male
+Japan,JPN,2023,48.201,,nonformal,Male
+Kazakhstan,KAZ,2017,19.109,,nonformal,Male
+Kenya,KEN,2019,0.131,,nonformal,Male
+Kenya,KEN,2021,0.152,,nonformal,Male
+Latvia,LVA,2023,48.279,,nonformal,Male
+Liberia,LBR,2017,0.381,,nonformal,Male
+Lithuania,LTU,2015,37.012,,nonformal,Male
+Lithuania,LTU,2023,40.224,,nonformal,Male
+Maldives,MDV,2019,1.515,,nonformal,Male
+Malta,MLT,2009,0.047,,nonformal,Male
+Malta,MLT,2011,0.073,,nonformal,Male
+Malta,MLT,2013,0.044,,nonformal,Male
+Malta,MLT,2014,0.052,,nonformal,Male
+Malta,MLT,2016,0.046,,nonformal,Male
+Malta,MLT,2017,0.289,,nonformal,Male
+Malta,MLT,2018,0.309,,nonformal,Male
+Malta,MLT,2019,0.225,,nonformal,Male
+Malta,MLT,2021,17.657,,nonformal,Male
+Malta,MLT,2022,19.503,,nonformal,Male
+Malta,MLT,2023,24.451,,nonformal,Male
+Malta,MLT,2024,30.1,,nonformal,Male
+Marshall Islands,MHL,2021,0.025,,nonformal,Male
+Mauritania,MRT,2019,14.2,,nonformal,Male
+Mauritius,MUS,2024,0.752,,nonformal,Male
+Mexico,MEX,2017,40.692,,nonformal,Male
+"Micronesia, Federated States of",FSM,2014,0.633,,nonformal,Male
+Nauru,NRU,2006,8.69,,nonformal,Male
+Netherlands,NLD,2012,51.014,,nonformal,Male
+New Zealand,NZL,2015,57.832,,nonformal,Male
+New Zealand,NZL,2023,50.82,,nonformal,Male
+Niger,NER,2022,0.004,,nonformal,Male
+Nigeria,NGA,2022,6.308,,nonformal,Male
+Nigeria,NGA,2023,7.694,,nonformal,Male
+Nigeria,NGA,2024,6.386,,nonformal,Male
+Nigeria,NGA,2025,6.818,,nonformal,Male
+Norway,NOR,2012,62.357,,nonformal,Male
+Norway,NOR,2023,70.026,,nonformal,Male
+Peru,PER,2017,49.073,,nonformal,Male
+Poland,POL,2012,38.573,,nonformal,Male
+Poland,POL,2023,20.83,,nonformal,Male
+Portugal,PRT,2023,35.717,,nonformal,Male
+Republic of Korea,KOR,2012,54.76,,nonformal,Male
+Republic of Korea,KOR,2023,12.352,,nonformal,Male
+Republic of Moldova,MDA,2011,0.016,,nonformal,Male
+Romania,ROU,2003,0.039,,nonformal,Male
+Romania,ROU,2004,0.014,,nonformal,Male
+Romania,ROU,2005,0.006,,nonformal,Male
+Romania,ROU,2006,0.008,,nonformal,Male
+Romania,ROU,2012,0.01,,nonformal,Male
+Romania,ROU,2014,0.005,,nonformal,Male
+Romania,ROU,2021,6.36,,nonformal,Male
+Romania,ROU,2022,8.064,,nonformal,Male
+Romania,ROU,2023,8.152,,nonformal,Male
+Romania,ROU,2024,10.67,,nonformal,Male
+Russian Federation,RUS,2012,27.484,,nonformal,Male
+Samoa,WSM,2022,0.051,,nonformal,Male
+Sao Tome and Principe,STP,2017,4.758,,nonformal,Male
+Saudi Arabia,SAU,2025,21.816,,nonformal,Male
+Serbia,SRB,2021,4.536,,nonformal,Male
+Serbia,SRB,2022,4.019,,nonformal,Male
+Serbia,SRB,2023,4.699,,nonformal,Male
+Serbia,SRB,2024,3.242,,nonformal,Male
+Serbia,SRB,2025,3.468,,nonformal,Male
+Singapore,SGP,2015,54.077,,nonformal,Male
+Singapore,SGP,2023,34.748,,nonformal,Male
+Slovakia,SVK,2012,33.417,,nonformal,Male
+Slovakia,SVK,2023,25.704,,nonformal,Male
+Slovenia,SVN,2003,0.137,,nonformal,Male
+Slovenia,SVN,2004,0.239,,nonformal,Male
+Slovenia,SVN,2005,0.042,,nonformal,Male
+Slovenia,SVN,2006,0.11,,nonformal,Male
+Slovenia,SVN,2007,0.054,,nonformal,Male
+Slovenia,SVN,2009,0.061,,nonformal,Male
+Slovenia,SVN,2010,0.061,,nonformal,Male
+Slovenia,SVN,2013,0.09,,nonformal,Male
+Slovenia,SVN,2014,0.089,,nonformal,Male
+Slovenia,SVN,2015,34.703,,nonformal,Male
+Slovenia,SVN,2017,0.07,,nonformal,Male
+Slovenia,SVN,2018,0.014,,nonformal,Male
+Slovenia,SVN,2019,0.033,,nonformal,Male
+Slovenia,SVN,2021,15.27,,nonformal,Male
+Slovenia,SVN,2022,20.047,,nonformal,Male
+Slovenia,SVN,2023,20.984,,nonformal,Male
+Slovenia,SVN,2024,25.252,,nonformal,Male
+Somalia,SOM,2022,3.934,,nonformal,Male
+Spain,ESP,2012,39.944,,nonformal,Male
+Spain,ESP,2023,45.765,,nonformal,Male
+Sweden,SWE,2012,62.125,,nonformal,Male
+Sweden,SWE,2023,50.153,,nonformal,Male
+Switzerland,CHE,2023,37.585,,nonformal,Male
+"Tanzania, United Republic of",TZA,2024,2.124,,nonformal,Male
+"Tanzania, United Republic of",TZA,2025,1.884,,nonformal,Male
+Türkiye,TUR,2014,8.865,,nonformal,Male
+Türkiye,TUR,2015,29.222,,nonformal,Male
+Türkiye,TUR,2016,6.38,,nonformal,Male
+Türkiye,TUR,2017,6.775,,nonformal,Male
+Türkiye,TUR,2018,8.193,,nonformal,Male
+Türkiye,TUR,2019,7.828,,nonformal,Male
+Türkiye,TUR,2020,5.163,,nonformal,Male
+Türkiye,TUR,2021,5.829,,nonformal,Male
+Türkiye,TUR,2022,7.518,,nonformal,Male
+Türkiye,TUR,2023,7.42,,nonformal,Male
+Türkiye,TUR,2024,8.114,,nonformal,Male
+Türkiye,TUR,2025,7.886,,nonformal,Male
+Uganda,UGA,2017,0.115,,nonformal,Male
+United States of America,USA,2012,65.002,,nonformal,Male
+United States of America,USA,2017,71.877,,nonformal,Male
+United States of America,USA,2023,63.535,,nonformal,Male
+Vanuatu,VUT,2019,0.501,,nonformal,Male
+Wallis and Futuna,WLF,2019,0.592,,nonformal,Male
+Zambia,ZMB,2018,0.812,,nonformal,Male

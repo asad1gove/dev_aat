@@ -1,0 +1,123 @@
+country,iso3,year,value,neet_break_flag
+Kiribati,KIR,2019,52.01,0.0
+Guyana,GUY,2019,45.662,0.0
+Mauritania,MRT,2019,44.085,0.0
+Somalia,SOM,2019,43.734,0.0
+Marshall Islands,MHL,2019,42.941,0.0
+Jordan,JOR,2019,36.001,0.0
+Lesotho,LSO,2019,35.152,0.0
+Vanuatu,VUT,2019,34.5,0.0
+Guinea,GIN,2019,34.301,0.0
+Senegal,SEN,2019,32.712,0.0
+Kosovo,,2019,32.612,1.0
+Zambia,ZMB,2019,32.543,0.0
+South Africa,ZAF,2019,32.46,0.0
+Botswana,BWA,2019,31.985,1.0
+Mali,MLI,2019,31.804,0.0
+India,IND,2019,31.195,0.0
+Guinea-Bissau,GNB,2019,31.157,0.0
+"Iran, Islamic Republic of",IRN,2019,30.401,0.0
+Saint Lucia,LCA,2019,29.941,0.0
+Pakistan,PAK,2019,29.708,0.0
+Zimbabwe,ZWE,2019,29.368,1.0
+"Palestine, State of",PSE,2019,29.11,0.0
+Rwanda,RWA,2019,28.55,0.0
+Guatemala,GTM,2019,28.185,0.0
+Honduras,HND,2019,28.106,0.0
+Cape Verde,CPV,2019,27.99,0.0
+Egypt,EGY,2019,27.959,0.0
+El Salvador,SLV,2019,27.94,0.0
+New Caledonia,NCL,2019,27.912,0.0
+Nigeria,NGA,2019,27.097,0.0
+Tunisia,TUN,2019,26.788,0.0
+Maldives,MDV,2019,26.27,0.0
+Türkiye,TUR,2019,26.052,0.0
+Georgia,GEO,2019,25.998,0.0
+Albania,ALB,2019,25.824,0.0
+Armenia,ARM,2019,25.461,0.0
+Belize,BLZ,2019,24.884,0.0
+Dominican Republic,DOM,2019,24.727,0.0
+Niger,NER,2019,24.261,0.0
+Brazil,BRA,2019,23.986,0.0
+Colombia,COL,2019,23.917,0.0
+Lebanon,LBN,2019,23.518,1.0
+Grenada,GRD,2019,23.131,0.0
+Angola,AGO,2019,22.922,1.0
+Jamaica,JAM,2019,22.908,0.0
+Bosnia and Herzegovina,BIH,2019,22.598,0.0
+Côte d'Ivoire,CIV,2019,21.917,0.0
+Seychelles,SYC,2019,21.822,0.0
+Kyrgyzstan,KGZ,2019,21.553,0.0
+Sri Lanka,LKA,2019,21.213,0.0
+Indonesia,IDN,2019,20.547,0.0
+Brunei Darussalam,BRN,2019,20.092,0.0
+Wallis and Futuna,WLF,2019,20.087,0.0
+Kenya,KEN,2019,19.667,0.0
+Mongolia,MNG,2019,19.528,1.0
+Philippines,PHL,2019,19.338,0.0
+Argentina,ARG,2019,19.228,0.0
+North Macedonia,MKD,2019,18.669,0.0
+Mexico,MEX,2019,18.299,0.0
+Italy,ITA,2019,18.128,0.0
+Mauritius,MUS,2019,18.078,0.0
+Uruguay,URY,2019,17.685,1.0
+Costa Rica,CRI,2019,17.582,0.0
+Ecuador,ECU,2019,17.516,0.0
+Republic of Moldova,MDA,2019,17.479,0.0
+Montenegro,MNE,2019,17.344,0.0
+Peru,PER,2019,16.873,0.0
+Panama,PAN,2019,16.683,0.0
+Benin,BEN,2019,15.863,0.0
+Serbia,SRB,2019,15.663,0.0
+Saudi Arabia,SAU,2019,15.6,0.0
+Thailand,THA,2019,14.88,0.0
+Romania,ROU,2019,14.657,0.0
+Trinidad and Tobago,TTO,2019,14.605,0.0
+Israel,ISR,2019,14.285,0.0
+Myanmar,MMR,2019,13.782,0.0
+Cyprus,CYP,2019,13.659,0.0
+Bulgaria,BGR,2019,13.546,0.0
+Burkina Faso,BFA,2019,13.358,0.0
+Viet Nam,VNM,2019,13.237,0.0
+Greece,GRC,2019,12.977,0.0
+France,FRA,2019,12.618,0.0
+Cook Islands,COK,2019,12.485,1.0
+United Kingdom of Great Britain and Northern Ireland,GBR,2019,12.335,0.0
+Canada,CAN,2019,12.023,0.0
+Croatia,HRV,2019,11.966,0.0
+New Zealand,NZL,2019,11.62,0.0
+"Bolivia, Plurinational State of",BOL,2019,11.606,0.0
+Spain,ESP,2019,11.584,0.0
+Malaysia,MYS,2019,11.41,0.0
+Cambodia,KHM,2019,11.383,1.0
+Hungary,HUN,2019,11.015,0.0
+Austria,AUT,2019,11.008,0.0
+Uganda,UGA,2019,10.684,0.0
+Slovakia,SVK,2019,10.479,0.0
+United States of America,USA,2019,10.409,0.0
+Bhutan,BTN,2019,10.405,0.0
+Togo,TGO,2019,10.398,0.0
+Ireland,IRL,2019,10.182,0.0
+Poland,POL,2019,9.573,0.0
+Australia,AUS,2019,9.361,0.0
+Belgium,BEL,2019,9.25,0.0
+Latvia,LVA,2019,9.24,0.0
+Malta,MLT,2019,9.113,0.0
+Lithuania,LTU,2019,8.649,0.0
+Portugal,PRT,2019,7.966,0.0
+Estonia,EST,2019,7.859,0.0
+Denmark,DNK,2019,7.722,0.0
+Switzerland,CHE,2019,7.707,0.0
+Finland,FIN,2019,7.386,0.0
+Slovenia,SVN,2019,7.029,0.0
+Belarus,BLR,2019,6.897,0.0
+"Hong Kong, China",HKG,2019,6.725,0.0
+Czechia,CZE,2019,5.824,0.0
+Germany,DEU,2019,5.607,0.0
+Sweden,SWE,2019,5.527,0.0
+Norway,NOR,2019,5.443,0.0
+Iceland,ISL,2019,5.237,0.0
+Luxembourg,LUX,2019,4.775,0.0
+Netherlands,NLD,2019,4.256,0.0
+Singapore,SGP,2019,4.13,0.0
+Japan,JPN,2019,3.14,0.0
